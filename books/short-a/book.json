@@ -1,0 +1,342 @@
+{
+ "title": "Short a Word Families",
+ "subtitle": "I can read! · 7 word families",
+ "pages": [
+  {
+   "group": "-at family",
+   "text": "I see a cat.",
+   "word": "cat",
+   "img": "img/01.webp",
+   "audio": "audio/p004.mp3",
+   "wordAudio": "audio/p003.mp3"
+  },
+  {
+   "group": "-at family",
+   "text": "Look! A rat!",
+   "word": "rat",
+   "img": "img/02.webp",
+   "audio": "audio/p006.mp3",
+   "wordAudio": "audio/p005.mp3"
+  },
+  {
+   "group": "-at family",
+   "text": "I see a hat.",
+   "word": "hat",
+   "img": "img/03.webp",
+   "audio": "audio/p008.mp3",
+   "wordAudio": "audio/p007.mp3"
+  },
+  {
+   "group": "-at family",
+   "text": "See the bat.",
+   "word": "bat",
+   "img": "img/04.webp",
+   "audio": "audio/p010.mp3",
+   "wordAudio": "audio/p009.mp3"
+  },
+  {
+   "group": "-at family",
+   "text": "Look at the mat.",
+   "word": "mat",
+   "img": "img/05.webp",
+   "audio": "audio/p012.mp3",
+   "wordAudio": "audio/p011.mp3"
+  },
+  {
+   "group": "-at family",
+   "text": "I see Pat.",
+   "word": "Pat",
+   "img": "img/06.webp",
+   "audio": "audio/p014.mp3",
+   "wordAudio": "audio/p013.mp3"
+  },
+  {
+   "group": "-am family",
+   "text": "Look at the ham.",
+   "word": "ham",
+   "img": "img/07.webp",
+   "audio": "audio/p019.mp3",
+   "wordAudio": "audio/p018.mp3"
+  },
+  {
+   "group": "-am family",
+   "text": "See the jam.",
+   "word": "jam",
+   "img": "img/08.webp",
+   "audio": "audio/p021.mp3",
+   "wordAudio": "audio/p020.mp3"
+  },
+  {
+   "group": "-am family",
+   "text": "I see a yam.",
+   "word": "yam",
+   "img": "img/09.webp",
+   "audio": "audio/p023.mp3",
+   "wordAudio": "audio/p022.mp3"
+  },
+  {
+   "group": "-am family",
+   "text": "Look at Sam.",
+   "word": "Sam",
+   "img": "img/10.webp",
+   "audio": "audio/p025.mp3",
+   "wordAudio": "audio/p024.mp3"
+  },
+  {
+   "group": "-am family",
+   "text": "Look! A clam.",
+   "word": "clam",
+   "img": "img/11.webp",
+   "audio": "audio/p027.mp3",
+   "wordAudio": "audio/p026.mp3"
+  },
+  {
+   "group": "-am family",
+   "text": "I see a ram.",
+   "word": "ram",
+   "img": "img/12.webp",
+   "audio": "audio/p029.mp3",
+   "wordAudio": "audio/p028.mp3"
+  },
+  {
+   "group": "-an family",
+   "text": "Look at the can.",
+   "word": "can",
+   "img": "img/13.webp",
+   "audio": "audio/p034.mp3",
+   "wordAudio": "audio/p033.mp3"
+  },
+  {
+   "group": "-an family",
+   "text": "See the man.",
+   "word": "man",
+   "img": "img/14.webp",
+   "audio": "audio/p036.mp3",
+   "wordAudio": "audio/p035.mp3"
+  },
+  {
+   "group": "-an family",
+   "text": "I see a fan.",
+   "word": "fan",
+   "img": "img/15.webp",
+   "audio": "audio/p038.mp3",
+   "wordAudio": "audio/p037.mp3"
+  },
+  {
+   "group": "-an family",
+   "text": "Look at the pan.",
+   "word": "pan",
+   "img": "img/16.webp",
+   "audio": "audio/p040.mp3",
+   "wordAudio": "audio/p039.mp3"
+  },
+  {
+   "group": "-an family",
+   "text": "See the van.",
+   "word": "van",
+   "img": "img/17.webp",
+   "audio": "audio/p042.mp3",
+   "wordAudio": "audio/p041.mp3"
+  },
+  {
+   "group": "-an family",
+   "text": "I see the plan.",
+   "word": "plan",
+   "img": "img/18.webp",
+   "audio": "audio/p044.mp3",
+   "wordAudio": "audio/p043.mp3"
+  },
+  {
+   "group": "-ag family",
+   "text": "I see the bag.",
+   "word": "bag",
+   "img": "img/19.webp",
+   "audio": "audio/p049.mp3",
+   "wordAudio": "audio/p048.mp3"
+  },
+  {
+   "group": "-ag family",
+   "text": "Look at the rag.",
+   "word": "rag",
+   "img": "img/20.webp",
+   "audio": "audio/p051.mp3",
+   "wordAudio": "audio/p050.mp3"
+  },
+  {
+   "group": "-ag family",
+   "text": "See the tag.",
+   "word": "tag",
+   "img": "img/21.webp",
+   "audio": "audio/p053.mp3",
+   "wordAudio": "audio/p052.mp3"
+  },
+  {
+   "group": "-ag family",
+   "text": "I see a nag.",
+   "word": "nag",
+   "img": "img/22.webp",
+   "audio": "audio/p055.mp3",
+   "wordAudio": "audio/p054.mp3"
+  },
+  {
+   "group": "-ag family",
+   "text": "Look! A stag!",
+   "word": "stag",
+   "img": "img/23.webp",
+   "audio": "audio/p057.mp3",
+   "wordAudio": "audio/p056.mp3"
+  },
+  {
+   "group": "-ag family",
+   "text": "See the flag.",
+   "word": "flag",
+   "img": "img/24.webp",
+   "audio": "audio/p059.mp3",
+   "wordAudio": "audio/p058.mp3"
+  },
+  {
+   "group": "-ap family",
+   "text": "See the cap.",
+   "word": "cap",
+   "img": "img/25.webp",
+   "audio": "audio/p064.mp3",
+   "wordAudio": "audio/p063.mp3"
+  },
+  {
+   "group": "-ap family",
+   "text": "Look! I see sap.",
+   "word": "sap",
+   "img": "img/26.webp",
+   "audio": "audio/p066.mp3",
+   "wordAudio": "audio/p065.mp3"
+  },
+  {
+   "group": "-ap family",
+   "text": "See the map.",
+   "word": "map",
+   "img": "img/27.webp",
+   "audio": "audio/p068.mp3",
+   "wordAudio": "audio/p067.mp3"
+  },
+  {
+   "group": "-ap family",
+   "text": "Look at the tap.",
+   "word": "tap",
+   "img": "img/28.webp",
+   "audio": "audio/p070.mp3",
+   "wordAudio": "audio/p069.mp3"
+  },
+  {
+   "group": "-ap family",
+   "text": "I clap.",
+   "word": "clap",
+   "img": "img/29.webp",
+   "audio": "audio/p072.mp3",
+   "wordAudio": "audio/p071.mp3"
+  },
+  {
+   "group": "-ap family",
+   "text": "Look! A trap!",
+   "word": "trap",
+   "img": "img/30.webp",
+   "audio": "audio/p074.mp3",
+   "wordAudio": "audio/p073.mp3"
+  },
+  {
+   "group": "-ab family",
+   "text": "Look at the cab.",
+   "word": "cab",
+   "img": "img/31.webp",
+   "audio": "audio/p079.mp3",
+   "wordAudio": "audio/p078.mp3"
+  },
+  {
+   "group": "-ab family",
+   "text": "See the lab.",
+   "word": "lab",
+   "img": "img/32.webp",
+   "audio": "audio/p081.mp3",
+   "wordAudio": "audio/p080.mp3"
+  },
+  {
+   "group": "-ab family",
+   "text": "I see a tab.",
+   "word": "tab",
+   "img": "img/33.webp",
+   "audio": "audio/p083.mp3",
+   "wordAudio": "audio/p082.mp3"
+  },
+  {
+   "group": "-ab family",
+   "text": "I gab.",
+   "word": "gab",
+   "img": "img/34.webp",
+   "audio": "audio/p085.mp3",
+   "wordAudio": "audio/p084.mp3"
+  },
+  {
+   "group": "-ab family",
+   "text": "I jab.",
+   "word": "jab",
+   "img": "img/35.webp",
+   "audio": "audio/p087.mp3",
+   "wordAudio": "audio/p086.mp3"
+  },
+  {
+   "group": "-ab family",
+   "text": "Look at the crab.",
+   "word": "crab",
+   "img": "img/36.webp",
+   "audio": "audio/p089.mp3",
+   "wordAudio": "audio/p088.mp3"
+  },
+  {
+   "group": "-ack family",
+   "text": "Look at the tack.",
+   "word": "tack",
+   "img": "img/37.webp",
+   "audio": "audio/p094.mp3",
+   "wordAudio": "audio/p093.mp3"
+  },
+  {
+   "group": "-ack family",
+   "text": "I see a sack.",
+   "word": "sack",
+   "img": "img/38.webp",
+   "audio": "audio/p096.mp3",
+   "wordAudio": "audio/p095.mp3"
+  },
+  {
+   "group": "-ack family",
+   "text": "Look! A rack.",
+   "word": "rack",
+   "img": "img/39.webp",
+   "audio": "audio/p098.mp3",
+   "wordAudio": "audio/p097.mp3"
+  },
+  {
+   "group": "-ack family",
+   "text": "Look at the back.",
+   "word": "back",
+   "img": "img/40.webp",
+   "audio": "audio/p100.mp3",
+   "wordAudio": "audio/p099.mp3"
+  },
+  {
+   "group": "-ack family",
+   "text": "See the snack.",
+   "word": "snack",
+   "img": "img/41.webp",
+   "audio": "audio/p102.mp3",
+   "wordAudio": "audio/p101.mp3"
+  },
+  {
+   "group": "-ack family",
+   "text": "Look! A crack!",
+   "word": "crack",
+   "img": "img/42.webp",
+   "audio": "audio/p104.mp3",
+   "wordAudio": "audio/p103.mp3"
+  }
+ ]
+}

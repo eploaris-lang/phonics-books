@@ -1,0 +1,120 @@
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  body {
+    background-color: #1e293b;
+    display: flex; justify-content: center; align-items: center;
+    min-height: 100vh; min-height: 100dvh;
+    font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+    overflow: hidden;
+  }
+  #ebook-container {
+    width: 100vw; height: 100vh; height: 100dvh;
+    max-width: 450px; max-height: 820px;
+    background: #ffffff; position: relative;
+    display: flex; flex-direction: column;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5); overflow: hidden;
+  }
+  @media (min-width: 451px) { #ebook-container { border-radius: 24px; height: 92vh; } }
+
+  /* 상단 바 */
+  header { background: #ffedd5; border-bottom: 2px solid #fed7aa; z-index: 10; padding: 10px 12px 8px; }
+  .row { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+  .left { display: flex; gap: 6px; align-items: center; }
+  .page-badge { background: #f97316; color: #fff; font-weight: 800; padding: 5px 11px; border-radius: 16px; font-size: 14px; white-space: nowrap; }
+  .fam-badge { color: #9a3412; font-weight: 800; font-size: 15px; white-space: nowrap; font-family: 'Andika', sans-serif; }
+  .ctrl-btn {
+    background: #fff; border: 2px solid #fdba74; color: #ea580c;
+    padding: 6px 11px; border-radius: 14px; font-size: 13px; font-weight: 800;
+    cursor: pointer; white-space: nowrap; font-family: inherit;
+  }
+  .ctrl-btn.active { background: #ea580c; color: #fff; border-color: #ea580c; }
+
+  /* 속도 조절 */
+  .speed-row { margin-top: 8px; gap: 8px; }
+  .speed-label { font-size: 13px; font-weight: 800; color: #0369a1; white-space: nowrap; }
+  .step-btn {
+    width: 34px; height: 34px; flex: none; border-radius: 50%;
+    border: 2px solid #38bdf8; background: #fff; color: #0284c7;
+    font-size: 20px; font-weight: 900; line-height: 1; cursor: pointer;
+  }
+  .step-btn:active { background: #0284c7; color: #fff; }
+  #speed { flex: 1; accent-color: #0284c7; height: 30px; cursor: pointer; }
+  .speed-val {
+    min-width: 54px; text-align: center; background: #0284c7; color: #fff;
+    font-weight: 800; font-size: 14px; padding: 5px 0; border-radius: 12px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* 메인 */
+  main {
+    flex: 1; display: flex; flex-direction: column; justify-content: space-between; align-items: center;
+    padding: 12px 14px 18px; position: relative; touch-action: pan-y; user-select: none; -webkit-user-select: none; min-height: 0;
+  }
+  .image-box {
+    width: 100%; flex: 1; min-height: 0;
+    display: flex; justify-content: center; align-items: center;
+    background: #fff; border-radius: 18px; border: 2px solid #f1f5f9;
+    margin-bottom: 12px; overflow: hidden;
+  }
+  #page-image { max-width: 88%; max-height: 92%; object-fit: contain; display: block; }
+
+  /* 문장 카드 — 글자 크게 */
+  .sentence-card {
+    width: 100%; background: #f0f9ff; border: 3px solid #bae6fd; border-radius: 22px;
+    padding: 18px 10px 14px; text-align: center; cursor: pointer;
+    transition: transform 0.15s, background-color 0.2s;
+  }
+  .sentence-card:active { transform: scale(0.97); }
+  .sentence-card.speaking { background: #fef08a; border-color: #eab308; }
+  .sentence-text {
+    font-family: 'Andika', 'Apple SD Gothic Neo', sans-serif;
+    font-size: clamp(34px, 10.4vw, 48px); line-height: 1.15; white-space: nowrap;
+    font-weight: 700; color: #0f172a; word-break: keep-all;
+  }
+  .highlight-word {
+    color: #e11d48; text-decoration: underline; text-decoration-thickness: 4px; text-underline-offset: 6px;
+    border-radius: 10px; padding: 0 4px; cursor: pointer;
+  }
+  .highlight-word.speaking { background: #fecdd3; }
+  .sub-hint { margin-top: 10px; font-size: 14px; color: #0284c7; font-weight: 700; line-height: 1.4; }
+
+  /* 좌우 버튼 */
+  .nav-btn {
+    position: absolute; top: 38%; transform: translateY(-50%);
+    width: 48px; height: 48px; border-radius: 50%;
+    background: rgba(255,255,255,0.92); border: 2px solid #cbd5e1; color: #334155;
+    font-size: 24px; font-weight: 900; display: flex; justify-content: center; align-items: center;
+    cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.15); z-index: 20;
+  }
+  .nav-btn:active { background: #f1f5f9; transform: translateY(-50%) scale(0.92); }
+  #prev-btn { left: 8px; } #next-btn { right: 8px; }
+  .nav-btn:disabled { opacity: 0.25; pointer-events: none; }
+
+  /* 시작 화면 */
+  #start-overlay {
+    position: absolute; inset: 0; background: rgba(15,23,42,0.94); color: #fff; z-index: 50;
+    display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 28px; text-align: center;
+  }
+  #start-overlay h1 { font-size: 28px; margin-bottom: 14px; color: #fde047; }
+  #start-overlay p { font-size: 17px; line-height: 1.65; color: #e2e8f0; margin-bottom: 22px; }
+  .books { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 24px; }
+  .books button {
+    font-family: 'Andika', sans-serif; font-size: 17px; font-weight: 700;
+    background: #334155; color: #fff; border: 2px solid #475569; border-radius: 14px; padding: 8px 12px; cursor: pointer;
+  }
+  .books button.sel { background: #fde047; color: #0f172a; border-color: #fde047; }
+  .btn-start {
+    background: #22c55e; color: #fff; border: none; padding: 16px 28px; font-size: 21px; font-weight: 800;
+    border-radius: 32px; cursor: pointer; width: 100%; box-shadow: 0 6px 20px rgba(34,197,94,0.45); font-family: inherit;
+  }
+  .btn-start:active { transform: scale(0.96); }
+  .tts-opt { margin-top: 18px; font-size: 14px; color: #cbd5e1; display: flex; gap: 8px; align-items: center; cursor: pointer; }
+  .tts-opt input { width: 20px; height: 20px; accent-color: #22c55e; }
+
+  @media (max-height: 640px) {
+    .sentence-text { font-size: clamp(34px, 10vw, 44px); }
+    .sentence-card { padding: 12px 8px 10px; }
+    .sub-hint { display: none; }
+  }
+  .home-btn { text-decoration: none; font-size: 18px; line-height: 1; padding: 4px 6px; border-radius: 10px; background: #fff; border: 2px solid #fdba74; }
+  .shelf-link { margin-top: 14px; color: #94a3b8; font-size: 14px; text-decoration: none; }
+  .load-msg { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #fff; background: #0f172a; z-index: 60; padding: 24px; text-align: center; line-height: 1.6; }

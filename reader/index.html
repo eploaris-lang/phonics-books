@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>파닉스 리더</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Andika:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="reader.css">
+</head>
+<body>
+<div id="ebook-container">
+  <div class="load-msg" id="load-msg">책을 불러오는 중…</div>
+
+  <div id="start-overlay">
+    <h1 id="book-title">📖 파닉스 리더</h1>
+    <p>손가락으로 화면을 옆으로 밀거나<br><b>&lt; &gt;</b> 버튼을 눌러 책을 읽어보세요!<br>어디서부터 읽을까요?</p>
+    <div class="books" id="books"></div>
+    <button class="btn-start" id="start-btn">▶ 책 읽기 시작!</button>
+    <label class="tts-opt"><input type="checkbox" id="tts-check"> 소리가 안 나면 체크 → 기기 음성으로 읽기</label>
+    <a class="shelf-link" href="../">‹ 책장으로</a>
+  </div>
+
+  <header>
+    <div class="row">
+      <div class="left">
+        <a class="home-btn" href="../" aria-label="책장으로">🏠</a>
+        <span class="page-badge" id="page-indicator">1 / 1</span>
+        <span class="fam-badge" id="fam-badge"></span>
+      </div>
+      <button class="ctrl-btn" id="auto-play-btn">🔄 자동 OFF</button>
+    </div>
+    <div class="row speed-row">
+      <span class="speed-label">🐢 속도</span>
+      <button class="step-btn" id="slower" aria-label="느리게">−</button>
+      <input type="range" id="speed" min="0.5" max="1.5" step="0.05" value="1" aria-label="읽기 속도">
+      <button class="step-btn" id="faster" aria-label="빠르게">+</button>
+      <span class="speed-val" id="speed-val">1.00x</span>
+    </div>
+  </header>
+
+  <main id="swipe-area">
+    <button class="nav-btn" id="prev-btn" aria-label="이전 쪽">&lt;</button>
+    <button class="nav-btn" id="next-btn" aria-label="다음 쪽">&gt;</button>
+    <div class="image-box"><img id="page-image" alt=""></div>
+    <div class="sentence-card" id="sentence-card">
+      <div class="sentence-text" id="sentence-text"></div>
+      <div class="sub-hint">🔊 문장을 누르면 다시 읽어요 · 빨간 낱말은 낱말만</div>
+    </div>
+  </main>
+</div>
+<audio id="player" preload="auto" playsinline></audio>
+<script src="reader.js"></script>
+</body>
+</html>
