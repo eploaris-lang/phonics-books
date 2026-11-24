@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>단어 따라 읽기</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Andika:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="repeat.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- 시작 화면 -->
+  <div class="overlay" id="setup">
+    <h1>🗣️ 단어 따라 읽기</h1>
+    <p class="lead" id="book-title">단어를 듣고, 초록색이 되면 따라 말해요!</p>
+
+    <div class="opt">
+      <div class="opt-title">어떤 단어를 할까요?</div>
+      <div class="chips" id="groups"></div>
+    </div>
+
+    <div class="opt">
+      <div class="opt-title">따라 말할 시간 <b id="gap-val">3초</b></div>
+      <input type="range" id="gap" min="1.5" max="8" step="0.5" value="3" aria-label="따라 말할 시간">
+    </div>
+
+    <div class="opt">
+      <div class="opt-title">한 단어를 몇 번?</div>
+      <div class="chips" id="reps">
+        <button data-v="1" class="sel">1번</button><button data-v="2">2번</button><button data-v="3">3번</button>
+      </div>
+    </div>
+
+    <div class="opt">
+      <div class="opt-title">순서</div>
+      <div class="chips" id="order">
+        <button data-v="seq" class="sel">책 순서대로</button><button data-v="shuffle">섞어서</button>
+      </div>
+    </div>
+
+    <div class="opt rec-opt">
+      <span>🎤 내 목소리 녹음하기<small>원어민 소리와 내 목소리가 한 파일로 저장돼요</small></span>
+      <button class="switch" id="rec-switch" role="switch" aria-checked="false" aria-label="녹음하기"></button>
+    </div>
+
+    <button class="go" id="start">▶ 시작!</button>
+    <p class="err" id="err"></p>
+    <div class="links"><a href="../">‹ 책장</a><a id="read-link" href="#">📖 책 읽기</a></div>
+  </div>
+
+  <!-- 끝 화면 -->
+  <div class="overlay done hidden" id="done">
+    <h1>잘했어요! ⭐</h1>
+    <p class="lead" id="done-msg"></p>
+    <div id="rec-result" class="hidden" style="width:100%">
+      <audio id="playback" controls playsinline></audio>
+      <div class="row">
+        <button class="save" id="save">📥 기기에 저장</button>
+        <button class="share" id="share">📤 보내기</button>
+      </div>
+      <p class="hint" id="save-hint">아이폰·아이패드: 저장 후 '파일' 앱 &gt; 다운로드에서 찾을 수 있어요.<br>안드로이드: '내 파일' &gt; 다운로드 폴더에 저장돼요.</p>
+    </div>
+    <div class="row">
+      <button class="again" id="again">🔁 다시 하기</button>
+      <button class="home" id="to-setup">⚙️ 처음 화면</button>
+    </div>
+  </div>
+
+  <header>
+    <div class="left">
+      <a class="home-btn" href="../" aria-label="책장으로">🏠</a>
+      <span class="badge" id="count">1 / 1</span>
+      <span class="group" id="group"></span>
+    </div>
+    <div class="rec" id="rec"><i></i><span id="rec-time">0:00</span></div>
+  </header>
+
+  <main>
+    <div class="image-box"><img id="img" alt=""></div>
+    <div class="word-card" id="card">
+      <div class="word" id="word"></div>
+      <div class="status" id="status"></div>
+      <div class="bar"><div id="bar"></div></div>
+    </div>
+    <div class="controls">
+      <button class="btn pause" id="pause">⏸ 잠깐 멈춤</button>
+      <button class="btn stop" id="stop">⏹ 끝내기</button>
+    </div>
+  </main>
+</div>
+<script src="repeat.js"></script>
+</body>
+</html>

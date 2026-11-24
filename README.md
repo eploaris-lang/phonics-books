@@ -4,6 +4,7 @@
 
 - 책장: `https://<아이디>.github.io/phonics-books/`
 - 책 바로가기: `https://<아이디>.github.io/phonics-books/reader/?book=short-a`
+- 단어 따라 읽기: `https://<아이디>.github.io/phonics-books/repeat/?book=short-a`
 
 ## 폴더 구조
 
@@ -12,6 +13,7 @@ phonics-books/
 ├─ index.html          책장 (books.json을 읽어 목록 표시)
 ├─ books.json          책 목록
 ├─ reader/             공용 뷰어 — 모든 책이 함께 씀
+├─ repeat/             단어 따라 읽기 (마이크 녹음·저장) — book.json의 word/wordAudio 사용
 │  ├─ index.html
 │  ├─ reader.css
 │  └─ reader.js
@@ -63,3 +65,10 @@ Settings → Pages → Build and deployment → Source: **Deploy from a branch**
 
 - 내 컴퓨터에서 `index.html`을 더블클릭해 열면 책 목록이 안 보일 수 있다 (브라우저가 로컬 파일 읽기를 막음). GitHub Pages에 올리면 정상 동작.
 - 공개 레포의 Pages 사이트는 주소를 아는 누구나 볼 수 있다. 교재 이용 범위를 확인한 뒤 올릴 것.
+
+## 단어 따라 읽기 (repeat/)
+
+- 책의 `word` + `wordAudio`를 모아 단어 소리 → 따라 말할 시간(1.5~8초) → 다음 단어 순서로 진행
+- 묶음 선택, 반복 횟수(1~3번), 순서(책 순서/섞기) 설정
+- 녹음을 켜면 원어민 소리와 마이크 소리가 한 파일로 녹음되고, 끝나면 들어 보기·기기에 저장·보내기(공유) 가능
+- 마이크는 https 주소(GitHub Pages)에서만 동작. Claude 미리보기 등 다른 사이트 안에 넣은 화면에서는 막힐 수 있음
