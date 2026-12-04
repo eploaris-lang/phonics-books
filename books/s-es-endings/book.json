@@ -1,0 +1,245 @@
+{
+ "title": "-s and -es Endings",
+ "pages": [
+  {
+   "group": "-s words 1",
+   "text": "He can make a stack of bricks.",
+   "word": "bricks",
+   "img": "img/01.webp",
+   "audio": "audio/p004.mp3",
+   "wordAudio": "audio/p003.mp3"
+  },
+  {
+   "group": "-s words 1",
+   "text": "The man chops the meat.",
+   "word": "chops",
+   "img": "img/02.webp",
+   "audio": "audio/p006.mp3",
+   "wordAudio": "audio/p005.mp3"
+  },
+  {
+   "group": "-s words 1",
+   "text": "She will clean all the chairs.",
+   "word": "chairs",
+   "img": "img/03.webp",
+   "audio": "audio/p008.mp3",
+   "wordAudio": "audio/p007.mp3"
+  },
+  {
+   "group": "-s words 1",
+   "text": "She has two lights to see in the cave.",
+   "word": "lights",
+   "img": "img/04.webp",
+   "audio": "audio/p010.mp3",
+   "wordAudio": "audio/p009.mp3"
+  },
+  {
+   "group": "-s words 1",
+   "text": "He plays in the sand at the beach.",
+   "word": "plays",
+   "img": "img/05.webp",
+   "audio": "audio/p012.mp3",
+   "wordAudio": "audio/p011.mp3"
+  },
+  {
+   "group": "-s words 1",
+   "text": "He will put away all of the pots.",
+   "word": "pots",
+   "img": "img/06.webp",
+   "audio": "audio/p014.mp3",
+   "wordAudio": "audio/p013.mp3"
+  },
+  {
+   "group": "-s words 2",
+   "text": "She rides a brown horse.",
+   "word": "rides",
+   "img": "img/07.webp",
+   "audio": "audio/p019.mp3",
+   "wordAudio": "audio/p018.mp3"
+  },
+  {
+   "group": "-s words 2",
+   "text": "He cooks a hot dog over the fire.",
+   "word": "cooks",
+   "img": "img/08.webp",
+   "audio": "audio/p021.mp3",
+   "wordAudio": "audio/p020.mp3"
+  },
+  {
+   "group": "-s words 2",
+   "text": "She reads the book to him.",
+   "word": "reads",
+   "img": "img/09.webp",
+   "audio": "audio/p023.mp3",
+   "wordAudio": "audio/p022.mp3"
+  },
+  {
+   "group": "-s words 2",
+   "text": "He wipes the dish with the rag.",
+   "word": "wipes",
+   "img": "img/10.webp",
+   "audio": "audio/p025.mp3",
+   "wordAudio": "audio/p024.mp3"
+  },
+  {
+   "group": "-s words 2",
+   "text": "The boy drinks his juice box.",
+   "word": "drinks",
+   "img": "img/11.webp",
+   "audio": "audio/p027.mp3",
+   "wordAudio": "audio/p026.mp3"
+  },
+  {
+   "group": "-s words 2",
+   "text": "He sleds down the steep hill.",
+   "word": "sleds",
+   "img": "img/12.webp",
+   "audio": "audio/p029.mp3",
+   "wordAudio": "audio/p028.mp3"
+  },
+  {
+   "group": "-s words 3",
+   "text": "The little boy waits for the bus.",
+   "word": "waits",
+   "img": "img/13.webp",
+   "audio": "audio/p034.mp3",
+   "wordAudio": "audio/p033.mp3"
+  },
+  {
+   "group": "-s words 3",
+   "text": "He sleeps at his desk.",
+   "word": "sleeps",
+   "img": "img/14.webp",
+   "audio": "audio/p036.mp3",
+   "wordAudio": "audio/p035.mp3"
+  },
+  {
+   "group": "-s words 3",
+   "text": "She eats her lunch on the plane.",
+   "word": "eats",
+   "img": "img/15.webp",
+   "audio": "audio/p038.mp3",
+   "wordAudio": "audio/p037.mp3"
+  },
+  {
+   "group": "-s words 3",
+   "text": "The girl shakes out the rug.",
+   "word": "shakes",
+   "img": "img/16.webp",
+   "audio": "audio/p040.mp3",
+   "wordAudio": "audio/p039.mp3"
+  },
+  {
+   "group": "-s words 3",
+   "text": "He calls the crew for lunch.",
+   "word": "calls",
+   "img": "img/17.webp",
+   "audio": "audio/p042.mp3",
+   "wordAudio": "audio/p041.mp3"
+  },
+  {
+   "group": "-s words 3",
+   "text": "The cook cuts the ham.",
+   "word": "cuts",
+   "img": "img/18.webp",
+   "audio": "audio/p044.mp3",
+   "wordAudio": "audio/p043.mp3"
+  },
+  {
+   "group": "-es words 1",
+   "text": "She fixes the pipe.",
+   "word": "fixes",
+   "img": "img/19.webp",
+   "audio": "audio/p049.mp3",
+   "wordAudio": "audio/p048.mp3"
+  },
+  {
+   "group": "-es words 1",
+   "text": "She kisses the tall boy.",
+   "word": "kisses",
+   "img": "img/20.webp",
+   "audio": "audio/p051.mp3",
+   "wordAudio": "audio/p050.mp3"
+  },
+  {
+   "group": "-es words 1",
+   "text": "The dog fetches the little ball.",
+   "word": "fetches",
+   "img": "img/21.webp",
+   "audio": "audio/p053.mp3",
+   "wordAudio": "audio/p052.mp3"
+  },
+  {
+   "group": "-es words 1",
+   "text": "She mixes with a fork and a spoon.",
+   "word": "mixes",
+   "img": "img/22.webp",
+   "audio": "audio/p055.mp3",
+   "wordAudio": "audio/p054.mp3"
+  },
+  {
+   "group": "-es words 1",
+   "text": "The man fishes on a nice day.",
+   "word": "fishes",
+   "img": "img/23.webp",
+   "audio": "audio/p057.mp3",
+   "wordAudio": "audio/p056.mp3"
+  },
+  {
+   "group": "-es words 1",
+   "text": "The man in blue marches with a drum.",
+   "word": "marches",
+   "img": "img/24.webp",
+   "audio": "audio/p059.mp3",
+   "wordAudio": "audio/p058.mp3"
+  },
+  {
+   "group": "-es words 2",
+   "text": "He catches a big fish.",
+   "word": "catches",
+   "img": "img/25.webp",
+   "audio": "audio/p064.mp3",
+   "wordAudio": "audio/p063.mp3"
+  },
+  {
+   "group": "-es words 2",
+   "text": "The dishes are on the stove.",
+   "word": "dishes",
+   "img": "img/26.webp",
+   "audio": "audio/p066.mp3",
+   "wordAudio": "audio/p065.mp3"
+  },
+  {
+   "group": "-es words 2",
+   "text": "He has two boxes to sort.",
+   "word": "boxes",
+   "img": "img/27.webp",
+   "audio": "audio/p068.mp3",
+   "wordAudio": "audio/p067.mp3"
+  },
+  {
+   "group": "-es words 2",
+   "text": "This man splashes in the sea.",
+   "word": "splashes",
+   "img": "img/28.webp",
+   "audio": "audio/p070.mp3",
+   "wordAudio": "audio/p069.mp3"
+  },
+  {
+   "group": "-es words 2",
+   "text": "He will pick four peaches for lunch.",
+   "word": "peaches",
+   "img": "img/29.webp",
+   "audio": "audio/p072.mp3",
+   "wordAudio": "audio/p071.mp3"
+  },
+  {
+   "group": "-es words 2",
+   "text": "His bike crashes into the lake.",
+   "word": "crashes",
+   "img": "img/30.webp",
+   "audio": "audio/p074.mp3",
+   "wordAudio": "audio/p073.mp3"
+  }
+ ]
+}

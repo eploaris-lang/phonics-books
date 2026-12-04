@@ -1,0 +1,245 @@
+{
+ "title": "Contractions",
+ "pages": [
+  {
+   "group": "contractions 1",
+   "text": "I’m flying my brand new kite.",
+   "word": "I’m",
+   "img": "img/01.webp",
+   "audio": "audio/p004.mp3",
+   "wordAudio": "audio/p003.mp3"
+  },
+  {
+   "group": "contractions 1",
+   "text": "You’re having a hard time with that ink.",
+   "word": "you’re",
+   "img": "img/02.webp",
+   "audio": "audio/p006.mp3",
+   "wordAudio": "audio/p005.mp3"
+  },
+  {
+   "group": "contractions 1",
+   "text": "He’s blowing a big bubble.",
+   "word": "he’s",
+   "img": "img/03.webp",
+   "audio": "audio/p008.mp3",
+   "wordAudio": "audio/p007.mp3"
+  },
+  {
+   "group": "contractions 1",
+   "text": "She’s drying her hair.",
+   "word": "she’s",
+   "img": "img/04.webp",
+   "audio": "audio/p010.mp3",
+   "wordAudio": "audio/p009.mp3"
+  },
+  {
+   "group": "contractions 1",
+   "text": "It’s a very big mess.",
+   "word": "it’s",
+   "img": "img/05.webp",
+   "audio": "audio/p012.mp3",
+   "wordAudio": "audio/p011.mp3"
+  },
+  {
+   "group": "contractions 1",
+   "text": "They’re riding a bike.",
+   "word": "they’re",
+   "img": "img/06.webp",
+   "audio": "audio/p014.mp3",
+   "wordAudio": "audio/p013.mp3"
+  },
+  {
+   "group": "contractions 2",
+   "text": "It isn’t a very nice day outside.",
+   "word": "isn’t",
+   "img": "img/07.webp",
+   "audio": "audio/p019.mp3",
+   "wordAudio": "audio/p018.mp3"
+  },
+  {
+   "group": "contractions 2",
+   "text": "They haven’t had a turn yet.",
+   "word": "haven’t",
+   "img": "img/08.webp",
+   "audio": "audio/p021.mp3",
+   "wordAudio": "audio/p020.mp3"
+  },
+  {
+   "group": "contractions 2",
+   "text": "I won’t eat that stew!",
+   "word": "won’t",
+   "img": "img/09.webp",
+   "audio": "audio/p023.mp3",
+   "wordAudio": "audio/p022.mp3"
+  },
+  {
+   "group": "contractions 2",
+   "text": "I wouldn’t feed a shark. Would you?",
+   "word": "wouldn’t",
+   "img": "img/10.webp",
+   "audio": "audio/p025.mp3",
+   "wordAudio": "audio/p024.mp3"
+  },
+  {
+   "group": "contractions 2",
+   "text": "He can’t stop mowing the lawn.",
+   "word": "can’t",
+   "img": "img/11.webp",
+   "audio": "audio/p027.mp3",
+   "wordAudio": "audio/p026.mp3"
+  },
+  {
+   "group": "contractions 2",
+   "text": "He doesn’t like it when they throw food at him.",
+   "word": "doesn’t",
+   "img": "img/12.webp",
+   "audio": "audio/p029.mp3",
+   "wordAudio": "audio/p028.mp3"
+  },
+  {
+   "group": "contractions 3",
+   "text": "I bet you’d like to take that stuff off.",
+   "word": "you’d",
+   "img": "img/13.webp",
+   "audio": "audio/p034.mp3",
+   "wordAudio": "audio/p033.mp3"
+  },
+  {
+   "group": "contractions 3",
+   "text": "I’d like her to clean my house too!",
+   "word": "I’d",
+   "img": "img/14.webp",
+   "audio": "audio/p036.mp3",
+   "wordAudio": "audio/p035.mp3"
+  },
+  {
+   "group": "contractions 3",
+   "text": "He’d like to play baseball.",
+   "word": "he’d",
+   "img": "img/15.webp",
+   "audio": "audio/p038.mp3",
+   "wordAudio": "audio/p037.mp3"
+  },
+  {
+   "group": "contractions 3",
+   "text": "She’d like to go home for the day.",
+   "word": "she’d",
+   "img": "img/16.webp",
+   "audio": "audio/p040.mp3",
+   "wordAudio": "audio/p039.mp3"
+  },
+  {
+   "group": "contractions 3",
+   "text": "We’d like to get some ice cream.",
+   "word": "we’d",
+   "img": "img/17.webp",
+   "audio": "audio/p042.mp3",
+   "wordAudio": "audio/p041.mp3"
+  },
+  {
+   "group": "contractions 3",
+   "text": "They’d like to dry off.",
+   "word": "they’d",
+   "img": "img/18.webp",
+   "audio": "audio/p044.mp3",
+   "wordAudio": "audio/p043.mp3"
+  },
+  {
+   "group": "contractions 4",
+   "text": "I’ll give this drawing to my dad.",
+   "word": "I’ll",
+   "img": "img/19.webp",
+   "audio": "audio/p049.mp3",
+   "wordAudio": "audio/p048.mp3"
+  },
+  {
+   "group": "contractions 4",
+   "text": "You’ll each get a turn.",
+   "word": "you’ll",
+   "img": "img/20.webp",
+   "audio": "audio/p051.mp3",
+   "wordAudio": "audio/p050.mp3"
+  },
+  {
+   "group": "contractions 4",
+   "text": "He’ll go on a hike.",
+   "word": "he’ll",
+   "img": "img/21.webp",
+   "audio": "audio/p053.mp3",
+   "wordAudio": "audio/p052.mp3"
+  },
+  {
+   "group": "contractions 4",
+   "text": "She’ll catch the football.",
+   "word": "she’ll",
+   "img": "img/22.webp",
+   "audio": "audio/p055.mp3",
+   "wordAudio": "audio/p054.mp3"
+  },
+  {
+   "group": "contractions 4",
+   "text": "They’ll eat the meal.",
+   "word": "they’ll",
+   "img": "img/23.webp",
+   "audio": "audio/p057.mp3",
+   "wordAudio": "audio/p056.mp3"
+  },
+  {
+   "group": "contractions 4",
+   "text": "We’ll win the sack race!",
+   "word": "we’ll",
+   "img": "img/24.webp",
+   "audio": "audio/p059.mp3",
+   "wordAudio": "audio/p058.mp3"
+  },
+  {
+   "group": "contractions 5",
+   "text": "I’ve been waiting for the flight to start.",
+   "word": "I’ve",
+   "img": "img/25.webp",
+   "audio": "audio/p064.mp3",
+   "wordAudio": "audio/p063.mp3"
+  },
+  {
+   "group": "contractions 5",
+   "text": "They’ve been waiting for him.",
+   "word": "they’ve",
+   "img": "img/26.webp",
+   "audio": "audio/p066.mp3",
+   "wordAudio": "audio/p065.mp3"
+  },
+  {
+   "group": "contractions 5",
+   "text": "You’ve been on the phone a long time.",
+   "word": "you’ve",
+   "img": "img/27.webp",
+   "audio": "audio/p068.mp3",
+   "wordAudio": "audio/p067.mp3"
+  },
+  {
+   "group": "contractions 5",
+   "text": "He’s been resting on the lawn chair.",
+   "word": "he’s",
+   "img": "img/28.webp",
+   "audio": "audio/p070.mp3",
+   "wordAudio": "audio/p069.mp3"
+  },
+  {
+   "group": "contractions 5",
+   "text": "She’s made a yummy treat for all of us.",
+   "word": "she’s",
+   "img": "img/29.webp",
+   "audio": "audio/p072.mp3",
+   "wordAudio": "audio/p071.mp3"
+  },
+  {
+   "group": "contractions 5",
+   "text": "We’ve been waiting to eat that!",
+   "word": "we’ve",
+   "img": "img/30.webp",
+   "audio": "audio/p074.mp3",
+   "wordAudio": "audio/p073.mp3"
+  }
+ ]
+}

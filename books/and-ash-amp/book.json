@@ -1,0 +1,293 @@
+{
+ "title": "and, ash, amp, ang, atch, ank Words",
+ "pages": [
+  {
+   "group": "and words",
+   "text": "The plane will land.",
+   "word": "land",
+   "img": "img/01.webp",
+   "audio": "audio/p004.mp3",
+   "wordAudio": "audio/p003.mp3"
+  },
+  {
+   "group": "and words",
+   "text": "The food she made is bland.",
+   "word": "bland",
+   "img": "img/02.webp",
+   "audio": "audio/p006.mp3",
+   "wordAudio": "audio/p005.mp3"
+  },
+  {
+   "group": "and words",
+   "text": "They can play in a band.",
+   "word": "band",
+   "img": "img/03.webp",
+   "audio": "audio/p008.mp3",
+   "wordAudio": "audio/p007.mp3"
+  },
+  {
+   "group": "and words",
+   "text": "The man is under",
+   "word": "sand",
+   "img": "img/04.webp",
+   "audio": "audio/p010.mp3",
+   "wordAudio": "audio/p009.mp3"
+  },
+  {
+   "group": "and words",
+   "text": "He can throw it with his hand.",
+   "word": "hand",
+   "img": "img/05.webp",
+   "audio": "audio/p012.mp3",
+   "wordAudio": "audio/p011.mp3"
+  },
+  {
+   "group": "and words",
+   "text": "They have to stand and wait.",
+   "word": "stand",
+   "img": "img/06.webp",
+   "audio": "audio/p014.mp3",
+   "wordAudio": "audio/p013.mp3"
+  },
+  {
+   "group": "ang words",
+   "text": "The cook sang a funny tune.",
+   "word": "sang",
+   "img": "img/07.webp",
+   "audio": "audio/p019.mp3",
+   "wordAudio": "audio/p018.mp3"
+  },
+  {
+   "group": "ang words",
+   "text": "This will make a big bang!",
+   "word": "bang",
+   "img": "img/08.webp",
+   "audio": "audio/p021.mp3",
+   "wordAudio": "audio/p020.mp3"
+  },
+  {
+   "group": "ang words",
+   "text": "The man can hang glide up in the sky.",
+   "word": "hang",
+   "img": "img/09.webp",
+   "audio": "audio/p023.mp3",
+   "wordAudio": "audio/p022.mp3"
+  },
+  {
+   "group": "ang words",
+   "text": "This bunch is a nice gang.",
+   "word": "gang",
+   "img": "img/10.webp",
+   "audio": "audio/p025.mp3",
+   "wordAudio": "audio/p024.mp3"
+  },
+  {
+   "group": "ang words",
+   "text": "The snake has a sharp fang.",
+   "word": "fang",
+   "img": "img/11.webp",
+   "audio": "audio/p027.mp3",
+   "wordAudio": "audio/p026.mp3"
+  },
+  {
+   "group": "ang words",
+   "text": "Can you hear the clang of the bell?",
+   "word": "clang",
+   "img": "img/12.webp",
+   "audio": "audio/p029.mp3",
+   "wordAudio": "audio/p028.mp3"
+  },
+  {
+   "group": "amp words",
+   "text": "He can go on the ramp.",
+   "word": "ramp",
+   "img": "img/13.webp",
+   "audio": "audio/p034.mp3",
+   "wordAudio": "audio/p033.mp3"
+  },
+  {
+   "group": "amp words",
+   "text": "She is the champ!",
+   "word": "champ",
+   "img": "img/14.webp",
+   "audio": "audio/p036.mp3",
+   "wordAudio": "audio/p035.mp3"
+  },
+  {
+   "group": "amp words",
+   "text": "The man can fix the lamp.",
+   "word": "lamp",
+   "img": "img/15.webp",
+   "audio": "audio/p038.mp3",
+   "wordAudio": "audio/p037.mp3"
+  },
+  {
+   "group": "amp words",
+   "text": "It is not fun to camp in the rain.",
+   "word": "camp",
+   "img": "img/16.webp",
+   "audio": "audio/p040.mp3",
+   "wordAudio": "audio/p039.mp3"
+  },
+  {
+   "group": "amp words",
+   "text": "He has a cramp in his leg.",
+   "word": "cramp",
+   "img": "img/17.webp",
+   "audio": "audio/p042.mp3",
+   "wordAudio": "audio/p041.mp3"
+  },
+  {
+   "group": "amp words",
+   "text": "There is a girl on the stamp.",
+   "word": "stamp",
+   "img": "img/18.webp",
+   "audio": "audio/p044.mp3",
+   "wordAudio": "audio/p043.mp3"
+  },
+  {
+   "group": "ash words",
+   "text": "He put a dash into the pot.",
+   "word": "dash",
+   "img": "img/19.webp",
+   "audio": "audio/p049.mp3",
+   "wordAudio": "audio/p048.mp3"
+  },
+  {
+   "group": "ash words",
+   "text": "This man has some cash.",
+   "word": "cash",
+   "img": "img/20.webp",
+   "audio": "audio/p051.mp3",
+   "wordAudio": "audio/p050.mp3"
+  },
+  {
+   "group": "ash words",
+   "text": "She has a red sash.",
+   "word": "sash",
+   "img": "img/21.webp",
+   "audio": "audio/p053.mp3",
+   "wordAudio": "audio/p052.mp3"
+  },
+  {
+   "group": "ash words",
+   "text": "She can take out the trash.",
+   "word": "trash",
+   "img": "img/22.webp",
+   "audio": "audio/p055.mp3",
+   "wordAudio": "audio/p054.mp3"
+  },
+  {
+   "group": "ash words",
+   "text": "He will smash it!",
+   "word": "smash",
+   "img": "img/23.webp",
+   "audio": "audio/p057.mp3",
+   "wordAudio": "audio/p056.mp3"
+  },
+  {
+   "group": "ash words",
+   "text": "His bike will crash.",
+   "word": "crash",
+   "img": "img/24.webp",
+   "audio": "audio/p059.mp3",
+   "wordAudio": "audio/p058.mp3"
+  },
+  {
+   "group": "ank words",
+   "text": "The cat can look at the fish tank.",
+   "word": "tank",
+   "img": "img/25.webp",
+   "audio": "audio/p064.mp3",
+   "wordAudio": "audio/p063.mp3"
+  },
+  {
+   "group": "ank words",
+   "text": "The boat sank.",
+   "word": "sank",
+   "img": "img/26.webp",
+   "audio": "audio/p066.mp3",
+   "wordAudio": "audio/p065.mp3"
+  },
+  {
+   "group": "ank words",
+   "text": "The man will try to yank the weed.",
+   "word": "yank",
+   "img": "img/27.webp",
+   "audio": "audio/p068.mp3",
+   "wordAudio": "audio/p067.mp3"
+  },
+  {
+   "group": "ank words",
+   "text": "He drank the pop.",
+   "word": "drank",
+   "img": "img/28.webp",
+   "audio": "audio/p070.mp3",
+   "wordAudio": "audio/p069.mp3"
+  },
+  {
+   "group": "ank words",
+   "text": "It is just a prank.",
+   "word": "prank",
+   "img": "img/29.webp",
+   "audio": "audio/p072.mp3",
+   "wordAudio": "audio/p071.mp3"
+  },
+  {
+   "group": "ank words",
+   "text": "She will thank him for it.",
+   "word": "thank",
+   "img": "img/30.webp",
+   "audio": "audio/p074.mp3",
+   "wordAudio": "audio/p073.mp3"
+  },
+  {
+   "group": "atch words",
+   "text": "I can see the chick hatch.",
+   "word": "hatch",
+   "img": "img/31.webp",
+   "audio": "audio/p079.mp3",
+   "wordAudio": "audio/p078.mp3"
+  },
+  {
+   "group": "atch words",
+   "text": "This is a latch.",
+   "word": "latch",
+   "img": "img/32.webp",
+   "audio": "audio/p081.mp3",
+   "wordAudio": "audio/p080.mp3"
+  },
+  {
+   "group": "atch words",
+   "text": "She will catch it.",
+   "word": "catch",
+   "img": "img/33.webp",
+   "audio": "audio/p083.mp3",
+   "wordAudio": "audio/p082.mp3"
+  },
+  {
+   "group": "atch words",
+   "text": "The sock does not have a match.",
+   "word": "match",
+   "img": "img/34.webp",
+   "audio": "audio/p085.mp3",
+   "wordAudio": "audio/p084.mp3"
+  },
+  {
+   "group": "atch words",
+   "text": "I need to patch my green chair.",
+   "word": "patch",
+   "img": "img/35.webp",
+   "audio": "audio/p087.mp3",
+   "wordAudio": "audio/p086.mp3"
+  },
+  {
+   "group": "atch words",
+   "text": "He will make a big batch.",
+   "word": "batch",
+   "img": "img/36.webp",
+   "audio": "audio/p089.mp3",
+   "wordAudio": "audio/p088.mp3"
+  }
+ ]
+}

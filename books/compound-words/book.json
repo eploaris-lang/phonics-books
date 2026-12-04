@@ -1,0 +1,245 @@
+{
+ "title": "Compound Words",
+ "pages": [
+  {
+   "group": "compound words 1",
+   "text": "They are making hot dogs at a cookout.",
+   "word": "cookout",
+   "img": "img/01.webp",
+   "audio": "audio/p004.mp3",
+   "wordAudio": "audio/p003.mp3"
+  },
+  {
+   "group": "compound words 1",
+   "text": "The man can fix the airplane.",
+   "word": "airplane",
+   "img": "img/02.webp",
+   "audio": "audio/p006.mp3",
+   "wordAudio": "audio/p005.mp3"
+  },
+  {
+   "group": "compound words 1",
+   "text": "He is going to play baseball.",
+   "word": "baseball",
+   "img": "img/03.webp",
+   "audio": "audio/p008.mp3",
+   "wordAudio": "audio/p007.mp3"
+  },
+  {
+   "group": "compound words 1",
+   "text": "She is at a desk in her classroom.",
+   "word": "classroom",
+   "img": "img/04.webp",
+   "audio": "audio/p010.mp3",
+   "wordAudio": "audio/p009.mp3"
+  },
+  {
+   "group": "compound words 1",
+   "text": "The boy has a big backpack.",
+   "word": "backpack",
+   "img": "img/05.webp",
+   "audio": "audio/p012.mp3",
+   "wordAudio": "audio/p011.mp3"
+  },
+  {
+   "group": "compound words 1",
+   "text": "Look at the huge campfire!",
+   "word": "campfire",
+   "img": "img/06.webp",
+   "audio": "audio/p014.mp3",
+   "wordAudio": "audio/p013.mp3"
+  },
+  {
+   "group": "compound words 2",
+   "text": "The sad dog has a funny haircut.",
+   "word": "haircut",
+   "img": "img/07.webp",
+   "audio": "audio/p019.mp3",
+   "wordAudio": "audio/p018.mp3"
+  },
+  {
+   "group": "compound words 2",
+   "text": "He will get the cobweb with a broom.",
+   "word": "cobweb",
+   "img": "img/08.webp",
+   "audio": "audio/p021.mp3",
+   "wordAudio": "audio/p020.mp3"
+  },
+  {
+   "group": "compound words 2",
+   "text": "He is painting the doghouse blue.",
+   "word": "doghouse",
+   "img": "img/09.webp",
+   "audio": "audio/p023.mp3",
+   "wordAudio": "audio/p022.mp3"
+  },
+  {
+   "group": "compound words 2",
+   "text": "He is sledding downhill.",
+   "word": "downhill",
+   "img": "img/10.webp",
+   "audio": "audio/p025.mp3",
+   "wordAudio": "audio/p024.mp3"
+  },
+  {
+   "group": "compound words 2",
+   "text": "The old man has a pink cupcake.",
+   "word": "cupcake",
+   "img": "img/11.webp",
+   "audio": "audio/p027.mp3",
+   "wordAudio": "audio/p026.mp3"
+  },
+  {
+   "group": "compound words 2",
+   "text": "The cat sees the fish in the fish bowl.",
+   "word": "fish bowl",
+   "img": "img/12.webp",
+   "audio": "audio/p029.mp3",
+   "wordAudio": "audio/p028.mp3"
+  },
+  {
+   "group": "compound words 3",
+   "text": "She will cut the firewood with an ax.",
+   "word": "firewood",
+   "img": "img/13.webp",
+   "audio": "audio/p034.mp3",
+   "wordAudio": "audio/p033.mp3"
+  },
+  {
+   "group": "compound words 3",
+   "text": "He slipped and fell downstairs.",
+   "word": "downstairs",
+   "img": "img/14.webp",
+   "audio": "audio/p036.mp3",
+   "wordAudio": "audio/p035.mp3"
+  },
+  {
+   "group": "compound words 3",
+   "text": "The boy is holding the football.",
+   "word": "football",
+   "img": "img/15.webp",
+   "audio": "audio/p038.mp3",
+   "wordAudio": "audio/p037.mp3"
+  },
+  {
+   "group": "compound words 3",
+   "text": "She is standing by the flagpole.",
+   "word": "flagpole",
+   "img": "img/16.webp",
+   "audio": "audio/p040.mp3",
+   "wordAudio": "audio/p039.mp3"
+  },
+  {
+   "group": "compound words 3",
+   "text": "He can put the drainpipe on the house.",
+   "word": "drainpipe",
+   "img": "img/17.webp",
+   "audio": "audio/p042.mp3",
+   "wordAudio": "audio/p041.mp3"
+  },
+  {
+   "group": "compound words 3",
+   "text": "The man is standing on the haystack.",
+   "word": "haystack",
+   "img": "img/18.webp",
+   "audio": "audio/p044.mp3",
+   "wordAudio": "audio/p043.mp3"
+  },
+  {
+   "group": "compound words 4",
+   "text": "He likes to go in his rowboat.",
+   "word": "rowboat",
+   "img": "img/19.webp",
+   "audio": "audio/p049.mp3",
+   "wordAudio": "audio/p048.mp3"
+  },
+  {
+   "group": "compound words 4",
+   "text": "She can put on red lipstick.",
+   "word": "lipstick",
+   "img": "img/20.webp",
+   "audio": "audio/p051.mp3",
+   "wordAudio": "audio/p050.mp3"
+  },
+  {
+   "group": "compound words 4",
+   "text": "He got stuck in quicksand on the way to camp.",
+   "word": "quicksand",
+   "img": "img/21.webp",
+   "audio": "audio/p053.mp3",
+   "wordAudio": "audio/p052.mp3"
+  },
+  {
+   "group": "compound words 4",
+   "text": "The man is feeling seasick.",
+   "word": "seasick",
+   "img": "img/22.webp",
+   "audio": "audio/p055.mp3",
+   "wordAudio": "audio/p054.mp3"
+  },
+  {
+   "group": "compound words 4",
+   "text": "The man is waiting by the mailbox.",
+   "word": "mailbox",
+   "img": "img/23.webp",
+   "audio": "audio/p057.mp3",
+   "wordAudio": "audio/p056.mp3"
+  },
+  {
+   "group": "compound words 4",
+   "text": "They are having a snowball fight.",
+   "word": "snowball",
+   "img": "img/24.webp",
+   "audio": "audio/p059.mp3",
+   "wordAudio": "audio/p058.mp3"
+  },
+  {
+   "group": "compound words 5",
+   "text": "He is reading a big cookbook.",
+   "word": "cookbook",
+   "img": "img/25.webp",
+   "audio": "audio/p064.mp3",
+   "wordAudio": "audio/p063.mp3"
+  },
+  {
+   "group": "compound words 5",
+   "text": "The boy has a new surfboard.",
+   "word": "surfboard",
+   "img": "img/26.webp",
+   "audio": "audio/p066.mp3",
+   "wordAudio": "audio/p065.mp3"
+  },
+  {
+   "group": "compound words 5",
+   "text": "The flashlight will help him see in the dark.",
+   "word": "flashlight",
+   "img": "img/27.webp",
+   "audio": "audio/p068.mp3",
+   "wordAudio": "audio/p067.mp3"
+  },
+  {
+   "group": "compound words 5",
+   "text": "The man with a pig has a pitchfork.",
+   "word": "pitchfork",
+   "img": "img/28.webp",
+   "audio": "audio/p070.mp3",
+   "wordAudio": "audio/p069.mp3"
+  },
+  {
+   "group": "compound words 5",
+   "text": "This man has a bad sunburn.",
+   "word": "sunburn",
+   "img": "img/29.webp",
+   "audio": "audio/p072.mp3",
+   "wordAudio": "audio/p071.mp3"
+  },
+  {
+   "group": "compound words 5",
+   "text": "The cowboy has a tall hat.",
+   "word": "cowboy",
+   "img": "img/30.webp",
+   "audio": "audio/p074.mp3",
+   "wordAudio": "audio/p073.mp3"
+  }
+ ]
+}

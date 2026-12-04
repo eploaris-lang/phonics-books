@@ -1,0 +1,245 @@
+{
+ "title": "Short u Word Families",
+ "pages": [
+  {
+   "group": "-un family",
+   "text": "I see the big hot sun.",
+   "word": "sun",
+   "img": "img/01.webp",
+   "audio": "audio/p004.mp3",
+   "wordAudio": "audio/p003.mp3"
+  },
+  {
+   "group": "-un family",
+   "text": "See my gun.",
+   "word": "gun",
+   "img": "img/02.webp",
+   "audio": "audio/p006.mp3",
+   "wordAudio": "audio/p005.mp3"
+  },
+  {
+   "group": "-un family",
+   "text": "It is a hot dog bun.",
+   "word": "bun",
+   "img": "img/03.webp",
+   "audio": "audio/p008.mp3",
+   "wordAudio": "audio/p007.mp3"
+  },
+  {
+   "group": "-un family",
+   "text": "The men can run.",
+   "word": "run",
+   "img": "img/04.webp",
+   "audio": "audio/p010.mp3",
+   "wordAudio": "audio/p009.mp3"
+  },
+  {
+   "group": "-un family",
+   "text": "It is fun for me!",
+   "word": "fun",
+   "img": "img/05.webp",
+   "audio": "audio/p012.mp3",
+   "wordAudio": "audio/p011.mp3"
+  },
+  {
+   "group": "-un family",
+   "text": "I can see a nun.",
+   "word": "nun",
+   "img": "img/06.webp",
+   "audio": "audio/p014.mp3",
+   "wordAudio": "audio/p013.mp3"
+  },
+  {
+   "group": "-ug family",
+   "text": "It is a hug.",
+   "word": "hug",
+   "img": "img/07.webp",
+   "audio": "audio/p019.mp3",
+   "wordAudio": "audio/p018.mp3"
+  },
+  {
+   "group": "-ug family",
+   "text": "My mug is hot.",
+   "word": "mug",
+   "img": "img/08.webp",
+   "audio": "audio/p021.mp3",
+   "wordAudio": "audio/p020.mp3"
+  },
+  {
+   "group": "-ug family",
+   "text": "I see a little red bug.",
+   "word": "bug",
+   "img": "img/09.webp",
+   "audio": "audio/p023.mp3",
+   "wordAudio": "audio/p022.mp3"
+  },
+  {
+   "group": "-ug family",
+   "text": "He dug it.",
+   "word": "dug",
+   "img": "img/10.webp",
+   "audio": "audio/p025.mp3",
+   "wordAudio": "audio/p024.mp3"
+  },
+  {
+   "group": "-ug family",
+   "text": "The man can hit the rug.",
+   "word": "rug",
+   "img": "img/11.webp",
+   "audio": "audio/p027.mp3",
+   "wordAudio": "audio/p026.mp3"
+  },
+  {
+   "group": "-ug family",
+   "text": "I see a big and little jug.",
+   "word": "jug",
+   "img": "img/12.webp",
+   "audio": "audio/p029.mp3",
+   "wordAudio": "audio/p028.mp3"
+  },
+  {
+   "group": "-um family",
+   "text": "Yum!",
+   "word": "yum",
+   "img": "img/13.webp",
+   "audio": "audio/p034.mp3",
+   "wordAudio": "audio/p033.mp3"
+  },
+  {
+   "group": "-um family",
+   "text": "See the gum pop!",
+   "word": "gum",
+   "img": "img/14.webp",
+   "audio": "audio/p036.mp3",
+   "wordAudio": "audio/p035.mp3"
+  },
+  {
+   "group": "-um family",
+   "text": "He can hum.",
+   "word": "hum",
+   "img": "img/15.webp",
+   "audio": "audio/p038.mp3",
+   "wordAudio": "audio/p037.mp3"
+  },
+  {
+   "group": "-um family",
+   "text": "He is my chum.",
+   "word": "chum",
+   "img": "img/16.webp",
+   "audio": "audio/p040.mp3",
+   "wordAudio": "audio/p039.mp3"
+  },
+  {
+   "group": "-um family",
+   "text": "It is a big red drum.",
+   "word": "drum",
+   "img": "img/17.webp",
+   "audio": "audio/p042.mp3",
+   "wordAudio": "audio/p041.mp3"
+  },
+  {
+   "group": "-um family",
+   "text": "I will shop for a plum.",
+   "word": "plum",
+   "img": "img/18.webp",
+   "audio": "audio/p044.mp3",
+   "wordAudio": "audio/p043.mp3"
+  },
+  {
+   "group": "-ub family",
+   "text": "I see men in a tub.",
+   "word": "tub",
+   "img": "img/19.webp",
+   "audio": "audio/p049.mp3",
+   "wordAudio": "audio/p048.mp3"
+  },
+  {
+   "group": "-ub family",
+   "text": "The cat can rub.",
+   "word": "rub",
+   "img": "img/20.webp",
+   "audio": "audio/p051.mp3",
+   "wordAudio": "audio/p050.mp3"
+  },
+  {
+   "group": "-ub family",
+   "text": "Can you see the little cub?",
+   "word": "cub",
+   "img": "img/21.webp",
+   "audio": "audio/p053.mp3",
+   "wordAudio": "audio/p052.mp3"
+  },
+  {
+   "group": "-ub family",
+   "text": "It is a big sub.",
+   "word": "sub",
+   "img": "img/22.webp",
+   "audio": "audio/p055.mp3",
+   "wordAudio": "audio/p054.mp3"
+  },
+  {
+   "group": "-ub family",
+   "text": "He can get a club.",
+   "word": "club",
+   "img": "img/23.webp",
+   "audio": "audio/p057.mp3",
+   "wordAudio": "audio/p056.mp3"
+  },
+  {
+   "group": "-ub family",
+   "text": "It is a stub.",
+   "word": "stub",
+   "img": "img/24.webp",
+   "audio": "audio/p059.mp3",
+   "wordAudio": "audio/p058.mp3"
+  },
+  {
+   "group": "-uck family",
+   "text": "The duck can go.",
+   "word": "duck",
+   "img": "img/25.webp",
+   "audio": "audio/p064.mp3",
+   "wordAudio": "audio/p063.mp3"
+  },
+  {
+   "group": "-uck family",
+   "text": "You can see the buck.",
+   "word": "buck",
+   "img": "img/26.webp",
+   "audio": "audio/p066.mp3",
+   "wordAudio": "audio/p065.mp3"
+  },
+  {
+   "group": "-uck family",
+   "text": "The pig is in the muck.",
+   "word": "muck",
+   "img": "img/27.webp",
+   "audio": "audio/p068.mp3",
+   "wordAudio": "audio/p067.mp3"
+  },
+  {
+   "group": "-uck family",
+   "text": "The little tot can suck.",
+   "word": "suck",
+   "img": "img/28.webp",
+   "audio": "audio/p070.mp3",
+   "wordAudio": "audio/p069.mp3"
+  },
+  {
+   "group": "-uck family",
+   "text": "He is stuck.",
+   "word": "stuck",
+   "img": "img/29.webp",
+   "audio": "audio/p072.mp3",
+   "wordAudio": "audio/p071.mp3"
+  },
+  {
+   "group": "-uck family",
+   "text": "The man is in a truck.",
+   "word": "truck",
+   "img": "img/30.webp",
+   "audio": "audio/p074.mp3",
+   "wordAudio": "audio/p073.mp3"
+  }
+ ]
+}

@@ -1,0 +1,389 @@
+{
+ "title": "aw, all, oi, oy, ou, ue, ui, ew, dge Words",
+ "pages": [
+  {
+   "group": "all words",
+   "text": "She can call for help.",
+   "word": "call",
+   "img": "img/01.webp",
+   "audio": "audio/p004.mp3",
+   "wordAudio": "audio/p003.mp3"
+  },
+  {
+   "group": "all words",
+   "text": "I see him throw the little red ball.",
+   "word": "ball",
+   "img": "img/02.webp",
+   "audio": "audio/p006.mp3",
+   "wordAudio": "audio/p005.mp3"
+  },
+  {
+   "group": "all words",
+   "text": "That man has a tall hat.",
+   "word": "tall",
+   "img": "img/03.webp",
+   "audio": "audio/p008.mp3",
+   "wordAudio": "audio/p007.mp3"
+  },
+  {
+   "group": "all words",
+   "text": "The clown is on a small trike.",
+   "word": "small",
+   "img": "img/04.webp",
+   "audio": "audio/p010.mp3",
+   "wordAudio": "audio/p009.mp3"
+  },
+  {
+   "group": "all words",
+   "text": "He will make a brick wall.",
+   "word": "wall",
+   "img": "img/05.webp",
+   "audio": "audio/p012.mp3",
+   "wordAudio": "audio/p011.mp3"
+  },
+  {
+   "group": "all words",
+   "text": "I see the man trip and fall.",
+   "word": "fall",
+   "img": "img/06.webp",
+   "audio": "audio/p014.mp3",
+   "wordAudio": "audio/p013.mp3"
+  },
+  {
+   "group": "aw words",
+   "text": "Look what my cat did with its claw!",
+   "word": "claw",
+   "img": "img/07.webp",
+   "audio": "audio/p019.mp3",
+   "wordAudio": "audio/p018.mp3"
+  },
+  {
+   "group": "aw words",
+   "text": "It is time to mow the lawn.",
+   "word": "lawn",
+   "img": "img/08.webp",
+   "audio": "audio/p021.mp3",
+   "wordAudio": "audio/p020.mp3"
+  },
+  {
+   "group": "aw words",
+   "text": "He will cut the wood with a saw.",
+   "word": "saw",
+   "img": "img/09.webp",
+   "audio": "audio/p023.mp3",
+   "wordAudio": "audio/p022.mp3"
+  },
+  {
+   "group": "aw words",
+   "text": "She has a big yawn.",
+   "word": "yawn",
+   "img": "img/10.webp",
+   "audio": "audio/p025.mp3",
+   "wordAudio": "audio/p024.mp3"
+  },
+  {
+   "group": "aw words",
+   "text": "What did the man draw?",
+   "word": "draw",
+   "img": "img/11.webp",
+   "audio": "audio/p027.mp3",
+   "wordAudio": "audio/p026.mp3"
+  },
+  {
+   "group": "aw words",
+   "text": "This man is made of straw.",
+   "word": "straw",
+   "img": "img/12.webp",
+   "audio": "audio/p029.mp3",
+   "wordAudio": "audio/p028.mp3"
+  },
+  {
+   "group": "ue & ui words",
+   "text": "He will drink his juice.",
+   "word": "juice",
+   "img": "img/13.webp",
+   "audio": "audio/p034.mp3",
+   "wordAudio": "audio/p033.mp3"
+  },
+  {
+   "group": "ue & ui words",
+   "text": "That is a lot of glue!",
+   "word": "glue",
+   "img": "img/14.webp",
+   "audio": "audio/p036.mp3",
+   "wordAudio": "audio/p035.mp3"
+  },
+  {
+   "group": "ue & ui words",
+   "text": "She has a pink suit.",
+   "word": "suit",
+   "img": "img/15.webp",
+   "audio": "audio/p038.mp3",
+   "wordAudio": "audio/p037.mp3"
+  },
+  {
+   "group": "ue & ui words",
+   "text": "The funny man has a blue hat.",
+   "word": "blue",
+   "img": "img/16.webp",
+   "audio": "audio/p040.mp3",
+   "wordAudio": "audio/p039.mp3"
+  },
+  {
+   "group": "ue & ui words",
+   "text": "This man will look for a clue.",
+   "word": "clue",
+   "img": "img/17.webp",
+   "audio": "audio/p042.mp3",
+   "wordAudio": "audio/p041.mp3"
+  },
+  {
+   "group": "ue & ui words",
+   "text": "I see him peel the fruit.",
+   "word": "fruit",
+   "img": "img/18.webp",
+   "audio": "audio/p044.mp3",
+   "wordAudio": "audio/p043.mp3"
+  },
+  {
+   "group": "ew words",
+   "text": "He can blow his horn for the new year.",
+   "word": "new",
+   "img": "img/19.webp",
+   "audio": "audio/p049.mp3",
+   "wordAudio": "audio/p048.mp3"
+  },
+  {
+   "group": "ew words",
+   "text": "The cook will smell the stew.",
+   "word": "stew",
+   "img": "img/20.webp",
+   "audio": "audio/p051.mp3",
+   "wordAudio": "audio/p050.mp3"
+  },
+  {
+   "group": "ew words",
+   "text": "Bad dog! Do not chew that!",
+   "word": "chew",
+   "img": "img/21.webp",
+   "audio": "audio/p053.mp3",
+   "wordAudio": "audio/p052.mp3"
+  },
+  {
+   "group": "ew words",
+   "text": "The funny man flew the plane.",
+   "word": "flew",
+   "img": "img/22.webp",
+   "audio": "audio/p055.mp3",
+   "wordAudio": "audio/p054.mp3"
+  },
+  {
+   "group": "ew words",
+   "text": "See how well the plant grew!",
+   "word": "grew",
+   "img": "img/23.webp",
+   "audio": "audio/p057.mp3",
+   "wordAudio": "audio/p056.mp3"
+  },
+  {
+   "group": "ew words",
+   "text": "Do you like what he drew?",
+   "word": "drew",
+   "img": "img/24.webp",
+   "audio": "audio/p059.mp3",
+   "wordAudio": "audio/p058.mp3"
+  },
+  {
+   "group": "ou words",
+   "text": "It is not nice to shout on the phone.",
+   "word": "shout",
+   "img": "img/25.webp",
+   "audio": "audio/p064.mp3",
+   "wordAudio": "audio/p063.mp3"
+  },
+  {
+   "group": "ou words",
+   "text": "Come see his new house!",
+   "word": "house",
+   "img": "img/26.webp",
+   "audio": "audio/p066.mp3",
+   "wordAudio": "audio/p065.mp3"
+  },
+  {
+   "group": "ou words",
+   "text": "Her voice is loud.",
+   "word": "loud",
+   "img": "img/27.webp",
+   "audio": "audio/p068.mp3",
+   "wordAudio": "audio/p067.mp3"
+  },
+  {
+   "group": "ou words",
+   "text": "The little man has a big mouth.",
+   "word": "mouth",
+   "img": "img/28.webp",
+   "audio": "audio/p070.mp3",
+   "wordAudio": "audio/p069.mp3"
+  },
+  {
+   "group": "ou words",
+   "text": "The cook is proud of what he made.",
+   "word": "proud",
+   "img": "img/29.webp",
+   "audio": "audio/p072.mp3",
+   "wordAudio": "audio/p071.mp3"
+  },
+  {
+   "group": "ou words",
+   "text": "It is a dark gray storm cloud.",
+   "word": "cloud",
+   "img": "img/30.webp",
+   "audio": "audio/p074.mp3",
+   "wordAudio": "audio/p073.mp3"
+  },
+  {
+   "group": "ow words",
+   "text": "Wow! Look what she can do!",
+   "word": "wow",
+   "img": "img/31.webp",
+   "audio": "audio/p079.mp3",
+   "wordAudio": "audio/p078.mp3"
+  },
+  {
+   "group": "ow words",
+   "text": "How did he do that trick?",
+   "word": "how",
+   "img": "img/32.webp",
+   "audio": "audio/p081.mp3",
+   "wordAudio": "audio/p080.mp3"
+  },
+  {
+   "group": "ow words",
+   "text": "Do you think the clown is funny?",
+   "word": "clown",
+   "img": "img/33.webp",
+   "audio": "audio/p083.mp3",
+   "wordAudio": "audio/p082.mp3"
+  },
+  {
+   "group": "ow words",
+   "text": "This king has a little crown.",
+   "word": "crown",
+   "img": "img/34.webp",
+   "audio": "audio/p085.mp3",
+   "wordAudio": "audio/p084.mp3"
+  },
+  {
+   "group": "ow words",
+   "text": "I see the man fall down.",
+   "word": "down",
+   "img": "img/35.webp",
+   "audio": "audio/p087.mp3",
+   "wordAudio": "audio/p086.mp3"
+  },
+  {
+   "group": "ow words",
+   "text": "She has a pink gown.",
+   "word": "gown",
+   "img": "img/36.webp",
+   "audio": "audio/p089.mp3",
+   "wordAudio": "audio/p088.mp3"
+  },
+  {
+   "group": "oi & oy words",
+   "text": "He can throw a coin into the hat.",
+   "word": "coin",
+   "img": "img/37.webp",
+   "audio": "audio/p094.mp3",
+   "wordAudio": "audio/p093.mp3"
+  },
+  {
+   "group": "oi & oy words",
+   "text": "Look at this boy skate.",
+   "word": "boy",
+   "img": "img/38.webp",
+   "audio": "audio/p096.mp3",
+   "wordAudio": "audio/p095.mp3"
+  },
+  {
+   "group": "oi & oy words",
+   "text": "He will put some oil in the pan.",
+   "word": "oil",
+   "img": "img/39.webp",
+   "audio": "audio/p098.mp3",
+   "wordAudio": "audio/p097.mp3"
+  },
+  {
+   "group": "oi & oy words",
+   "text": "He can clean his toy.",
+   "word": "toy",
+   "img": "img/40.webp",
+   "audio": "audio/p100.mp3",
+   "wordAudio": "audio/p099.mp3"
+  },
+  {
+   "group": "oi & oy words",
+   "text": "The soil fell out of the pot.",
+   "word": "soil",
+   "img": "img/41.webp",
+   "audio": "audio/p102.mp3",
+   "wordAudio": "audio/p101.mp3"
+  },
+  {
+   "group": "oi & oy words",
+   "text": "The man has a nice voice.",
+   "word": "voice",
+   "img": "img/42.webp",
+   "audio": "audio/p104.mp3",
+   "wordAudio": "audio/p103.mp3"
+  },
+  {
+   "group": "dge words",
+   "text": "I like to eat the fudge.",
+   "word": "fudge",
+   "img": "img/43.webp",
+   "audio": "audio/p109.mp3",
+   "wordAudio": "audio/p108.mp3"
+  },
+  {
+   "group": "dge words",
+   "text": "She is the judge.",
+   "word": "judge",
+   "img": "img/44.webp",
+   "audio": "audio/p111.mp3",
+   "wordAudio": "audio/p110.mp3"
+  },
+  {
+   "group": "dge words",
+   "text": "He can trim the hedge.",
+   "word": "hedge",
+   "img": "img/45.webp",
+   "audio": "audio/p113.mp3",
+   "wordAudio": "audio/p112.mp3"
+  },
+  {
+   "group": "dge words",
+   "text": "They drive on the bridge.",
+   "word": "bridge",
+   "img": "img/46.webp",
+   "audio": "audio/p115.mp3",
+   "wordAudio": "audio/p114.mp3"
+  },
+  {
+   "group": "dge words",
+   "text": "The car will not budge.",
+   "word": "budge",
+   "img": "img/47.webp",
+   "audio": "audio/p117.mp3",
+   "wordAudio": "audio/p116.mp3"
+  },
+  {
+   "group": "dge words",
+   "text": "He has a smudge on his green shirt.",
+   "word": "smudge",
+   "img": "img/48.webp",
+   "audio": "audio/p119.mp3",
+   "wordAudio": "audio/p118.mp3"
+  }
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "title": "R-controlled Words",
+ "pages": [
+  {
+   "group": "er words",
+   "text": "He can look at a germ.",
+   "word": "germ",
+   "img": "img/01.webp",
+   "audio": "audio/p004.mp3",
+   "wordAudio": "audio/p003.mp3"
+  },
+  {
+   "group": "er words",
+   "text": "Pam has a big perm.",
+   "word": "perm",
+   "img": "img/02.webp",
+   "audio": "audio/p006.mp3",
+   "wordAudio": "audio/p005.mp3"
+  },
+  {
+   "group": "er words",
+   "text": "It is not in a herd.",
+   "word": "herd",
+   "img": "img/03.webp",
+   "audio": "audio/p008.mp3",
+   "wordAudio": "audio/p007.mp3"
+  },
+  {
+   "group": "er words",
+   "text": "My dog can perk me up.",
+   "word": "perk",
+   "img": "img/04.webp",
+   "audio": "audio/p010.mp3",
+   "wordAudio": "audio/p009.mp3"
+  },
+  {
+   "group": "er words",
+   "text": "The little bird is on a perch.",
+   "word": "perch",
+   "img": "img/05.webp",
+   "audio": "audio/p012.mp3",
+   "wordAudio": "audio/p011.mp3"
+  },
+  {
+   "group": "er words",
+   "text": "This man is a clerk.",
+   "word": "clerk",
+   "img": "img/06.webp",
+   "audio": "audio/p014.mp3",
+   "wordAudio": "audio/p013.mp3"
+  },
+  {
+   "group": "ar words",
+   "text": "Can you see my art?",
+   "word": "art",
+   "img": "img/07.webp",
+   "audio": "audio/p019.mp3",
+   "wordAudio": "audio/p018.mp3"
+  },
+  {
+   "group": "ar words",
+   "text": "This is a big red barn.",
+   "word": "barn",
+   "img": "img/08.webp",
+   "audio": "audio/p021.mp3",
+   "wordAudio": "audio/p020.mp3"
+  },
+  {
+   "group": "ar words",
+   "text": "The car is stuck in the mud.",
+   "word": "car",
+   "img": "img/09.webp",
+   "audio": "audio/p023.mp3",
+   "wordAudio": "audio/p022.mp3"
+  },
+  {
+   "group": "ar words",
+   "text": "He has a big bug in a jar.",
+   "word": "jar",
+   "img": "img/10.webp",
+   "audio": "audio/p025.mp3",
+   "wordAudio": "audio/p024.mp3"
+  },
+  {
+   "group": "ar words",
+   "text": "He can run to the park.",
+   "word": "park",
+   "img": "img/11.webp",
+   "audio": "audio/p027.mp3",
+   "wordAudio": "audio/p026.mp3"
+  },
+  {
+   "group": "ar words",
+   "text": "He has fun in the yard.",
+   "word": "yard",
+   "img": "img/12.webp",
+   "audio": "audio/p029.mp3",
+   "wordAudio": "audio/p028.mp3"
+  },
+  {
+   "group": "ur words",
+   "text": "The frog is hurt.",
+   "word": "hurt",
+   "img": "img/13.webp",
+   "audio": "audio/p034.mp3",
+   "wordAudio": "audio/p033.mp3"
+  },
+  {
+   "group": "ur words",
+   "text": "I see the man surf.",
+   "word": "surf",
+   "img": "img/14.webp",
+   "audio": "audio/p036.mp3",
+   "wordAudio": "audio/p035.mp3"
+  },
+  {
+   "group": "ur words",
+   "text": "Look! The pen burst.",
+   "word": "burst",
+   "img": "img/15.webp",
+   "audio": "audio/p038.mp3",
+   "wordAudio": "audio/p037.mp3"
+  },
+  {
+   "group": "ur words",
+   "text": "He can see it burn.",
+   "word": "burn",
+   "img": "img/16.webp",
+   "audio": "audio/p040.mp3",
+   "wordAudio": "audio/p039.mp3"
+  },
+  {
+   "group": "ur words",
+   "text": "He will turn it on.",
+   "word": "turn",
+   "img": "img/17.webp",
+   "audio": "audio/p042.mp3",
+   "wordAudio": "audio/p041.mp3"
+  },
+  {
+   "group": "ur words",
+   "text": "It is a blur.",
+   "word": "blur",
+   "img": "img/18.webp",
+   "audio": "audio/p044.mp3",
+   "wordAudio": "audio/p043.mp3"
+  },
+  {
+   "group": "ir words",
+   "text": "The man is in the dirt.",
+   "word": "dirt",
+   "img": "img/19.webp",
+   "audio": "audio/p049.mp3",
+   "wordAudio": "audio/p048.mp3"
+  },
+  {
+   "group": "ir words",
+   "text": "The girl can see the map.",
+   "word": "girl",
+   "img": "img/20.webp",
+   "audio": "audio/p051.mp3",
+   "wordAudio": "audio/p050.mp3"
+  },
+  {
+   "group": "ir words",
+   "text": "It is a little bird.",
+   "word": "bird",
+   "img": "img/21.webp",
+   "audio": "audio/p053.mp3",
+   "wordAudio": "audio/p052.mp3"
+  },
+  {
+   "group": "ir words",
+   "text": "He can stir the pot.",
+   "word": "stir",
+   "img": "img/22.webp",
+   "audio": "audio/p055.mp3",
+   "wordAudio": "audio/p054.mp3"
+  },
+  {
+   "group": "ir words",
+   "text": "It is a black skirt.",
+   "word": "skirt",
+   "img": "img/23.webp",
+   "audio": "audio/p057.mp3",
+   "wordAudio": "audio/p056.mp3"
+  },
+  {
+   "group": "ir words",
+   "text": "He has a red shirt.",
+   "word": "shirt",
+   "img": "img/24.webp",
+   "audio": "audio/p059.mp3",
+   "wordAudio": "audio/p058.mp3"
+  },
+  {
+   "group": "or words",
+   "text": "He is stuck in the cord.",
+   "word": "cord",
+   "img": "img/25.webp",
+   "audio": "audio/p064.mp3",
+   "wordAudio": "audio/p063.mp3"
+  },
+  {
+   "group": "or words",
+   "text": "The cat has a horn.",
+   "word": "horn",
+   "img": "img/26.webp",
+   "audio": "audio/p066.mp3",
+   "wordAudio": "audio/p065.mp3"
+  },
+  {
+   "group": "or words",
+   "text": "The box is a little fort.",
+   "word": "fort",
+   "img": "img/27.webp",
+   "audio": "audio/p068.mp3",
+   "wordAudio": "audio/p067.mp3"
+  },
+  {
+   "group": "or words",
+   "text": "The man has a big fork.",
+   "word": "fork",
+   "img": "img/28.webp",
+   "audio": "audio/p070.mp3",
+   "wordAudio": "audio/p069.mp3"
+  },
+  {
+   "group": "or words",
+   "text": "The short man can yell.",
+   "word": "short",
+   "img": "img/29.webp",
+   "audio": "audio/p072.mp3",
+   "wordAudio": "audio/p071.mp3"
+  },
+  {
+   "group": "or words",
+   "text": "He is in a storm.",
+   "word": "storm",
+   "img": "img/30.webp",
+   "audio": "audio/p074.mp3",
+   "wordAudio": "audio/p073.mp3"
+  }
+ ]
+}

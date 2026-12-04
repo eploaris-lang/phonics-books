@@ -1,0 +1,245 @@
+{
+ "title": "ai, ay, igh, -y Words",
+ "pages": [
+  {
+   "group": "ai words 1",
+   "text": "She can wait for the bus.",
+   "word": "wait",
+   "img": "img/01.webp",
+   "audio": "audio/p004.mp3",
+   "wordAudio": "audio/p003.mp3"
+  },
+  {
+   "group": "ai words 1",
+   "text": "This man is out in the rain.",
+   "word": "rain",
+   "img": "img/02.webp",
+   "audio": "audio/p006.mp3",
+   "wordAudio": "audio/p005.mp3"
+  },
+  {
+   "group": "ai words 1",
+   "text": "He is in a sail boat.",
+   "word": "sail",
+   "img": "img/03.webp",
+   "audio": "audio/p008.mp3",
+   "wordAudio": "audio/p007.mp3"
+  },
+  {
+   "group": "ai words 1",
+   "text": "This man has a mop and a pail.",
+   "word": "pail",
+   "img": "img/04.webp",
+   "audio": "audio/p010.mp3",
+   "wordAudio": "audio/p009.mp3"
+  },
+  {
+   "group": "ai words 1",
+   "text": "He will put the mail in my box.",
+   "word": "mail",
+   "img": "img/05.webp",
+   "audio": "audio/p012.mp3",
+   "wordAudio": "audio/p011.mp3"
+  },
+  {
+   "group": "ai words 1",
+   "text": "The maid can cook the food.",
+   "word": "maid",
+   "img": "img/06.webp",
+   "audio": "audio/p014.mp3",
+   "wordAudio": "audio/p013.mp3"
+  },
+  {
+   "group": "ai words 2",
+   "text": "The shark has a pain.",
+   "word": "pain",
+   "img": "img/07.webp",
+   "audio": "audio/p019.mp3",
+   "wordAudio": "audio/p018.mp3"
+  },
+  {
+   "group": "ai words 2",
+   "text": "He will eat his hot dog plain.",
+   "word": "plain",
+   "img": "img/08.webp",
+   "audio": "audio/p021.mp3",
+   "wordAudio": "audio/p020.mp3"
+  },
+  {
+   "group": "ai words 2",
+   "text": "He will play with his train.",
+   "word": "train",
+   "img": "img/09.webp",
+   "audio": "audio/p023.mp3",
+   "wordAudio": "audio/p022.mp3"
+  },
+  {
+   "group": "ai words 2",
+   "text": "The snail has a big shell",
+   "word": "snail",
+   "img": "img/10.webp",
+   "audio": "audio/p025.mp3",
+   "wordAudio": "audio/p024.mp3"
+  },
+  {
+   "group": "ai words 2",
+   "text": "Can he fix the drain?",
+   "word": "drain",
+   "img": "img/11.webp",
+   "audio": "audio/p027.mp3",
+   "wordAudio": "audio/p026.mp3"
+  },
+  {
+   "group": "ai words 2",
+   "text": "I hope it does not stain.",
+   "word": "stain",
+   "img": "img/12.webp",
+   "audio": "audio/p029.mp3",
+   "wordAudio": "audio/p028.mp3"
+  },
+  {
+   "group": "ay words",
+   "text": "I see the tot play with his car.",
+   "word": "play",
+   "img": "img/13.webp",
+   "audio": "audio/p034.mp3",
+   "wordAudio": "audio/p033.mp3"
+  },
+  {
+   "group": "ay words",
+   "text": "I made this pot with clay.",
+   "word": "clay",
+   "img": "img/14.webp",
+   "audio": "audio/p036.mp3",
+   "wordAudio": "audio/p035.mp3"
+  },
+  {
+   "group": "ay words",
+   "text": "Tell the dog to stay!",
+   "word": "stay",
+   "img": "img/15.webp",
+   "audio": "audio/p038.mp3",
+   "wordAudio": "audio/p037.mp3"
+  },
+  {
+   "group": "ay words",
+   "text": "Look at the good food on the tray.",
+   "word": "tray",
+   "img": "img/16.webp",
+   "audio": "audio/p040.mp3",
+   "wordAudio": "audio/p039.mp3"
+  },
+  {
+   "group": "ay words",
+   "text": "It is a nice day.",
+   "word": "day",
+   "img": "img/17.webp",
+   "audio": "audio/p042.mp3",
+   "wordAudio": "audio/p041.mp3"
+  },
+  {
+   "group": "ay words",
+   "text": "The little dog can bark at the gray cat.",
+   "word": "gray",
+   "img": "img/18.webp",
+   "audio": "audio/p044.mp3",
+   "wordAudio": "audio/p043.mp3"
+  },
+  {
+   "group": "-y words",
+   "text": "The dog can sit by the man.",
+   "word": "by",
+   "img": "img/19.webp",
+   "audio": "audio/p049.mp3",
+   "wordAudio": "audio/p048.mp3"
+  },
+  {
+   "group": "-y words",
+   "text": "The red shirt will dry.",
+   "word": "dry",
+   "img": "img/20.webp",
+   "audio": "audio/p051.mp3",
+   "wordAudio": "audio/p050.mp3"
+  },
+  {
+   "group": "-y words",
+   "text": "His plane is up in the sky.",
+   "word": "sky",
+   "img": "img/21.webp",
+   "audio": "audio/p053.mp3",
+   "wordAudio": "audio/p052.mp3"
+  },
+  {
+   "group": "-y words",
+   "text": "I can see the bird fly.",
+   "word": "fly",
+   "img": "img/22.webp",
+   "audio": "audio/p055.mp3",
+   "wordAudio": "audio/p054.mp3"
+  },
+  {
+   "group": "-y words",
+   "text": "She can try it on. It does not fit!",
+   "word": "try",
+   "img": "img/23.webp",
+   "audio": "audio/p057.mp3",
+   "wordAudio": "audio/p056.mp3"
+  },
+  {
+   "group": "-y words",
+   "text": "The girl is hurt. I see her cry.",
+   "word": "cry",
+   "img": "img/24.webp",
+   "audio": "audio/p059.mp3",
+   "wordAudio": "audio/p058.mp3"
+  },
+  {
+   "group": "igh words",
+   "text": "He is up late at night.",
+   "word": "night",
+   "img": "img/25.webp",
+   "audio": "audio/p064.mp3",
+   "wordAudio": "audio/p063.mp3"
+  },
+  {
+   "group": "igh words",
+   "text": "The tot can sleep in his high chair.",
+   "word": "high",
+   "img": "img/26.webp",
+   "audio": "audio/p066.mp3",
+   "wordAudio": "audio/p065.mp3"
+  },
+  {
+   "group": "igh words",
+   "text": "The men are mad. They fight.",
+   "word": "fight",
+   "img": "img/27.webp",
+   "audio": "audio/p068.mp3",
+   "wordAudio": "audio/p067.mp3"
+  },
+  {
+   "group": "igh words",
+   "text": "He can not turn on the light.",
+   "word": "light",
+   "img": "img/28.webp",
+   "audio": "audio/p070.mp3",
+   "wordAudio": "audio/p069.mp3"
+  },
+  {
+   "group": "igh words",
+   "text": "The sun is bright.",
+   "word": "bright",
+   "img": "img/29.webp",
+   "audio": "audio/p072.mp3",
+   "wordAudio": "audio/p071.mp3"
+  },
+  {
+   "group": "igh words",
+   "text": "The man will wait for the flight.",
+   "word": "flight",
+   "img": "img/30.webp",
+   "audio": "audio/p074.mp3",
+   "wordAudio": "audio/p073.mp3"
+  }
+ ]
+}

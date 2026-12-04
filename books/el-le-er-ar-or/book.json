@@ -1,0 +1,245 @@
+{
+ "title": "-el, -le, -er, -ar, -or Words",
+ "pages": [
+  {
+   "group": "-el words",
+   "text": "She is sitting on a blue towel.",
+   "word": "towel",
+   "img": "img/01.webp",
+   "audio": "audio/p006.mp3",
+   "wordAudio": "audio/p005.mp3"
+  },
+  {
+   "group": "-el words",
+   "text": "He’s showing you the model he made.",
+   "word": "model",
+   "img": "img/02.webp",
+   "audio": "audio/p004.mp3",
+   "wordAudio": "audio/p003.mp3"
+  },
+  {
+   "group": "-el words",
+   "text": "The dog is barking in the kennel.",
+   "word": "kennel",
+   "img": "img/03.webp",
+   "audio": "audio/p008.mp3",
+   "wordAudio": "audio/p007.mp3"
+  },
+  {
+   "group": "-el words",
+   "text": "He’s checking that the wall is level.",
+   "word": "level",
+   "img": "img/04.webp",
+   "audio": "audio/p010.mp3",
+   "wordAudio": "audio/p009.mp3"
+  },
+  {
+   "group": "-el words",
+   "text": "The car is coming out of the tunnel.",
+   "word": "tunnel",
+   "img": "img/05.webp",
+   "audio": "audio/p012.mp3",
+   "wordAudio": "audio/p011.mp3"
+  },
+  {
+   "group": "-el words",
+   "text": "He’ll scoop up the gravel.",
+   "word": "gravel",
+   "img": "img/06.webp",
+   "audio": "audio/p014.mp3",
+   "wordAudio": "audio/p013.mp3"
+  },
+  {
+   "group": "-le words",
+   "text": "He has a buckle on his hat.",
+   "word": "buckle",
+   "img": "img/07.webp",
+   "audio": "audio/p019.mp3",
+   "wordAudio": "audio/p018.mp3"
+  },
+  {
+   "group": "-le words",
+   "text": "The boy will give you a big red apple.",
+   "word": "apple",
+   "img": "img/08.webp",
+   "audio": "audio/p021.mp3",
+   "wordAudio": "audio/p020.mp3"
+  },
+  {
+   "group": "-le words",
+   "text": "She has a big candle on her cupcake.",
+   "word": "candle",
+   "img": "img/09.webp",
+   "audio": "audio/p023.mp3",
+   "wordAudio": "audio/p022.mp3"
+  },
+  {
+   "group": "-le words",
+   "text": "The man can paddle the boat.",
+   "word": "paddle",
+   "img": "img/10.webp",
+   "audio": "audio/p025.mp3",
+   "wordAudio": "audio/p024.mp3"
+  },
+  {
+   "group": "-le words",
+   "text": "He can make such a big bubble!",
+   "word": "bubble",
+   "img": "img/11.webp",
+   "audio": "audio/p027.mp3",
+   "wordAudio": "audio/p026.mp3"
+  },
+  {
+   "group": "-le words",
+   "text": "The turtle is smiling at the man.",
+   "word": "turtle",
+   "img": "img/12.webp",
+   "audio": "audio/p029.mp3",
+   "wordAudio": "audio/p028.mp3"
+  },
+  {
+   "group": "-er words",
+   "text": "The rude barber will not get off the phone.",
+   "word": "barber",
+   "img": "img/13.webp",
+   "audio": "audio/p034.mp3",
+   "wordAudio": "audio/p033.mp3"
+  },
+  {
+   "group": "-er words",
+   "text": "I like to hear the singer.",
+   "word": "singer",
+   "img": "img/14.webp",
+   "audio": "audio/p036.mp3",
+   "wordAudio": "audio/p035.mp3"
+  },
+  {
+   "group": "-er words",
+   "text": "He will make the floor cleaner.",
+   "word": "cleaner",
+   "img": "img/15.webp",
+   "audio": "audio/p038.mp3",
+   "wordAudio": "audio/p037.mp3"
+  },
+  {
+   "group": "-er words",
+   "text": "The tall man is the slower one.",
+   "word": "slower",
+   "img": "img/16.webp",
+   "audio": "audio/p040.mp3",
+   "wordAudio": "audio/p039.mp3"
+  },
+  {
+   "group": "-er words",
+   "text": "The baker made a big loaf.",
+   "word": "baker",
+   "img": "img/17.webp",
+   "audio": "audio/p042.mp3",
+   "wordAudio": "audio/p041.mp3"
+  },
+  {
+   "group": "-er words",
+   "text": "A trainer would help him get in shape.",
+   "word": "trainer",
+   "img": "img/18.webp",
+   "audio": "audio/p044.mp3",
+   "wordAudio": "audio/p043.mp3"
+  },
+  {
+   "group": "-or words",
+   "text": "The sailor is going to mop the deck.",
+   "word": "sailor",
+   "img": "img/19.webp",
+   "audio": "audio/p049.mp3",
+   "wordAudio": "audio/p048.mp3"
+  },
+  {
+   "group": "-or words",
+   "text": "The doctor has a funny puppet.",
+   "word": "doctor",
+   "img": "img/20.webp",
+   "audio": "audio/p051.mp3",
+   "wordAudio": "audio/p050.mp3"
+  },
+  {
+   "group": "-or words",
+   "text": "The color yellow is all over his face.",
+   "word": "color",
+   "img": "img/21.webp",
+   "audio": "audio/p053.mp3",
+   "wordAudio": "audio/p052.mp3"
+  },
+  {
+   "group": "-or words",
+   "text": "This man is the new mayor of our town.",
+   "word": "mayor",
+   "img": "img/22.webp",
+   "audio": "audio/p055.mp3",
+   "wordAudio": "audio/p054.mp3"
+  },
+  {
+   "group": "-or words",
+   "text": "The little boat has a very big motor.",
+   "word": "motor",
+   "img": "img/23.webp",
+   "audio": "audio/p057.mp3",
+   "wordAudio": "audio/p056.mp3"
+  },
+  {
+   "group": "-or words",
+   "text": "This man has a job as a tailor.",
+   "word": "tailor",
+   "img": "img/24.webp",
+   "audio": "audio/p059.mp3",
+   "wordAudio": "audio/p058.mp3"
+  },
+  {
+   "group": "-ar words",
+   "text": "This is a one dollar bill.",
+   "word": "dollar",
+   "img": "img/25.webp",
+   "audio": "audio/p064.mp3",
+   "wordAudio": "audio/p063.mp3"
+  },
+  {
+   "group": "-ar words",
+   "text": "The burglar is sneaking by.",
+   "word": "burglar",
+   "img": "img/26.webp",
+   "audio": "audio/p066.mp3",
+   "wordAudio": "audio/p065.mp3"
+  },
+  {
+   "group": "-ar words",
+   "text": "He is trying to get into the cellar.",
+   "word": "cellar",
+   "img": "img/27.webp",
+   "audio": "audio/p068.mp3",
+   "wordAudio": "audio/p067.mp3"
+  },
+  {
+   "group": "-ar words",
+   "text": "Do you like to eat cheddar?",
+   "word": "cheddar",
+   "img": "img/28.webp",
+   "audio": "audio/p070.mp3",
+   "wordAudio": "audio/p069.mp3"
+  },
+  {
+   "group": "-ar words",
+   "text": "The brown dog has a blue collar.",
+   "word": "collar",
+   "img": "img/29.webp",
+   "audio": "audio/p072.mp3",
+   "wordAudio": "audio/p071.mp3"
+  },
+  {
+   "group": "-ar words",
+   "text": "The dentist is holding a molar.",
+   "word": "molar",
+   "img": "img/30.webp",
+   "audio": "audio/p074.mp3",
+   "wordAudio": "audio/p073.mp3"
+  }
+ ]
+}

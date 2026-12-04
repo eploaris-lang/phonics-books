@@ -1,0 +1,389 @@
+{
+ "title": "Silent e Words",
+ "pages": [
+  {
+   "group": "silent e words 1",
+   "text": "I see the man wave to me.",
+   "word": "wave",
+   "img": "img/01.webp",
+   "audio": "audio/p004.mp3",
+   "wordAudio": "audio/p003.mp3"
+  },
+  {
+   "group": "silent e words 1",
+   "text": "It is a fun game.",
+   "word": "game",
+   "img": "img/02.webp",
+   "audio": "audio/p006.mp3",
+   "wordAudio": "audio/p005.mp3"
+  },
+  {
+   "group": "silent e words 1",
+   "text": "She can bake it.",
+   "word": "bake",
+   "img": "img/03.webp",
+   "audio": "audio/p008.mp3",
+   "wordAudio": "audio/p007.mp3"
+  },
+  {
+   "group": "silent e words 1",
+   "text": "I will eat the cake.",
+   "word": "cake",
+   "img": "img/04.webp",
+   "audio": "audio/p010.mp3",
+   "wordAudio": "audio/p009.mp3"
+  },
+  {
+   "group": "silent e words 1",
+   "text": "The man is late!",
+   "word": "late",
+   "img": "img/05.webp",
+   "audio": "audio/p012.mp3",
+   "wordAudio": "audio/p011.mp3"
+  },
+  {
+   "group": "silent e words 1",
+   "text": "He made a big mess.",
+   "word": "made",
+   "img": "img/06.webp",
+   "audio": "audio/p014.mp3",
+   "wordAudio": "audio/p013.mp3"
+  },
+  {
+   "group": "silent e words 2",
+   "text": "The girls look the same.",
+   "word": "same",
+   "img": "img/07.webp",
+   "audio": "audio/p019.mp3",
+   "wordAudio": "audio/p018.mp3"
+  },
+  {
+   "group": "silent e words 2",
+   "text": "He has a red cape.",
+   "word": "cape",
+   "img": "img/08.webp",
+   "audio": "audio/p021.mp3",
+   "wordAudio": "audio/p020.mp3"
+  },
+  {
+   "group": "silent e words 2",
+   "text": "I see a man with a rake.",
+   "word": "rake",
+   "img": "img/09.webp",
+   "audio": "audio/p023.mp3",
+   "wordAudio": "audio/p022.mp3"
+  },
+  {
+   "group": "silent e words 2",
+   "text": "He has a bird in a cage.",
+   "word": "cage",
+   "img": "img/10.webp",
+   "audio": "audio/p025.mp3",
+   "wordAudio": "audio/p024.mp3"
+  },
+  {
+   "group": "silent e words 2",
+   "text": "He will go in the lake.",
+   "word": "lake",
+   "img": "img/11.webp",
+   "audio": "audio/p027.mp3",
+   "wordAudio": "audio/p026.mp3"
+  },
+  {
+   "group": "silent e words 2",
+   "text": "The ship will save the man.",
+   "word": "save",
+   "img": "img/12.webp",
+   "audio": "audio/p029.mp3",
+   "wordAudio": "audio/p028.mp3"
+  },
+  {
+   "group": "silent e words 3",
+   "text": "Do not go in the cave!",
+   "word": "cave",
+   "img": "img/13.webp",
+   "audio": "audio/p034.mp3",
+   "wordAudio": "audio/p033.mp3"
+  },
+  {
+   "group": "silent e words 3",
+   "text": "It hit the vase!",
+   "word": "vase",
+   "img": "img/14.webp",
+   "audio": "audio/p036.mp3",
+   "wordAudio": "audio/p035.mp3"
+  },
+  {
+   "group": "silent e words 3",
+   "text": "The big cat has a mane.",
+   "word": "mane",
+   "img": "img/15.webp",
+   "audio": "audio/p038.mp3",
+   "wordAudio": "audio/p037.mp3"
+  },
+  {
+   "group": "silent e words 3",
+   "text": "He is up in a plane.",
+   "word": "plane",
+   "img": "img/16.webp",
+   "audio": "audio/p040.mp3",
+   "wordAudio": "audio/p039.mp3"
+  },
+  {
+   "group": "silent e words 3",
+   "text": "We sit in the shade.",
+   "word": "shade",
+   "img": "img/17.webp",
+   "audio": "audio/p042.mp3",
+   "wordAudio": "audio/p041.mp3"
+  },
+  {
+   "group": "silent e words 3",
+   "text": "He can make a shake.",
+   "word": "shake",
+   "img": "img/18.webp",
+   "audio": "audio/p044.mp3",
+   "wordAudio": "audio/p043.mp3"
+  },
+  {
+   "group": "silent e words 4",
+   "text": "The little dog is cute.",
+   "word": "cute",
+   "img": "img/19.webp",
+   "audio": "audio/p049.mp3",
+   "wordAudio": "audio/p048.mp3"
+  },
+  {
+   "group": "silent e words 4",
+   "text": "Look at the huge pig!",
+   "word": "huge",
+   "img": "img/20.webp",
+   "audio": "audio/p051.mp3",
+   "wordAudio": "audio/p050.mp3"
+  },
+  {
+   "group": "silent e words 4",
+   "text": "The big man is rude.",
+   "word": "rude",
+   "img": "img/21.webp",
+   "audio": "audio/p053.mp3",
+   "wordAudio": "audio/p052.mp3"
+  },
+  {
+   "group": "silent e words 4",
+   "text": "Do you see a dune?",
+   "word": "dune",
+   "img": "img/22.webp",
+   "audio": "audio/p055.mp3",
+   "wordAudio": "audio/p054.mp3"
+  },
+  {
+   "group": "silent e words 4",
+   "text": "I can see her fume!",
+   "word": "fume",
+   "img": "img/23.webp",
+   "audio": "audio/p057.mp3",
+   "wordAudio": "audio/p056.mp3"
+  },
+  {
+   "group": "silent e words 4",
+   "text": "The bird has a flute.",
+   "word": "flute",
+   "img": "img/24.webp",
+   "audio": "audio/p059.mp3",
+   "wordAudio": "audio/p058.mp3"
+  },
+  {
+   "group": "silent e words 5",
+   "text": "They have a little kite.",
+   "word": "kite",
+   "img": "img/25.webp",
+   "audio": "audio/p064.mp3",
+   "wordAudio": "audio/p063.mp3"
+  },
+  {
+   "group": "silent e words 5",
+   "text": "The girl is on a bike.",
+   "word": "bike",
+   "img": "img/26.webp",
+   "audio": "audio/p066.mp3",
+   "wordAudio": "audio/p065.mp3"
+  },
+  {
+   "group": "silent e words 5",
+   "text": "He will fix the pipe.",
+   "word": "pipe",
+   "img": "img/27.webp",
+   "audio": "audio/p068.mp3",
+   "wordAudio": "audio/p067.mp3"
+  },
+  {
+   "group": "silent e words 5",
+   "text": "They go on a hike.",
+   "word": "hike",
+   "img": "img/28.webp",
+   "audio": "audio/p070.mp3",
+   "wordAudio": "audio/p069.mp3"
+  },
+  {
+   "group": "silent e words 5",
+   "text": "The pig will dive.",
+   "word": "dive",
+   "img": "img/29.webp",
+   "audio": "audio/p072.mp3",
+   "wordAudio": "audio/p071.mp3"
+  },
+  {
+   "group": "silent e words 5",
+   "text": "I like to swim with the fish.",
+   "word": "like",
+   "img": "img/30.webp",
+   "audio": "audio/p074.mp3",
+   "wordAudio": "audio/p073.mp3"
+  },
+  {
+   "group": "silent e words 6",
+   "text": "He can wipe the dish.",
+   "word": "wipe",
+   "img": "img/31.webp",
+   "audio": "audio/p079.mp3",
+   "wordAudio": "audio/p078.mp3"
+  },
+  {
+   "group": "silent e words 6",
+   "text": "The dime can go in the pig.",
+   "word": "dime",
+   "img": "img/32.webp",
+   "audio": "audio/p081.mp3",
+   "wordAudio": "audio/p080.mp3"
+  },
+  {
+   "group": "silent e words 6",
+   "text": "The mice do a jig.",
+   "word": "mice",
+   "img": "img/33.webp",
+   "audio": "audio/p083.mp3",
+   "wordAudio": "audio/p082.mp3"
+  },
+  {
+   "group": "silent e words 6",
+   "text": "He can ride in the car.",
+   "word": "ride",
+   "img": "img/34.webp",
+   "audio": "audio/p085.mp3",
+   "wordAudio": "audio/p084.mp3"
+  },
+  {
+   "group": "silent e words 6",
+   "text": "He put a spice in it.",
+   "word": "spice",
+   "img": "img/35.webp",
+   "audio": "audio/p087.mp3",
+   "wordAudio": "audio/p086.mp3"
+  },
+  {
+   "group": "silent e words 6",
+   "text": "I see the man slide.",
+   "word": "slide",
+   "img": "img/36.webp",
+   "audio": "audio/p089.mp3",
+   "wordAudio": "audio/p088.mp3"
+  },
+  {
+   "group": "silent e words 7",
+   "text": "He can look in the hole.",
+   "word": "hole",
+   "img": "img/37.webp",
+   "audio": "audio/p094.mp3",
+   "wordAudio": "audio/p093.mp3"
+  },
+  {
+   "group": "silent e words 7",
+   "text": "He has a big cone. Yum!",
+   "word": "cone",
+   "img": "img/38.webp",
+   "audio": "audio/p096.mp3",
+   "wordAudio": "audio/p095.mp3"
+  },
+  {
+   "group": "silent e words 7",
+   "text": "They tug on the rope.",
+   "word": "rope",
+   "img": "img/39.webp",
+   "audio": "audio/p098.mp3",
+   "wordAudio": "audio/p097.mp3"
+  },
+  {
+   "group": "silent e words 7",
+   "text": "Look at the big nose!",
+   "word": "nose",
+   "img": "img/40.webp",
+   "audio": "audio/p100.mp3",
+   "wordAudio": "audio/p099.mp3"
+  },
+  {
+   "group": "silent e words 7",
+   "text": "It is stuck in the stone.",
+   "word": "stone",
+   "img": "img/41.webp",
+   "audio": "audio/p102.mp3",
+   "wordAudio": "audio/p101.mp3"
+  },
+  {
+   "group": "silent e words 7",
+   "text": "She can see smoke in the black pot.",
+   "word": "smoke",
+   "img": "img/42.webp",
+   "audio": "audio/p104.mp3",
+   "wordAudio": "audio/p103.mp3"
+  },
+  {
+   "group": "silent e words 8",
+   "text": "He can nap at home.",
+   "word": "home",
+   "img": "img/43.webp",
+   "audio": "audio/p109.mp3",
+   "wordAudio": "audio/p108.mp3"
+  },
+  {
+   "group": "silent e words 8",
+   "text": "He is on the hose.",
+   "word": "hose",
+   "img": "img/44.webp",
+   "audio": "audio/p111.mp3",
+   "wordAudio": "audio/p110.mp3"
+  },
+  {
+   "group": "silent e words 8",
+   "text": "I see the cat doze.",
+   "word": "doze",
+   "img": "img/45.webp",
+   "audio": "audio/p113.mp3",
+   "wordAudio": "audio/p112.mp3"
+  },
+  {
+   "group": "silent e words 8",
+   "text": "She drove the bus.",
+   "word": "drove",
+   "img": "img/46.webp",
+   "audio": "audio/p115.mp3",
+   "wordAudio": "audio/p114.mp3"
+  },
+  {
+   "group": "silent e words 8",
+   "text": "It froze.",
+   "word": "froze",
+   "img": "img/47.webp",
+   "audio": "audio/p117.mp3",
+   "wordAudio": "audio/p116.mp3"
+  },
+  {
+   "group": "silent e words 8",
+   "text": "The pot is on the stove.",
+   "word": "stove",
+   "img": "img/48.webp",
+   "audio": "audio/p119.mp3",
+   "wordAudio": "audio/p118.mp3"
+  }
+ ]
+}

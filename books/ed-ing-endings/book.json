@@ -1,0 +1,293 @@
+{
+ "title": "-ed and -ing Endings",
+ "pages": [
+  {
+   "group": "-ed words 1",
+   "text": "The door is locked.",
+   "word": "locked",
+   "img": "img/01.webp",
+   "audio": "audio/p004.mp3",
+   "wordAudio": "audio/p003.mp3"
+  },
+  {
+   "group": "-ed words 1",
+   "text": "This man dressed up in a green suit.",
+   "word": "dressed",
+   "img": "img/02.webp",
+   "audio": "audio/p006.mp3",
+   "wordAudio": "audio/p005.mp3"
+  },
+  {
+   "group": "-ed words 1",
+   "text": "The witch mixed her brew.",
+   "word": "mixed",
+   "img": "img/03.webp",
+   "audio": "audio/p008.mp3",
+   "wordAudio": "audio/p007.mp3"
+  },
+  {
+   "group": "-ed words 1",
+   "text": "A drink spilled on his desk.",
+   "word": "spilled",
+   "img": "img/04.webp",
+   "audio": "audio/p010.mp3",
+   "wordAudio": "audio/p009.mp3"
+  },
+  {
+   "group": "-ed words 1",
+   "text": "The boy waited at the bus stop.",
+   "word": "waited",
+   "img": "img/05.webp",
+   "audio": "audio/p012.mp3",
+   "wordAudio": "audio/p011.mp3"
+  },
+  {
+   "group": "-ed words 1",
+   "text": "She cracked the screen.",
+   "word": "cracked",
+   "img": "img/06.webp",
+   "audio": "audio/p014.mp3",
+   "wordAudio": "audio/p013.mp3"
+  },
+  {
+   "group": "-ed words 2",
+   "text": "My dad raked the yard.",
+   "word": "raked",
+   "img": "img/07.webp",
+   "audio": "audio/p019.mp3",
+   "wordAudio": "audio/p018.mp3"
+  },
+  {
+   "group": "-ed words 2",
+   "text": "The boy raised his hand.",
+   "word": "raised",
+   "img": "img/08.webp",
+   "audio": "audio/p021.mp3",
+   "wordAudio": "audio/p020.mp3"
+  },
+  {
+   "group": "-ed words 2",
+   "text": "The one in blue raced to the end.",
+   "word": "raced",
+   "img": "img/09.webp",
+   "audio": "audio/p023.mp3",
+   "wordAudio": "audio/p022.mp3"
+  },
+  {
+   "group": "-ed words 2",
+   "text": "The man on a bike waved to me.",
+   "word": "waved",
+   "img": "img/10.webp",
+   "audio": "audio/p025.mp3",
+   "wordAudio": "audio/p024.mp3"
+  },
+  {
+   "group": "-ed words 2",
+   "text": "My mom baked it for me.",
+   "word": "baked",
+   "img": "img/11.webp",
+   "audio": "audio/p027.mp3",
+   "wordAudio": "audio/p026.mp3"
+  },
+  {
+   "group": "-ed words 2",
+   "text": "He chased after the bus.",
+   "word": "chased",
+   "img": "img/12.webp",
+   "audio": "audio/p029.mp3",
+   "wordAudio": "audio/p028.mp3"
+  },
+  {
+   "group": "-ed words 3",
+   "text": "He stopped his bike.",
+   "word": "stopped",
+   "img": "img/13.webp",
+   "audio": "audio/p034.mp3",
+   "wordAudio": "audio/p033.mp3"
+  },
+  {
+   "group": "-ed words 3",
+   "text": "The sheet ripped.",
+   "word": "ripped",
+   "img": "img/14.webp",
+   "audio": "audio/p036.mp3",
+   "wordAudio": "audio/p035.mp3"
+  },
+  {
+   "group": "-ed words 3",
+   "text": "She stirred the pot.",
+   "word": "stirred",
+   "img": "img/15.webp",
+   "audio": "audio/p038.mp3",
+   "wordAudio": "audio/p037.mp3"
+  },
+  {
+   "group": "-ed words 3",
+   "text": "The man shopped at the store.",
+   "word": "shopped",
+   "img": "img/16.webp",
+   "audio": "audio/p040.mp3",
+   "wordAudio": "audio/p039.mp3"
+  },
+  {
+   "group": "-ed words 3",
+   "text": "My dog begged for a treat.",
+   "word": "begged",
+   "img": "img/17.webp",
+   "audio": "audio/p042.mp3",
+   "wordAudio": "audio/p041.mp3"
+  },
+  {
+   "group": "-ed words 3",
+   "text": "He shredded the pages.",
+   "word": "shredded",
+   "img": "img/18.webp",
+   "audio": "audio/p044.mp3",
+   "wordAudio": "audio/p043.mp3"
+  },
+  {
+   "group": "ing words 1",
+   "text": "The boy is sweeping.",
+   "word": "sweeping",
+   "img": "img/19.webp",
+   "audio": "audio/p049.mp3",
+   "wordAudio": "audio/p048.mp3"
+  },
+  {
+   "group": "ing words 1",
+   "text": "I wish they would stop shouting.",
+   "word": "shouting",
+   "img": "img/20.webp",
+   "audio": "audio/p051.mp3",
+   "wordAudio": "audio/p050.mp3"
+  },
+  {
+   "group": "ing words 1",
+   "text": "He is spraying the brown car.",
+   "word": "spraying",
+   "img": "img/21.webp",
+   "audio": "audio/p053.mp3",
+   "wordAudio": "audio/p052.mp3"
+  },
+  {
+   "group": "ing words 1",
+   "text": "He is cleaning under the couch.",
+   "word": "cleaning",
+   "img": "img/22.webp",
+   "audio": "audio/p055.mp3",
+   "wordAudio": "audio/p054.mp3"
+  },
+  {
+   "group": "ing words 1",
+   "text": "He is dusting the fridge.",
+   "word": "dusting",
+   "img": "img/23.webp",
+   "audio": "audio/p057.mp3",
+   "wordAudio": "audio/p056.mp3"
+  },
+  {
+   "group": "ing words 1",
+   "text": "He is holding a big green chair.",
+   "word": "holding",
+   "img": "img/24.webp",
+   "audio": "audio/p059.mp3",
+   "wordAudio": "audio/p058.mp3"
+  },
+  {
+   "group": "ing words 2",
+   "text": "She is riding her bike.",
+   "word": "riding",
+   "img": "img/25.webp",
+   "audio": "audio/p064.mp3",
+   "wordAudio": "audio/p063.mp3"
+  },
+  {
+   "group": "ing words 2",
+   "text": "The dog is biting the man.",
+   "word": "biting",
+   "img": "img/26.webp",
+   "audio": "audio/p066.mp3",
+   "wordAudio": "audio/p065.mp3"
+  },
+  {
+   "group": "ing words 2",
+   "text": "She is racing to the end.",
+   "word": "racing",
+   "img": "img/27.webp",
+   "audio": "audio/p068.mp3",
+   "wordAudio": "audio/p067.mp3"
+  },
+  {
+   "group": "ing words 2",
+   "text": "I see the man driving the bus.",
+   "word": "driving",
+   "img": "img/28.webp",
+   "audio": "audio/p070.mp3",
+   "wordAudio": "audio/p069.mp3"
+  },
+  {
+   "group": "ing words 2",
+   "text": "The girl is shaking the dust out of her toy.",
+   "word": "shaking",
+   "img": "img/29.webp",
+   "audio": "audio/p072.mp3",
+   "wordAudio": "audio/p071.mp3"
+  },
+  {
+   "group": "ing words 2",
+   "text": "They are smiling.",
+   "word": "smiling",
+   "img": "img/30.webp",
+   "audio": "audio/p074.mp3",
+   "wordAudio": "audio/p073.mp3"
+  },
+  {
+   "group": "ing words 3",
+   "text": "He is sitting at his desk.",
+   "word": "sitting",
+   "img": "img/31.webp",
+   "audio": "audio/p079.mp3",
+   "wordAudio": "audio/p078.mp3"
+  },
+  {
+   "group": "ing words 3",
+   "text": "I can see her running away.",
+   "word": "running",
+   "img": "img/32.webp",
+   "audio": "audio/p081.mp3",
+   "wordAudio": "audio/p080.mp3"
+  },
+  {
+   "group": "ing words 3",
+   "text": "He is dropping the seeds onto the dirt.",
+   "word": "dropping",
+   "img": "img/33.webp",
+   "audio": "audio/p083.mp3",
+   "wordAudio": "audio/p082.mp3"
+  },
+  {
+   "group": "ing words 3",
+   "text": "She is trimming the little plant.",
+   "word": "trimming",
+   "img": "img/34.webp",
+   "audio": "audio/p085.mp3",
+   "wordAudio": "audio/p084.mp3"
+  },
+  {
+   "group": "ing words 3",
+   "text": "You can see her hitting the ball.",
+   "word": "hitting",
+   "img": "img/35.webp",
+   "audio": "audio/p087.mp3",
+   "wordAudio": "audio/p086.mp3"
+  },
+  {
+   "group": "ing words 3",
+   "text": "They will go swimming in the pool.",
+   "word": "swimming",
+   "img": "img/36.webp",
+   "audio": "audio/p089.mp3",
+   "wordAudio": "audio/p088.mp3"
+  }
+ ]
+}

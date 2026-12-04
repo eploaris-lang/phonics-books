@@ -1,0 +1,197 @@
+{
+ "title": "VCV Words",
+ "pages": [
+  {
+   "group": "vcv words 1",
+   "text": "The mouse is sick with a fever.",
+   "word": "fever",
+   "img": "img/01.webp",
+   "audio": "audio/p004.mp3",
+   "wordAudio": "audio/p003.mp3"
+  },
+  {
+   "group": "vcv words 1",
+   "text": "He is giving fruit to his teacher.",
+   "word": "teacher",
+   "img": "img/02.webp",
+   "audio": "audio/p006.mp3",
+   "wordAudio": "audio/p005.mp3"
+  },
+  {
+   "group": "vcv words 1",
+   "text": "He doesn’t like the final score.",
+   "word": "final",
+   "img": "img/03.webp",
+   "audio": "audio/p008.mp3",
+   "wordAudio": "audio/p007.mp3"
+  },
+  {
+   "group": "vcv words 1",
+   "text": "He is standing in the crater.",
+   "word": "crater",
+   "img": "img/04.webp",
+   "audio": "audio/p010.mp3",
+   "wordAudio": "audio/p009.mp3"
+  },
+  {
+   "group": "vcv words 1",
+   "text": "The student is at the bus stop.",
+   "word": "student",
+   "img": "img/05.webp",
+   "audio": "audio/p012.mp3",
+   "wordAudio": "audio/p011.mp3"
+  },
+  {
+   "group": "vcv words 1",
+   "text": "The man is flying a hang glider.",
+   "word": "glider",
+   "img": "img/06.webp",
+   "audio": "audio/p014.mp3",
+   "wordAudio": "audio/p013.mp3"
+  },
+  {
+   "group": "vcv words 2",
+   "text": "She doesn’t like the little rodent.",
+   "word": "rodent",
+   "img": "img/07.webp",
+   "audio": "audio/p019.mp3",
+   "wordAudio": "audio/p018.mp3"
+  },
+  {
+   "group": "vcv words 2",
+   "text": "He is making music.",
+   "word": "music",
+   "img": "img/08.webp",
+   "audio": "audio/p021.mp3",
+   "wordAudio": "audio/p020.mp3"
+  },
+  {
+   "group": "vcv words 2",
+   "text": "This is called a three leaf clover.",
+   "word": "clover",
+   "img": "img/09.webp",
+   "audio": "audio/p023.mp3",
+   "wordAudio": "audio/p022.mp3"
+  },
+  {
+   "group": "vcv words 2",
+   "text": "Look! His nose froze in the cold.",
+   "word": "frozen",
+   "img": "img/10.webp",
+   "audio": "audio/p025.mp3",
+   "wordAudio": "audio/p024.mp3"
+  },
+  {
+   "group": "vcv words 2",
+   "text": "It has a big acorn.",
+   "word": "acorn",
+   "img": "img/11.webp",
+   "audio": "audio/p027.mp3",
+   "wordAudio": "audio/p026.mp3"
+  },
+  {
+   "group": "vcv words 2",
+   "text": "He doesn’t want a spider in the house.",
+   "word": "spider",
+   "img": "img/12.webp",
+   "audio": "audio/p029.mp3",
+   "wordAudio": "audio/p028.mp3"
+  },
+  {
+   "group": "vcv words 3",
+   "text": "He’s cleaning out the closet.",
+   "word": "closet",
+   "img": "img/13.webp",
+   "audio": "audio/p034.mp3",
+   "wordAudio": "audio/p033.mp3"
+  },
+  {
+   "group": "vcv words 3",
+   "text": "Look! How did he make it vanish?",
+   "word": "vanish",
+   "img": "img/14.webp",
+   "audio": "audio/p036.mp3",
+   "wordAudio": "audio/p035.mp3"
+  },
+  {
+   "group": "vcv words 3",
+   "text": "He is going over the speed limit.",
+   "word": "limit",
+   "img": "img/15.webp",
+   "audio": "audio/p038.mp3",
+   "wordAudio": "audio/p037.mp3"
+  },
+  {
+   "group": "vcv words 3",
+   "text": "He doesn’t want to travel on a plane.",
+   "word": "travel",
+   "img": "img/16.webp",
+   "audio": "audio/p040.mp3",
+   "wordAudio": "audio/p039.mp3"
+  },
+  {
+   "group": "vcv words 3",
+   "text": "The man’s name is Robin Hood.",
+   "word": "Robin",
+   "img": "img/17.webp",
+   "audio": "audio/p042.mp3",
+   "wordAudio": "audio/p041.mp3"
+  },
+  {
+   "group": "vcv words 3",
+   "text": "He’s sailing his toy boat in the river.",
+   "word": "river",
+   "img": "img/18.webp",
+   "audio": "audio/p044.mp3",
+   "wordAudio": "audio/p043.mp3"
+  },
+  {
+   "group": "vcv words 4",
+   "text": "He is very clever.",
+   "word": "clever",
+   "img": "img/19.webp",
+   "audio": "audio/p049.mp3",
+   "wordAudio": "audio/p048.mp3"
+  },
+  {
+   "group": "vcv words 4",
+   "text": "Look! I see a comet up in the sky.",
+   "word": "comet",
+   "img": "img/20.webp",
+   "audio": "audio/p051.mp3",
+   "wordAudio": "audio/p050.mp3"
+  },
+  {
+   "group": "vcv words 4",
+   "text": "This man has a lot of talent.",
+   "word": "talent",
+   "img": "img/21.webp",
+   "audio": "audio/p053.mp3",
+   "wordAudio": "audio/p052.mp3"
+  },
+  {
+   "group": "vcv words 4",
+   "text": "Can the rabbit do magic?",
+   "word": "magic",
+   "img": "img/22.webp",
+   "audio": "audio/p055.mp3",
+   "wordAudio": "audio/p054.mp3"
+  },
+  {
+   "group": "vcv words 4",
+   "text": "He is coming to my house for a visit.",
+   "word": "visit",
+   "img": "img/23.webp",
+   "audio": "audio/p057.mp3",
+   "wordAudio": "audio/p056.mp3"
+  },
+  {
+   "group": "vcv words 4",
+   "text": "Would you like to stay in this little cabin?",
+   "word": "cabin",
+   "img": "img/24.webp",
+   "audio": "audio/p059.mp3",
+   "wordAudio": "audio/p058.mp3"
+  }
+ ]
+}

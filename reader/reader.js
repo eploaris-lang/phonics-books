@@ -64,9 +64,17 @@
     player.preservesPitch = true; player.webkitPreservesPitch = true;
     player.playbackRate = rate;
     const p = player.play();
-    if (p && p.catch) p.catch(err => fallback(err && err.name || 'play'));
+    if (p && p.catch) p.catch(err => {
+      // 쪽을 빨리 넘겨 이전 재생이 끊긴 경우(AbortError)는 정상 — 막힌 경우만 기기 음성으로 전환
+      if (err && err.name === 'AbortError') return;
+      fallback(err && err.name || 'play');
+    });
   }
-  player.addEventListener('error', () => fallback('error ' + (player.error ? player.error.code : '')));
+  player.addEventListener('error', () => {
+    const code = player.error ? player.error.code : 0;
+    if (code === 1 || !player.getAttribute('src')) return; // 사용자가 넘겨서 중단됨
+    fallback('error ' + code);
+  });
 
   const cur = () => pagesData[currentPage];
   const speakSentence = () => play(cur().audio, false, cur().text);
@@ -100,9 +108,17 @@
     let html = esc(item.text);
     if (item.word) html = html.replace(new RegExp(`\\b(${item.word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})\\b`, 'i'), '<span class="highlight-word" id="hw">$1</span>');
     sentenceTextEl.innerHTML = html;
-    sentenceTextEl.style.fontSize = '';
-    let fs = parseFloat(getComputedStyle(sentenceTextEl).fontSize);
-    while (sentenceTextEl.scrollWidth > sentenceTextEl.clientWidth && fs > 26) { fs -= 2; sentenceTextEl.style.fontSize = fs + 'px'; }
+    // 한 줄에 맞추되(최소 32px), 안 되면 두 줄로 줄바꿈하고 두 줄 안에 들어올 때까지 줄임
+    const el = sentenceTextEl;
+    el.style.fontSize = ''; el.style.whiteSpace = 'nowrap';
+    let fs = parseFloat(getComputedStyle(el).fontSize);
+    while (el.scrollWidth > el.clientWidth && fs > 32) { fs -= 2; el.style.fontSize = fs + 'px'; }
+    if (el.scrollWidth > el.clientWidth) {
+      el.style.whiteSpace = 'normal';
+      fs = Math.min(parseFloat(getComputedStyle(el).fontSize) + 6, 44); el.style.fontSize = fs + 'px';
+      const lines = () => el.scrollHeight / (fs * 1.15);
+      while ((lines() > 2.3 || el.scrollWidth > el.clientWidth) && fs > 24) { fs -= 2; el.style.fontSize = fs + 'px'; }
+    }
     const hw = $('hw');
     if (hw) hw.addEventListener('click', e => { e.stopPropagation(); speakWord(); });
     pageImageEl.src = item.img; pageImageEl.alt = item.word || item.text;

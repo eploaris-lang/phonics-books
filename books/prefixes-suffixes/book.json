@@ -1,0 +1,293 @@
+{
+ "title": "re-, mis-, un-, -ful, -ly, -est Words",
+ "pages": [
+  {
+   "group": "re- words",
+   "text": "The boy will have to rewrite it.",
+   "word": "rewrite",
+   "img": "img/01.webp",
+   "audio": "audio/p008.mp3",
+   "wordAudio": "audio/p003.mp3"
+  },
+  {
+   "group": "re- words",
+   "text": "The girl will renew her books.",
+   "word": "renew",
+   "img": "img/02.webp",
+   "audio": "audio/p005.mp3",
+   "wordAudio": "audio/p004.mp3"
+  },
+  {
+   "group": "re- words",
+   "text": "He likes to reread the good parts.",
+   "word": "reread",
+   "img": "img/03.webp",
+   "audio": "audio/p009.mp3",
+   "wordAudio": "audio/p007.mp3"
+  },
+  {
+   "group": "re- words",
+   "text": "He’s going to return his stack of books.",
+   "word": "return",
+   "img": "img/04.webp",
+   "audio": "audio/p006.mp3",
+   "wordAudio": "audio/p010.mp3"
+  },
+  {
+   "group": "re- words",
+   "text": "She can refill her red cup.",
+   "word": "refill",
+   "img": "img/05.webp",
+   "audio": "audio/p012.mp3",
+   "wordAudio": "audio/p011.mp3"
+  },
+  {
+   "group": "re- words",
+   "text": "He needs to rehang it.",
+   "word": "rehang",
+   "img": "img/06.webp",
+   "audio": "audio/p014.mp3",
+   "wordAudio": "audio/p013.mp3"
+  },
+  {
+   "group": "mis- words",
+   "text": "Did the map mislead her?",
+   "word": "mislead",
+   "img": "img/07.webp",
+   "audio": "audio/p023.mp3",
+   "wordAudio": "audio/p018.mp3"
+  },
+  {
+   "group": "mis- words",
+   "text": "The leader should not mistreat the man.",
+   "word": "mistreat",
+   "img": "img/08.webp",
+   "audio": "audio/p020.mp3",
+   "wordAudio": "audio/p019.mp3"
+  },
+  {
+   "group": "mis- words",
+   "text": "Did the airline misplace his luggage?",
+   "word": "misplace",
+   "img": "img/09.webp",
+   "audio": "audio/p024.mp3",
+   "wordAudio": "audio/p022.mp3"
+  },
+  {
+   "group": "mis- words",
+   "text": "He will try not to misspell it.",
+   "word": "misspell",
+   "img": "img/10.webp",
+   "audio": "audio/p021.mp3",
+   "wordAudio": "audio/p025.mp3"
+  },
+  {
+   "group": "mis- words",
+   "text": "The only one he can find is a mismatch.",
+   "word": "mismatch",
+   "img": "img/11.webp",
+   "audio": "audio/p027.mp3",
+   "wordAudio": "audio/p026.mp3"
+  },
+  {
+   "group": "mis- words",
+   "text": "I hope he doesn’t misuse that!",
+   "word": "misuse",
+   "img": "img/12.webp",
+   "audio": "audio/p029.mp3",
+   "wordAudio": "audio/p028.mp3"
+  },
+  {
+   "group": "un- words",
+   "text": "He can’t unwind the snake from his arm.",
+   "word": "unwind",
+   "img": "img/13.webp",
+   "audio": "audio/p034.mp3",
+   "wordAudio": "audio/p033.mp3"
+  },
+  {
+   "group": "un- words",
+   "text": "Her desk is unclean.",
+   "word": "unclean",
+   "img": "img/14.webp",
+   "audio": "audio/p036.mp3",
+   "wordAudio": "audio/p035.mp3"
+  },
+  {
+   "group": "un- words",
+   "text": "She can’t unlock the door.",
+   "word": "unlock",
+   "img": "img/15.webp",
+   "audio": "audio/p038.mp3",
+   "wordAudio": "audio/p037.mp3"
+  },
+  {
+   "group": "un- words",
+   "text": "When will she unwrap it?",
+   "word": "unwrap",
+   "img": "img/16.webp",
+   "audio": "audio/p040.mp3",
+   "wordAudio": "audio/p039.mp3"
+  },
+  {
+   "group": "un- words",
+   "text": "He did not want to unpack in the mud!",
+   "word": "unpack",
+   "img": "img/17.webp",
+   "audio": "audio/p042.mp3",
+   "wordAudio": "audio/p041.mp3"
+  },
+  {
+   "group": "un- words",
+   "text": "The two men are being unkind.",
+   "word": "unkind",
+   "img": "img/18.webp",
+   "audio": "audio/p044.mp3",
+   "wordAudio": "audio/p043.mp3"
+  },
+  {
+   "group": "-ful words",
+   "text": "The hammer is a useful tool.",
+   "word": "useful",
+   "img": "img/19.webp",
+   "audio": "audio/p049.mp3",
+   "wordAudio": "audio/p048.mp3"
+  },
+  {
+   "group": "-ful words",
+   "text": "Be careful on the hill!",
+   "word": "careful",
+   "img": "img/20.webp",
+   "audio": "audio/p051.mp3",
+   "wordAudio": "audio/p050.mp3"
+  },
+  {
+   "group": "-ful words",
+   "text": "He is not very graceful.",
+   "word": "graceful",
+   "img": "img/21.webp",
+   "audio": "audio/p053.mp3",
+   "wordAudio": "audio/p052.mp3"
+  },
+  {
+   "group": "-ful words",
+   "text": "This is a very cheerful man!",
+   "word": "cheerful",
+   "img": "img/22.webp",
+   "audio": "audio/p055.mp3",
+   "wordAudio": "audio/p054.mp3"
+  },
+  {
+   "group": "-ful words",
+   "text": "That mushroom is an armful.",
+   "word": "armful",
+   "img": "img/23.webp",
+   "audio": "audio/p057.mp3",
+   "wordAudio": "audio/p056.mp3"
+  },
+  {
+   "group": "-ful words",
+   "text": "The boy is feeling playful today.",
+   "word": "playful",
+   "img": "img/24.webp",
+   "audio": "audio/p059.mp3",
+   "wordAudio": "audio/p058.mp3"
+  },
+  {
+   "group": "-ly words",
+   "text": "The turtle and snail are going very slowly.",
+   "word": "slowly",
+   "img": "img/25.webp",
+   "audio": "audio/p064.mp3",
+   "wordAudio": "audio/p063.mp3"
+  },
+  {
+   "group": "-ly words",
+   "text": "He is riding his bike safely.",
+   "word": "safely",
+   "img": "img/26.webp",
+   "audio": "audio/p066.mp3",
+   "wordAudio": "audio/p065.mp3"
+  },
+  {
+   "group": "-ly words",
+   "text": "He is singing badly.",
+   "word": "badly",
+   "img": "img/27.webp",
+   "audio": "audio/p068.mp3",
+   "wordAudio": "audio/p067.mp3"
+  },
+  {
+   "group": "-ly words",
+   "text": "He will gladly show you the flowers.",
+   "word": "gladly",
+   "img": "img/28.webp",
+   "audio": "audio/p070.mp3",
+   "wordAudio": "audio/p069.mp3"
+  },
+  {
+   "group": "-ly words",
+   "text": "He’s playing the music loudly.",
+   "word": "loudly",
+   "img": "img/29.webp",
+   "audio": "audio/p072.mp3",
+   "wordAudio": "audio/p071.mp3"
+  },
+  {
+   "group": "-ly words",
+   "text": "The boy is proudly holding a tooth.",
+   "word": "proudly",
+   "img": "img/30.webp",
+   "audio": "audio/p074.mp3",
+   "wordAudio": "audio/p073.mp3"
+  },
+  {
+   "group": "-est words",
+   "text": "It is the hottest day of summer.",
+   "word": "hottest",
+   "img": "img/31.webp",
+   "audio": "audio/p079.mp3",
+   "wordAudio": "audio/p078.mp3"
+  },
+  {
+   "group": "-est words",
+   "text": "That is the biggest tool the man has.",
+   "word": "biggest",
+   "img": "img/32.webp",
+   "audio": "audio/p081.mp3",
+   "wordAudio": "audio/p080.mp3"
+  },
+  {
+   "group": "-est words",
+   "text": "The clown will ride the smallest trike.",
+   "word": "smallest",
+   "img": "img/33.webp",
+   "audio": "audio/p083.mp3",
+   "wordAudio": "audio/p082.mp3"
+  },
+  {
+   "group": "-est words",
+   "text": "He will have the cleanest car.",
+   "word": "cleanest",
+   "img": "img/34.webp",
+   "audio": "audio/p085.mp3",
+   "wordAudio": "audio/p084.mp3"
+  },
+  {
+   "group": "-est words",
+   "text": "Today is the coldest day of the year.",
+   "word": "coldest",
+   "img": "img/35.webp",
+   "audio": "audio/p087.mp3",
+   "wordAudio": "audio/p086.mp3"
+  },
+  {
+   "group": "-est words",
+   "text": "This house is the cheapest one for sale.",
+   "word": "cheapest",
+   "img": "img/36.webp",
+   "audio": "audio/p089.mp3",
+   "wordAudio": "audio/p088.mp3"
+  }
+ ]
+}

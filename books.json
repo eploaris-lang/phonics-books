@@ -2,8 +2,169 @@
  {
   "id": "short-a",
   "title": "Short a Word Families",
-  "desc": "-at · -am · -an · -ag · -ap · -ab · -ack",
+  "desc": "Set 1 · -at · -am · -an · -ag · -ap · -ab · -ack",
   "cover": "books/short-a/img/01.webp",
   "pages": 42
+ },
+ {
+  "id": "short-i",
+  "title": "Short i Word Families",
+  "desc": "Set 2 · -it · -ill · -in · -ig · -ip · -id · -ick",
+  "cover": "books/short-i/img/01.webp",
+  "pages": 42
+ },
+ {
+  "id": "short-o",
+  "title": "Short o Word Families",
+  "desc": "Set 3 · -ot · -og · -op · -ob · -ock",
+  "cover": "books/short-o/img/01.webp",
+  "pages": 30
+ },
+ {
+  "id": "short-e",
+  "title": "Short e Word Families",
+  "desc": "Set 4 · -ed · -ell · -en · -et · -eck",
+  "cover": "books/short-e/img/01.webp",
+  "pages": 30
+ },
+ {
+  "id": "short-u",
+  "title": "Short u Word Families",
+  "desc": "Set 5 · -un · -ug · -um · -ub · -uck",
+  "cover": "books/short-u/img/01.webp",
+  "pages": 30
+ },
+ {
+  "id": "r-controlled",
+  "title": "R-controlled Words",
+  "desc": "Set 6 · er · ar · ur · ir · or",
+  "cover": "books/r-controlled/img/01.webp",
+  "pages": 30
+ },
+ {
+  "id": "silent-e",
+  "title": "Silent e Words",
+  "desc": "Set 7 · silent e",
+  "cover": "books/silent-e/img/01.webp",
+  "pages": 48
+ },
+ {
+  "id": "ee-oo",
+  "title": "ee and oo Words",
+  "desc": "Set 8 · ee · oo",
+  "cover": "books/ee-oo/img/01.webp",
+  "pages": 36
+ },
+ {
+  "id": "ai-ay-igh-y",
+  "title": "ai, ay, igh, -y Words",
+  "desc": "Set 9 · ai · ay · -y · igh",
+  "cover": "books/ai-ay-igh-y/img/01.webp",
+  "pages": 30
+ },
+ {
+  "id": "ea-oa-ow-ie",
+  "title": "ea, oa, ow, ie Words",
+  "desc": "Set 10 · ie · ea · oa · ow",
+  "cover": "books/ea-oa-ow-ie/img/01.webp",
+  "pages": 42
+ },
+ {
+  "id": "ush-unch-ump",
+  "title": "ush, unch, ump, ust, ung, unk Words",
+  "desc": "Set 11 · unk · ush · unch · ump · ung · ust",
+  "cover": "books/ush-unch-ump/img/01.webp",
+  "pages": 36
+ },
+ {
+  "id": "and-ash-amp",
+  "title": "and, ash, amp, ang, atch, ank Words",
+  "desc": "Set 12 · and · ang · amp · ash · ank · atch",
+  "cover": "books/and-ash-amp/img/01.webp",
+  "pages": 36
+ },
+ {
+  "id": "ing-ink-itch",
+  "title": "ing, ink, itch, est, end, ent, ind, old Words",
+  "desc": "Set 13 · ing · ink · itch · est · end · ent · ind · old",
+  "cover": "books/ing-ink-itch/img/01.webp",
+  "pages": 48
+ },
+ {
+  "id": "aw-all-oi-oy",
+  "title": "aw, all, oi, oy, ou, ue, ui, ew, dge Words",
+  "desc": "Set 14 · all · aw · ue & ui · ew · ou · ow · oi & oy · dge",
+  "cover": "books/aw-all-oi-oy/img/01.webp",
+  "pages": 48
+ },
+ {
+  "id": "s-es-endings",
+  "title": "-s and -es Endings",
+  "desc": "Set 15 · -s · -es",
+  "cover": "books/s-es-endings/img/01.webp",
+  "pages": 30
+ },
+ {
+  "id": "ed-ing-endings",
+  "title": "-ed and -ing Endings",
+  "desc": "Set 16 · -ed · ing",
+  "cover": "books/ed-ing-endings/img/01.webp",
+  "pages": 36
+ },
+ {
+  "id": "compound-words",
+  "title": "Compound Words",
+  "desc": "Set 17 · compound",
+  "cover": "books/compound-words/img/01.webp",
+  "pages": 30
+ },
+ {
+  "id": "contractions",
+  "title": "Contractions",
+  "desc": "Set 18 · contractions",
+  "cover": "books/contractions/img/01.webp",
+  "pages": 30
+ },
+ {
+  "id": "vccv-words",
+  "title": "VCCV Words",
+  "desc": "Set 19 · vccv",
+  "cover": "books/vccv-words/img/01.webp",
+  "pages": 24
+ },
+ {
+  "id": "vcv-words",
+  "title": "VCV Words",
+  "desc": "Set 20 · vcv",
+  "cover": "books/vcv-words/img/01.webp",
+  "pages": 24
+ },
+ {
+  "id": "el-le-er-ar-or",
+  "title": "-el, -le, -er, -ar, -or Words",
+  "desc": "Set 21 · -el · -le · -er · -or · -ar",
+  "cover": "books/el-le-er-ar-or/img/01.webp",
+  "pages": 30
+ },
+ {
+  "id": "ie-ey-y",
+  "title": "-ie, -ey, -y Words",
+  "desc": "Set 22 · -ey · -ie · -y",
+  "cover": "books/ie-ey-y/img/01.webp",
+  "pages": 18
+ },
+ {
+  "id": "ture-age-on",
+  "title": "-ture, -age, -on Words",
+  "desc": "Set 23 · -age · ture · -on",
+  "cover": "books/ture-age-on/img/01.webp",
+  "pages": 18
+ },
+ {
+  "id": "prefixes-suffixes",
+  "title": "re-, mis-, un-, -ful, -ly, -est Words",
+  "desc": "Set 24 · re- · mis- · un- · -ful · -ly · -est",
+  "cover": "books/prefixes-suffixes/img/01.webp",
+  "pages": 36
  }
 ]

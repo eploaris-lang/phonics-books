@@ -1,0 +1,389 @@
+{
+ "title": "ing, ink, itch, est, end, ent, ind, old Words",
+ "pages": [
+  {
+   "group": "ing words",
+   "text": "This king has a red robe.",
+   "word": "king",
+   "img": "img/01.webp",
+   "audio": "audio/p004.mp3",
+   "wordAudio": "audio/p003.mp3"
+  },
+  {
+   "group": "ing words",
+   "text": "She can hear the phone ring.",
+   "word": "ring",
+   "img": "img/02.webp",
+   "audio": "audio/p006.mp3",
+   "wordAudio": "audio/p005.mp3"
+  },
+  {
+   "group": "ing words",
+   "text": "The man can sing.",
+   "word": "sing",
+   "img": "img/03.webp",
+   "audio": "audio/p008.mp3",
+   "wordAudio": "audio/p007.mp3"
+  },
+  {
+   "group": "ing words",
+   "text": "He has a sling on his arm.",
+   "word": "sling",
+   "img": "img/04.webp",
+   "audio": "audio/p010.mp3",
+   "wordAudio": "audio/p009.mp3"
+  },
+  {
+   "group": "ing words",
+   "text": "I see him swing on a rope.",
+   "word": "swing",
+   "img": "img/05.webp",
+   "audio": "audio/p012.mp3",
+   "wordAudio": "audio/p011.mp3"
+  },
+  {
+   "group": "ing words",
+   "text": "He will bring the wood.",
+   "word": "bring",
+   "img": "img/06.webp",
+   "audio": "audio/p014.mp3",
+   "wordAudio": "audio/p013.mp3"
+  },
+  {
+   "group": "ink words",
+   "text": "She will skate at the rink.",
+   "word": "rink",
+   "img": "img/07.webp",
+   "audio": "audio/p019.mp3",
+   "wordAudio": "audio/p018.mp3"
+  },
+  {
+   "group": "ink words",
+   "text": "It can spray out of the sink.",
+   "word": "sink",
+   "img": "img/08.webp",
+   "audio": "audio/p021.mp3",
+   "wordAudio": "audio/p020.mp3"
+  },
+  {
+   "group": "ink words",
+   "text": "Her dress is pink.",
+   "word": "pink",
+   "img": "img/09.webp",
+   "audio": "audio/p023.mp3",
+   "wordAudio": "audio/p022.mp3"
+  },
+  {
+   "group": "ink words",
+   "text": "The ink went on his shirt.",
+   "word": "ink",
+   "img": "img/10.webp",
+   "audio": "audio/p025.mp3",
+   "wordAudio": "audio/p024.mp3"
+  },
+  {
+   "group": "ink words",
+   "text": "She will have a drink.",
+   "word": "drink",
+   "img": "img/11.webp",
+   "audio": "audio/p027.mp3",
+   "wordAudio": "audio/p026.mp3"
+  },
+  {
+   "group": "ink words",
+   "text": "That pile of trash must stink.",
+   "word": "stink",
+   "img": "img/12.webp",
+   "audio": "audio/p029.mp3",
+   "wordAudio": "audio/p028.mp3"
+  },
+  {
+   "group": "itch words",
+   "text": "He can dig a deep ditch.",
+   "word": "ditch",
+   "img": "img/13.webp",
+   "audio": "audio/p034.mp3",
+   "wordAudio": "audio/p033.mp3"
+  },
+  {
+   "group": "itch words",
+   "text": "The witch has a black hat.",
+   "word": "witch",
+   "img": "img/14.webp",
+   "audio": "audio/p036.mp3",
+   "wordAudio": "audio/p035.mp3"
+  },
+  {
+   "group": "itch words",
+   "text": "I hear her sing a high pitch.",
+   "word": "pitch",
+   "img": "img/15.webp",
+   "audio": "audio/p038.mp3",
+   "wordAudio": "audio/p037.mp3"
+  },
+  {
+   "group": "itch words",
+   "text": "She can hitch the boat to the car.",
+   "word": "hitch",
+   "img": "img/16.webp",
+   "audio": "audio/p040.mp3",
+   "wordAudio": "audio/p039.mp3"
+  },
+  {
+   "group": "itch words",
+   "text": "The switch is too high for him.",
+   "word": "switch",
+   "img": "img/17.webp",
+   "audio": "audio/p042.mp3",
+   "wordAudio": "audio/p041.mp3"
+  },
+  {
+   "group": "itch words",
+   "text": "I will use this to stitch.",
+   "word": "stitch",
+   "img": "img/18.webp",
+   "audio": "audio/p044.mp3",
+   "wordAudio": "audio/p043.mp3"
+  },
+  {
+   "group": "est words",
+   "text": "A bird and a nest are on her hair.",
+   "word": "nest",
+   "img": "img/19.webp",
+   "audio": "audio/p049.mp3",
+   "wordAudio": "audio/p048.mp3"
+  },
+  {
+   "group": "est words",
+   "text": "Can you help him with his test?",
+   "word": "test",
+   "img": "img/20.webp",
+   "audio": "audio/p051.mp3",
+   "wordAudio": "audio/p050.mp3"
+  },
+  {
+   "group": "est words",
+   "text": "This girl did the best.",
+   "word": "best",
+   "img": "img/21.webp",
+   "audio": "audio/p053.mp3",
+   "wordAudio": "audio/p052.mp3"
+  },
+  {
+   "group": "est words",
+   "text": "I can see the man rest.",
+   "word": "rest",
+   "img": "img/22.webp",
+   "audio": "audio/p055.mp3",
+   "wordAudio": "audio/p054.mp3"
+  },
+  {
+   "group": "est words",
+   "text": "This fly is a big pest!",
+   "word": "pest",
+   "img": "img/23.webp",
+   "audio": "audio/p057.mp3",
+   "wordAudio": "audio/p056.mp3"
+  },
+  {
+   "group": "est words",
+   "text": "He has a life vest.",
+   "word": "vest",
+   "img": "img/24.webp",
+   "audio": "audio/p059.mp3",
+   "wordAudio": "audio/p058.mp3"
+  },
+  {
+   "group": "end words",
+   "text": "He will mend the gate.",
+   "word": "mend",
+   "img": "img/25.webp",
+   "audio": "audio/p064.mp3",
+   "wordAudio": "audio/p063.mp3"
+  },
+  {
+   "group": "end words",
+   "text": "This man can lend some cash.",
+   "word": "lend",
+   "img": "img/26.webp",
+   "audio": "audio/p066.mp3",
+   "wordAudio": "audio/p065.mp3"
+  },
+  {
+   "group": "end words",
+   "text": "The man hit the end of the car.",
+   "word": "end",
+   "img": "img/27.webp",
+   "audio": "audio/p068.mp3",
+   "wordAudio": "audio/p067.mp3"
+  },
+  {
+   "group": "end words",
+   "text": "I can send you a note in the mail.",
+   "word": "send",
+   "img": "img/28.webp",
+   "audio": "audio/p070.mp3",
+   "wordAudio": "audio/p069.mp3"
+  },
+  {
+   "group": "end words",
+   "text": "What did she spend at the shop?",
+   "word": "spend",
+   "img": "img/29.webp",
+   "audio": "audio/p072.mp3",
+   "wordAudio": "audio/p071.mp3"
+  },
+  {
+   "group": "end words",
+   "text": "The cook can blend it.",
+   "word": "blend",
+   "img": "img/30.webp",
+   "audio": "audio/p074.mp3",
+   "wordAudio": "audio/p073.mp3"
+  },
+  {
+   "group": "ent words",
+   "text": "The man will wait for the note I sent.",
+   "word": "sent",
+   "img": "img/31.webp",
+   "audio": "audio/p079.mp3",
+   "wordAudio": "audio/p078.mp3"
+  },
+  {
+   "group": "ent words",
+   "text": "His bike wheel is bent.",
+   "word": "bent",
+   "img": "img/32.webp",
+   "audio": "audio/p081.mp3",
+   "wordAudio": "audio/p080.mp3"
+  },
+  {
+   "group": "ent words",
+   "text": "He can see a big dent on his car.",
+   "word": "dent",
+   "img": "img/33.webp",
+   "audio": "audio/p083.mp3",
+   "wordAudio": "audio/p082.mp3"
+  },
+  {
+   "group": "ent words",
+   "text": "I can sleep in my tent.",
+   "word": "tent",
+   "img": "img/34.webp",
+   "audio": "audio/p085.mp3",
+   "wordAudio": "audio/p084.mp3"
+  },
+  {
+   "group": "ent words",
+   "text": "He went for a run.",
+   "word": "went",
+   "img": "img/35.webp",
+   "audio": "audio/p087.mp3",
+   "wordAudio": "audio/p086.mp3"
+  },
+  {
+   "group": "ent words",
+   "text": "He will rent a car for his trip.",
+   "word": "rent",
+   "img": "img/36.webp",
+   "audio": "audio/p089.mp3",
+   "wordAudio": "audio/p088.mp3"
+  },
+  {
+   "group": "ind words",
+   "text": "He can wind up the car.",
+   "word": "wind",
+   "img": "img/37.webp",
+   "audio": "audio/p094.mp3",
+   "wordAudio": "audio/p093.mp3"
+  },
+  {
+   "group": "ind words",
+   "text": "This man is blind.",
+   "word": "blind",
+   "img": "img/38.webp",
+   "audio": "audio/p096.mp3",
+   "wordAudio": "audio/p095.mp3"
+  },
+  {
+   "group": "ind words",
+   "text": "She will not eat the rind.",
+   "word": "rind",
+   "img": "img/39.webp",
+   "audio": "audio/p098.mp3",
+   "wordAudio": "audio/p097.mp3"
+  },
+  {
+   "group": "ind words",
+   "text": "What will he find in the big box?",
+   "word": "find",
+   "img": "img/40.webp",
+   "audio": "audio/p100.mp3",
+   "wordAudio": "audio/p099.mp3"
+  },
+  {
+   "group": "ind words",
+   "text": "She is sweet and kind.",
+   "word": "kind",
+   "img": "img/41.webp",
+   "audio": "audio/p102.mp3",
+   "wordAudio": "audio/p101.mp3"
+  },
+  {
+   "group": "ind words",
+   "text": "This can grind meat.",
+   "word": "grind",
+   "img": "img/42.webp",
+   "audio": "audio/p104.mp3",
+   "wordAudio": "audio/p103.mp3"
+  },
+  {
+   "group": "old words",
+   "text": "I can see her hold the horn.",
+   "word": "hold",
+   "img": "img/43.webp",
+   "audio": "audio/p109.mp3",
+   "wordAudio": "audio/p108.mp3"
+  },
+  {
+   "group": "old words",
+   "text": "The man is sick with a cold.",
+   "word": "cold",
+   "img": "img/44.webp",
+   "audio": "audio/p111.mp3",
+   "wordAudio": "audio/p110.mp3"
+  },
+  {
+   "group": "old words",
+   "text": "See the chest of gold!",
+   "word": "gold",
+   "img": "img/45.webp",
+   "audio": "audio/p113.mp3",
+   "wordAudio": "audio/p112.mp3"
+  },
+  {
+   "group": "old words",
+   "text": "The old man will go for a hike.",
+   "word": "old",
+   "img": "img/46.webp",
+   "audio": "audio/p115.mp3",
+   "wordAudio": "audio/p114.mp3"
+  },
+  {
+   "group": "old words",
+   "text": "This man sold some fish to me.",
+   "word": "sold",
+   "img": "img/47.webp",
+   "audio": "audio/p117.mp3",
+   "wordAudio": "audio/p116.mp3"
+  },
+  {
+   "group": "old words",
+   "text": "Will you help her fold the pile?",
+   "word": "fold",
+   "img": "img/48.webp",
+   "audio": "audio/p119.mp3",
+   "wordAudio": "audio/p118.mp3"
+  }
+ ]
+}
