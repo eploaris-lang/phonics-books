@@ -8,7 +8,8 @@
    "img": "img/01.webp",
    "audio": "audio/p004.mp3",
    "wordAudio": "audio/p003.mp3",
-   "meaning": "야외 바비큐 파티"
+   "meaning": "야외 바비큐 파티",
+   "textMeaning": "그들은 야외바베큐파티에서 핫도그을 만들고 있다."
   },
   {
    "group": "compound words 1",
@@ -17,7 +18,8 @@
    "img": "img/02.webp",
    "audio": "audio/p006.mp3",
    "wordAudio": "audio/p005.mp3",
-   "meaning": "비행기"
+   "meaning": "비행기",
+   "textMeaning": "그 남자는 비행기를 고칠 수 있다."
   },
   {
    "group": "compound words 1",
@@ -26,7 +28,8 @@
    "img": "img/03.webp",
    "audio": "audio/p008.mp3",
    "wordAudio": "audio/p007.mp3",
-   "meaning": "야구"
+   "meaning": "야구",
+   "textMeaning": "그는 야구를 하러 갈 것이다."
   },
   {
    "group": "compound words 1",
@@ -35,7 +38,8 @@
    "img": "img/04.webp",
    "audio": "audio/p010.mp3",
    "wordAudio": "audio/p009.mp3",
-   "meaning": "교실"
+   "meaning": "교실",
+   "textMeaning": "그녀는 교실 자기 책상에 앉아 있다."
   },
   {
    "group": "compound words 1",
@@ -44,7 +48,8 @@
    "img": "img/05.webp",
    "audio": "audio/p012.mp3",
    "wordAudio": "audio/p011.mp3",
-   "meaning": "배낭"
+   "meaning": "배낭",
+   "textMeaning": "그 소년은 큰 백팩(배낭)을 메고 있다."
   },
   {
    "group": "compound words 1",
@@ -53,7 +58,8 @@
    "img": "img/06.webp",
    "audio": "audio/p014.mp3",
    "wordAudio": "audio/p013.mp3",
-   "meaning": "모닥불"
+   "meaning": "모닥불",
+   "textMeaning": "저 엄청나게 큰 모닥불 좀 보아라!"
   },
   {
    "group": "compound words 2",
@@ -62,7 +68,8 @@
    "img": "img/07.webp",
    "audio": "audio/p019.mp3",
    "wordAudio": "audio/p018.mp3",
-   "meaning": "이발"
+   "meaning": "이발",
+   "textMeaning": "그 슬픈 개는 우스꽝스러운 이발을 하고 있다."
   },
   {
    "group": "compound words 2",
@@ -71,7 +78,8 @@
    "img": "img/08.webp",
    "audio": "audio/p021.mp3",
    "wordAudio": "audio/p020.mp3",
-   "meaning": "거미줄"
+   "meaning": "거미줄",
+   "textMeaning": "그는 빗자루로 거미줄을 걷어낼 것이다."
   },
   {
    "group": "compound words 2",
@@ -80,7 +88,8 @@
    "img": "img/09.webp",
    "audio": "audio/p023.mp3",
    "wordAudio": "audio/p022.mp3",
-   "meaning": "개집"
+   "meaning": "개집",
+   "textMeaning": "그는 개집을 파란색으로 칠하고 있다."
   },
   {
    "group": "compound words 2",
@@ -89,7 +98,8 @@
    "img": "img/10.webp",
    "audio": "audio/p025.mp3",
    "wordAudio": "audio/p024.mp3",
-   "meaning": "내리막길로"
+   "meaning": "내리막길로",
+   "textMeaning": "그는 언덕아래로 썰매를 타고 있다."
   },
   {
    "group": "compound words 2",
@@ -98,7 +108,8 @@
    "img": "img/11.webp",
    "audio": "audio/p027.mp3",
    "wordAudio": "audio/p026.mp3",
-   "meaning": "컵케이크"
+   "meaning": "컵케이크",
+   "textMeaning": "그 할아버지는 분홍색 컵케이크를 들고 있다."
   },
   {
    "group": "compound words 2",
@@ -107,7 +118,8 @@
    "img": "img/12.webp",
    "audio": "audio/p029.mp3",
    "wordAudio": "audio/p028.mp3",
-   "meaning": "어항 (둥근 유리 어항)"
+   "meaning": "어항 (둥근 유리 어항)",
+   "textMeaning": "그 고양이는 어항 안의 물고기를 본다."
   },
   {
    "group": "compound words 3",
@@ -116,7 +128,8 @@
    "img": "img/13.webp",
    "audio": "audio/p034.mp3",
    "wordAudio": "audio/p033.mp3",
-   "meaning": "장작"
+   "meaning": "장작",
+   "textMeaning": "그녀는 도끼로 장작을 팰 것이다."
   },
   {
    "group": "compound words 3",
@@ -125,7 +138,8 @@
    "img": "img/14.webp",
    "audio": "audio/p036.mp3",
    "wordAudio": "audio/p035.mp3",
-   "meaning": "아래층으로"
+   "meaning": "아래층으로",
+   "textMeaning": "그는 미끄러져서 아래층으로 떨어졌다."
   },
   {
    "group": "compound words 3",
@@ -134,7 +148,8 @@
    "img": "img/15.webp",
    "audio": "audio/p038.mp3",
    "wordAudio": "audio/p037.mp3",
-   "meaning": "미식축구공 (또는 축구공)"
+   "meaning": "미식축구공 (또는 축구공)",
+   "textMeaning": "그 소년은 미식축구공을 들고 있다."
   },
   {
    "group": "compound words 3",
@@ -143,7 +158,8 @@
    "img": "img/16.webp",
    "audio": "audio/p040.mp3",
    "wordAudio": "audio/p039.mp3",
-   "meaning": "깃대"
+   "meaning": "깃대",
+   "textMeaning": "그녀는 깃대 옆에 서 있다."
   },
   {
    "group": "compound words 3",
@@ -152,7 +168,8 @@
    "img": "img/17.webp",
    "audio": "audio/p042.mp3",
    "wordAudio": "audio/p041.mp3",
-   "meaning": "배수관"
+   "meaning": "배수관",
+   "textMeaning": "그는 집에 배수관을 설치할 수 있다."
   },
   {
    "group": "compound words 3",
@@ -161,7 +178,8 @@
    "img": "img/18.webp",
    "audio": "audio/p044.mp3",
    "wordAudio": "audio/p043.mp3",
-   "meaning": "건초더미"
+   "meaning": "건초더미",
+   "textMeaning": "그 남자는 건초 더미 위에 서 있다."
   },
   {
    "group": "compound words 4",
@@ -170,7 +188,8 @@
    "img": "img/19.webp",
    "audio": "audio/p049.mp3",
    "wordAudio": "audio/p048.mp3",
-   "meaning": "나룻배, 노 젓는 배"
+   "meaning": "나룻배, 노 젓는 배",
+   "textMeaning": "그는 그의 나룻배를 타고 가는 것을 좋아한다."
   },
   {
    "group": "compound words 4",
@@ -179,7 +198,8 @@
    "img": "img/20.webp",
    "audio": "audio/p051.mp3",
    "wordAudio": "audio/p050.mp3",
-   "meaning": "립스틱"
+   "meaning": "립스틱",
+   "textMeaning": "그녀는 빨강 립스틱을 바를 수 있다."
   },
   {
    "group": "compound words 4",
@@ -188,7 +208,8 @@
    "img": "img/21.webp",
    "audio": "audio/p053.mp3",
    "wordAudio": "audio/p052.mp3",
-   "meaning": "유사(流沙)"
+   "meaning": "유사(流沙)",
+   "textMeaning": "그는 야영지로 가는 길에 늪(모래수렁)에 빠졌다."
   },
   {
    "group": "compound words 4",
@@ -197,7 +218,8 @@
    "img": "img/22.webp",
    "audio": "audio/p055.mp3",
    "wordAudio": "audio/p054.mp3",
-   "meaning": "뱃멀미가 나는"
+   "meaning": "뱃멀미가 나는",
+   "textMeaning": "그 남자는 뱃멀미를 하고 있다."
   },
   {
    "group": "compound words 4",
@@ -206,7 +228,8 @@
    "img": "img/23.webp",
    "audio": "audio/p057.mp3",
    "wordAudio": "audio/p056.mp3",
-   "meaning": "우체통"
+   "meaning": "우체통",
+   "textMeaning": "그 남자는 우체통 옆에서 기다리고 있다."
   },
   {
    "group": "compound words 4",
@@ -215,7 +238,8 @@
    "img": "img/24.webp",
    "audio": "audio/p059.mp3",
    "wordAudio": "audio/p058.mp3",
-   "meaning": "눈뭉치 (snowball fight: 눈싸움)"
+   "meaning": "눈뭉치 (snowball fight: 눈싸움)",
+   "textMeaning": "그들은 눈싸움을 하고 있다."
   },
   {
    "group": "compound words 5",
@@ -224,7 +248,8 @@
    "img": "img/25.webp",
    "audio": "audio/p064.mp3",
    "wordAudio": "audio/p063.mp3",
-   "meaning": "요리책"
+   "meaning": "요리책",
+   "textMeaning": "그는 큰 요리책을 읽고 있다."
   },
   {
    "group": "compound words 5",
@@ -233,7 +258,8 @@
    "img": "img/26.webp",
    "audio": "audio/p066.mp3",
    "wordAudio": "audio/p065.mp3",
-   "meaning": "서핑보드"
+   "meaning": "서핑보드",
+   "textMeaning": "그 소년은 새 서핑보드를 가지고 있다."
   },
   {
    "group": "compound words 5",
@@ -242,7 +268,8 @@
    "img": "img/27.webp",
    "audio": "audio/p068.mp3",
    "wordAudio": "audio/p067.mp3",
-   "meaning": "손전등"
+   "meaning": "손전등",
+   "textMeaning": "그 손전등은 그가 어둠 속에서 보는 것을 도울 것이다."
   },
   {
    "group": "compound words 5",
@@ -251,7 +278,8 @@
    "img": "img/28.webp",
    "audio": "audio/p070.mp3",
    "wordAudio": "audio/p069.mp3",
-   "meaning": "쇠스랑 (건초 등을 뜨는 큰 갈퀴)"
+   "meaning": "쇠스랑 (건초 등을 뜨는 큰 갈퀴)",
+   "textMeaning": "돼지를 안고 있는 그 남자는 쇠스랑을 가지고 있다."
   },
   {
    "group": "compound words 5",
@@ -260,7 +288,8 @@
    "img": "img/29.webp",
    "audio": "audio/p072.mp3",
    "wordAudio": "audio/p071.mp3",
-   "meaning": "일광화상 (햇볕에 탐)"
+   "meaning": "일광화상 (햇볕에 탐)",
+   "textMeaning": "이 남자는 햇볕에 심하게 탔다."
   },
   {
    "group": "compound words 5",
@@ -269,7 +298,8 @@
    "img": "img/30.webp",
    "audio": "audio/p074.mp3",
    "wordAudio": "audio/p073.mp3",
-   "meaning": "카우보이"
+   "meaning": "카우보이",
+   "textMeaning": "그 카우보이는 높다란 모자를 쓰고 있다."
   }
  ]
 }

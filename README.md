@@ -3,7 +3,9 @@
 쪽마다 원어민 음원으로 읽어 주는 파닉스 웹 전자책 모음입니다.
 
 - 책장: `https://<아이디>.github.io/phonics-books/`
-- 책 바로가기: `https://<아이디>.github.io/phonics-books/reader/?book=short-a`
+- 첫 화면에서 연습 방법 선택: 단어(`?mode=word`) / 문장(`?mode=sentence`)
+- 단어 책: `https://<아이디>.github.io/phonics-books/reader/?book=short-a&mode=word` — 단어 + 발음 + 단어 뜻(`meaning`)
+- 문장 책: `https://<아이디>.github.io/phonics-books/reader/?book=short-a&mode=sentence` — 문장 + 문장 읽기 + 문장 뜻(`textMeaning`)
 - 단어 따라 읽기: `https://<아이디>.github.io/phonics-books/repeat/?book=short-a`
 
 ## 폴더 구조
@@ -46,7 +48,9 @@ phonics-books/
       "word": "cat",
       "img": "img/01.webp",
       "audio": "audio/p004.mp3",
-      "wordAudio": "audio/p003.mp3"
+      "wordAudio": "audio/p003.mp3",
+      "meaning": "고양이",
+      "textMeaning": "나는 고양이를 본다."
     }
   ]
 }

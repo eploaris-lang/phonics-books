@@ -4,7 +4,7 @@
   const $ = id => document.getElementById(id);
   const bookId = new URLSearchParams(location.search).get('book') || 'short-a';
   const base = `../books/${encodeURIComponent(bookId)}/`;
-  $('read-link').href = `../reader/?book=${encodeURIComponent(bookId)}`;
+  $('read-link').href = `../reader/?book=${encodeURIComponent(bookId)}&mode=word`;
 
   // ---------- 책 데이터 ----------
   let words = [];

@@ -8,7 +8,8 @@
    "img": "img/01.webp",
    "audio": "audio/p004.mp3",
    "wordAudio": "audio/p003.mp3",
-   "meaning": "잡동사니"
+   "meaning": "잡동사니",
+   "textMeaning": "그는 그 상자 안에 많은 잡동사니를 가지고 있다."
   },
   {
    "group": "unk words",
@@ -17,7 +18,8 @@
    "img": "img/02.webp",
    "audio": "audio/p006.mp3",
    "wordAudio": "audio/p005.mp3",
-   "meaning": "낙제하다, 시험에 떨어지다"
+   "meaning": "낙제하다, 시험에 떨어지다",
+   "textMeaning": "그는 낙제하지 않았다."
   },
   {
    "group": "unk words",
@@ -26,7 +28,8 @@
    "img": "img/03.webp",
    "audio": "audio/p008.mp3",
    "wordAudio": "audio/p007.mp3",
-   "meaning": "악취가 났다"
+   "meaning": "악취가 났다",
+   "textMeaning": "그 깡통은 악취가 났다. 웩!"
   },
   {
    "group": "unk words",
@@ -35,7 +38,8 @@
    "img": "img/04.webp",
    "audio": "audio/p010.mp3",
    "wordAudio": "audio/p009.mp3",
-   "meaning": "이층 침대 (top bunk: 위층 침대)"
+   "meaning": "이층 침대 (top bunk: 위층 침대)",
+   "textMeaning": "그 위쪽 침대는 정돈되어 있지 않다."
   },
   {
    "group": "unk words",
@@ -44,7 +48,8 @@
    "img": "img/05.webp",
    "audio": "audio/p012.mp3",
    "wordAudio": "audio/p011.mp3",
-   "meaning": "덩어리"
+   "meaning": "덩어리",
+   "textMeaning": "너는 나의 간식의 한 덩어리를 가져도 된다."
   },
   {
    "group": "unk words",
@@ -53,7 +58,8 @@
    "img": "img/06.webp",
    "audio": "audio/p014.mp3",
    "wordAudio": "audio/p013.mp3",
-   "meaning": "스컹크"
+   "meaning": "스컹크",
+   "textMeaning": "스컹크 한 마리가 그 침대에 있다!"
   },
   {
    "group": "ush words",
@@ -62,7 +68,8 @@
    "img": "img/07.webp",
    "audio": "audio/p019.mp3",
    "wordAudio": "audio/p018.mp3",
-   "meaning": "서두르다, 급히 움직이다"
+   "meaning": "서두르다, 급히 움직이다",
+   "textMeaning": "서두르지 마라! 너는 미끄러질지도 모른다."
   },
   {
    "group": "ush words",
@@ -71,7 +78,8 @@
    "img": "img/08.webp",
    "audio": "audio/p021.mp3",
    "wordAudio": "audio/p020.mp3",
-   "meaning": "죽 (곡물을 묽게 끓인 음식)"
+   "meaning": "죽 (곡물을 묽게 끓인 음식)",
+   "textMeaning": "나의 죽을 먹을거야."
   },
   {
    "group": "ush words",
@@ -80,7 +88,8 @@
    "img": "img/09.webp",
    "audio": "audio/p023.mp3",
    "wordAudio": "audio/p022.mp3",
-   "meaning": "빗, 솔, 붓"
+   "meaning": "빗, 솔, 붓",
+   "textMeaning": "그녀는 작은 브러쉬(붓)를 가지고 있다."
   },
   {
    "group": "ush words",
@@ -89,7 +98,8 @@
    "img": "img/10.webp",
    "audio": "audio/p025.mp3",
    "wordAudio": "audio/p024.mp3",
-   "meaning": "으깨다, 찌그러뜨리다, 부수다"
+   "meaning": "으깨다, 찌그러뜨리다, 부수다",
+   "textMeaning": "이 남자는 화가 났다! 그는 그것을 부숴 버릴 것이다."
   },
   {
    "group": "ush words",
@@ -98,7 +108,8 @@
    "img": "img/11.webp",
    "audio": "audio/p027.mp3",
    "wordAudio": "audio/p026.mp3",
-   "meaning": "쉿!"
+   "meaning": "쉿!",
+   "textMeaning": "쉿! 소리지르지 마."
   },
   {
    "group": "ush words",
@@ -107,7 +118,8 @@
    "img": "img/12.webp",
    "audio": "audio/p029.mp3",
    "wordAudio": "audio/p028.mp3",
-   "meaning": "(변기 등의) 물이 내려가다"
+   "meaning": "(변기 등의) 물이 내려가다",
+   "textMeaning": "변기 물이 내려가지 않을 것이다."
   },
   {
    "group": "unch words",
@@ -116,7 +128,8 @@
    "img": "img/13.webp",
    "audio": "audio/p034.mp3",
    "wordAudio": "audio/p033.mp3",
-   "meaning": "점심, 점심 식사"
+   "meaning": "점심, 점심 식사",
+   "textMeaning": "그는 점심으로 핫도그를 먹을 수 있다."
   },
   {
    "group": "unch words",
@@ -125,7 +138,8 @@
    "img": "img/14.webp",
    "audio": "audio/p036.mp3",
    "wordAudio": "audio/p035.mp3",
-   "meaning": "송이, 다발"
+   "meaning": "송이, 다발",
+   "textMeaning": "그것은 큰 (포도)송이다. 먹어볼래?"
   },
   {
    "group": "unch words",
@@ -134,7 +148,8 @@
    "img": "img/15.webp",
    "audio": "audio/p038.mp3",
    "wordAudio": "audio/p037.mp3",
-   "meaning": "우적우적 먹다, 씹어 먹다"
+   "meaning": "우적우적 먹다, 씹어 먹다",
+   "textMeaning": "그 큰 물고기는 수초를 아삭아삭 씹어 먹을 수 있다."
   },
   {
    "group": "unch words",
@@ -143,7 +158,8 @@
    "img": "img/16.webp",
    "audio": "audio/p040.mp3",
    "wordAudio": "audio/p039.mp3",
-   "meaning": "주먹으로 치다, 펀치를 날리다"
+   "meaning": "주먹으로 치다, 펀치를 날리다",
+   "textMeaning": "이 남자는 샌드백을 주먹으로 칠 수 있다."
   },
   {
    "group": "unch words",
@@ -152,7 +168,8 @@
    "img": "img/17.webp",
    "audio": "audio/p042.mp3",
    "wordAudio": "audio/p041.mp3",
-   "meaning": "아삭아삭(오도독) 씹어 먹다"
+   "meaning": "아삭아삭(오도독) 씹어 먹다",
+   "textMeaning": "그 개는 그의 음식을 오도독 오도독 씹어 먹을 것이다."
   },
   {
    "group": "unch words",
@@ -161,7 +178,8 @@
    "img": "img/18.webp",
    "audio": "audio/p044.mp3",
    "wordAudio": "audio/p043.mp3",
-   "meaning": "브런치 (아침 겸 점심)"
+   "meaning": "브런치 (아침 겸 점심)",
+   "textMeaning": "나는 아점(브런치)우로 이 음식을 먹을 것이다."
   },
   {
    "group": "ump words",
@@ -170,7 +188,8 @@
    "img": "img/19.webp",
    "audio": "audio/p049.mp3",
    "wordAudio": "audio/p048.mp3",
-   "meaning": "점프하다, 뛰어오르다"
+   "meaning": "점프하다, 뛰어오르다",
+   "textMeaning": "그는 멀리 뛸 수 있다."
   },
   {
    "group": "ump words",
@@ -179,7 +198,8 @@
    "img": "img/20.webp",
    "audio": "audio/p051.mp3",
    "wordAudio": "audio/p050.mp3",
-   "meaning": "(낙타 등의) 혹, 불룩 솟은 곳"
+   "meaning": "(낙타 등의) 혹, 불룩 솟은 곳",
+   "textMeaning": "그는 (낙타의 등)혹 위에서 타고 달릴 것이다."
   },
   {
    "group": "ump words",
@@ -188,7 +208,8 @@
    "img": "img/21.webp",
    "audio": "audio/p053.mp3",
    "wordAudio": "audio/p052.mp3",
-   "meaning": "펌프질하다, 공기를 넣다"
+   "meaning": "펌프질하다, 공기를 넣다",
+   "textMeaning": "그는 그것에 너무 많이 펌프질했니?"
   },
   {
    "group": "ump words",
@@ -197,7 +218,8 @@
    "img": "img/22.webp",
    "audio": "audio/p055.mp3",
    "wordAudio": "audio/p054.mp3",
-   "meaning": "나무 그루터기"
+   "meaning": "나무 그루터기",
+   "textMeaning": "그 남자는 나무 그루터기 옆에 있다."
   },
   {
    "group": "ump words",
@@ -206,7 +228,8 @@
    "img": "img/23.webp",
    "audio": "audio/p057.mp3",
    "wordAudio": "audio/p056.mp3",
-   "meaning": "덤프 (dump truck: 덤프트럭)"
+   "meaning": "덤프 (dump truck: 덤프트럭)",
+   "textMeaning": "그는 큰 덤프트럭을 운전할 수 있다."
   },
   {
    "group": "ump words",
@@ -215,7 +238,8 @@
    "img": "img/24.webp",
    "audio": "audio/p059.mp3",
    "wordAudio": "audio/p058.mp3",
-   "meaning": "심술쟁이"
+   "meaning": "심술쟁이",
+   "textMeaning": "그녀는 투덜(심술)쟁이다."
   },
   {
    "group": "ung words",
@@ -224,7 +248,8 @@
    "img": "img/25.webp",
    "audio": "audio/p064.mp3",
    "wordAudio": "audio/p063.mp3",
-   "meaning": "널었다"
+   "meaning": "널었다",
+   "textMeaning": "나는 말리기 위해 그 헝겊을 밖에 널었다."
   },
   {
    "group": "ung words",
@@ -233,7 +258,8 @@
    "img": "img/26.webp",
    "audio": "audio/p066.mp3",
    "wordAudio": "audio/p065.mp3",
-   "meaning": "노래했다"
+   "meaning": "노래했다",
+   "textMeaning": "그 유인원은 웃긴 노래를 불렀다."
   },
   {
    "group": "ung words",
@@ -242,7 +268,8 @@
    "img": "img/27.webp",
    "audio": "audio/p068.mp3",
    "wordAudio": "audio/p067.mp3",
-   "meaning": "울렸다"
+   "meaning": "울렸다",
+   "textMeaning": "그는 종을 울렸다."
   },
   {
    "group": "ung words",
@@ -251,7 +278,8 @@
    "img": "img/28.webp",
    "audio": "audio/p070.mp3",
    "wordAudio": "audio/p069.mp3",
-   "meaning": "달라붙었다"
+   "meaning": "달라붙었다",
+   "textMeaning": "그 깡통은 그녀의 발에 꽉 끼었다."
   },
   {
    "group": "ung words",
@@ -260,7 +288,8 @@
    "img": "img/29.webp",
    "audio": "audio/p072.mp3",
    "wordAudio": "audio/p071.mp3",
-   "meaning": "내던졌다"
+   "meaning": "내던졌다",
+   "textMeaning": "그는 그것을 멀리 내던졌다."
   },
   {
    "group": "ung words",
@@ -269,7 +298,8 @@
    "img": "img/30.webp",
    "audio": "audio/p074.mp3",
    "wordAudio": "audio/p073.mp3",
-   "meaning": "(물기를) 짰다"
+   "meaning": "(물기를) 짰다",
+   "textMeaning": "그녀는 그 불 위에서 그것을 쥐어짰다."
   },
   {
    "group": "ust words",
@@ -278,7 +308,8 @@
    "img": "img/31.webp",
    "audio": "audio/p079.mp3",
    "wordAudio": "audio/p078.mp3",
-   "meaning": "~해야 한다"
+   "meaning": "~해야 한다",
+   "textMeaning": "그는 그의 일을 해야만 한다."
   },
   {
    "group": "ust words",
@@ -287,7 +318,8 @@
    "img": "img/32.webp",
    "audio": "audio/p081.mp3",
    "wordAudio": "audio/p080.mp3",
-   "meaning": "먼지"
+   "meaning": "먼지",
+   "textMeaning": "그는 먼지를 쓸어낼 것이다."
   },
   {
    "group": "ust words",
@@ -296,7 +328,8 @@
    "img": "img/33.webp",
    "audio": "audio/p083.mp3",
    "wordAudio": "audio/p082.mp3",
-   "meaning": "단지"
+   "meaning": "단지",
+   "textMeaning": "내려와라! 그것은 그냥 작은 것일 뿐이다."
   },
   {
    "group": "ust words",
@@ -305,7 +338,8 @@
    "img": "img/34.webp",
    "audio": "audio/p085.mp3",
    "wordAudio": "audio/p084.mp3",
-   "meaning": "돌풍"
+   "meaning": "돌풍",
+   "textMeaning": "큰 돌풍이다!"
   },
   {
    "group": "ust words",
@@ -314,7 +348,8 @@
    "img": "img/35.webp",
    "audio": "audio/p087.mp3",
    "wordAudio": "audio/p086.mp3",
-   "meaning": "부수다, 망가뜨리다"
+   "meaning": "부수다, 망가뜨리다",
+   "textMeaning": "그 화난 남자는 차를 부술지도 모른다."
   },
   {
    "group": "ust words",
@@ -323,7 +358,8 @@
    "img": "img/36.webp",
    "audio": "audio/p089.mp3",
    "wordAudio": "audio/p088.mp3",
-   "meaning": "빵 껍질"
+   "meaning": "빵 껍질",
+   "textMeaning": "너는 파자테두리(빵껍질) 먹는 것을 좋아하니?"
   }
  ]
 }

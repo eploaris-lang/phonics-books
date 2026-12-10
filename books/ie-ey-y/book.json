@@ -8,7 +8,8 @@
    "img": "img/01.webp",
    "audio": "audio/p004.mp3",
    "wordAudio": "audio/p003.mp3",
-   "meaning": "하키 (ice hockey: 아이스하키)"
+   "meaning": "하키 (ice hockey: 아이스하키)",
+   "textMeaning": "그는 아이스하키를 하고 있다."
   },
   {
    "group": "-ey words",
@@ -17,7 +18,8 @@
    "img": "img/02.webp",
    "audio": "audio/p006.mp3",
    "wordAudio": "audio/p005.mp3",
-   "meaning": "굴뚝"
+   "meaning": "굴뚝",
+   "textMeaning": "이 남자는 굴뚝을 청소하고 있다."
   },
   {
    "group": "-ey words",
@@ -26,7 +28,8 @@
    "img": "img/03.webp",
    "audio": "audio/p008.mp3",
    "wordAudio": "audio/p007.mp3",
-   "meaning": "기수 (disc jockey: 디스크자키, DJ)"
+   "meaning": "기수 (disc jockey: 디스크자키, DJ)",
+   "textMeaning": "그 DJ가 음악을 튼다."
   },
   {
    "group": "-ey words",
@@ -35,7 +38,8 @@
    "img": "img/04.webp",
    "audio": "audio/p010.mp3",
    "wordAudio": "audio/p009.mp3",
-   "meaning": "열쇠"
+   "meaning": "열쇠",
+   "textMeaning": "그녀가 그것을 열려면 열쇠가 필요하다."
   },
   {
    "group": "-ey words",
@@ -44,7 +48,8 @@
    "img": "img/05.webp",
    "audio": "audio/p012.mp3",
    "wordAudio": "audio/p011.mp3",
-   "meaning": "칠면조 (칠면조 요리)"
+   "meaning": "칠면조 (칠면조 요리)",
+   "textMeaning": "그는 저녁 식사로 먹을 칠면조고기를 썰 것이다."
   },
   {
    "group": "-ey words",
@@ -53,7 +58,8 @@
    "img": "img/06.webp",
    "audio": "audio/p014.mp3",
    "wordAudio": "audio/p013.mp3",
-   "meaning": "당나귀"
+   "meaning": "당나귀",
+   "textMeaning": "그가 당나귀에게 꼬리를 핀으로 붙일 수 있을까?"
   },
   {
    "group": "-ie words",
@@ -62,7 +68,8 @@
    "img": "img/07.webp",
    "audio": "audio/p019.mp3",
    "wordAudio": "audio/p018.mp3",
-   "meaning": "브라우니 (초콜릿 케이크)"
+   "meaning": "브라우니 (초콜릿 케이크)",
+   "textMeaning": "브라우니 한 조각과 우유 좀 주세요."
   },
   {
    "group": "-ie words",
@@ -71,7 +78,8 @@
    "img": "img/08.webp",
    "audio": "audio/p021.mp3",
    "wordAudio": "audio/p020.mp3",
-   "meaning": "골키퍼"
+   "meaning": "골키퍼",
+   "textMeaning": "이 소년은 골키퍼이다."
   },
   {
    "group": "-ie words",
@@ -80,7 +88,8 @@
    "img": "img/09.webp",
    "audio": "audio/p023.mp3",
    "wordAudio": "audio/p022.mp3",
-   "meaning": "대초원 (prairie dog: 프레리도그)"
+   "meaning": "대초원 (prairie dog: 프레리도그)",
+   "textMeaning": "이것은 프레리도그라고 부른다."
   },
   {
    "group": "-ie words",
@@ -89,7 +98,8 @@
    "img": "img/10.webp",
    "audio": "audio/p025.mp3",
    "wordAudio": "audio/p024.mp3",
-   "meaning": "귀염둥이"
+   "meaning": "귀염둥이",
+   "textMeaning": "그녀의 아기 고양이는 정말 귀염둥이다."
   },
   {
    "group": "-ie words",
@@ -98,7 +108,8 @@
    "img": "img/11.webp",
    "audio": "audio/p027.mp3",
    "wordAudio": "audio/p026.mp3",
-   "meaning": "쿠키"
+   "meaning": "쿠키",
+   "textMeaning": "내가 쿠키 하나 먹어도 될까요?"
   },
   {
    "group": "-ie words",
@@ -107,7 +118,8 @@
    "img": "img/12.webp",
    "audio": "audio/p029.mp3",
    "wordAudio": "audio/p028.mp3",
-   "meaning": "아기용 털신, 덧신"
+   "meaning": "아기용 털신, 덧신",
+   "textMeaning": "그 분홍색 아기용 신발은 나의 여동생 것이다."
   },
   {
    "group": "-y words",
@@ -116,7 +128,8 @@
    "img": "img/13.webp",
    "audio": "audio/p034.mp3",
    "wordAudio": "audio/p033.mp3",
-   "meaning": "지저분한, 칠칠맞게 흘리는"
+   "meaning": "지저분한, 칠칠맞게 흘리는",
+   "textMeaning": "케이크를 든 그 남자는 지저분하게 먹는 사람이다."
   },
   {
    "group": "-y words",
@@ -125,7 +138,8 @@
    "img": "img/14.webp",
    "audio": "audio/p036.mp3",
    "wordAudio": "audio/p035.mp3",
-   "meaning": "제정신이 아닌"
+   "meaning": "제정신이 아닌",
+   "textMeaning": "내 생각에 그녀가 약간 미쳐가고 있는 것 같아!"
   },
   {
    "group": "-y words",
@@ -134,7 +148,8 @@
    "img": "img/15.webp",
    "audio": "audio/p038.mp3",
    "wordAudio": "audio/p037.mp3",
-   "meaning": "어지러운"
+   "meaning": "어지러운",
+   "textMeaning": "그는 몹시 어지러움을 느끼고 있다."
   },
   {
    "group": "-y words",
@@ -143,7 +158,8 @@
    "img": "img/16.webp",
    "audio": "audio/p040.mp3",
    "wordAudio": "audio/p039.mp3",
-   "meaning": "마흔 살"
+   "meaning": "마흔 살",
+   "textMeaning": "그는 생일에 40세가 된다."
   },
   {
    "group": "-y words",
@@ -152,7 +168,8 @@
    "img": "img/17.webp",
    "audio": "audio/p042.mp3",
    "wordAudio": "audio/p041.mp3",
-   "meaning": "우스꽝스러운, 바보 같은"
+   "meaning": "우스꽝스러운, 바보 같은",
+   "textMeaning": "두 마리 개가 우스꽝스럽게 굴고 있다."
   },
   {
    "group": "-y words",
@@ -161,7 +178,8 @@
    "img": "img/18.webp",
    "audio": "audio/p044.mp3",
    "wordAudio": "audio/p043.mp3",
-   "meaning": "사탕 (candy cane: 지팡이 모양 사탕)"
+   "meaning": "사탕 (candy cane: 지팡이 모양 사탕)",
+   "textMeaning": "그 작은 소녀는 큰 지팡이 사탕을 가지고 있다."
   }
  ]
 }

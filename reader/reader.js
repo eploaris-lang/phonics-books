@@ -1,7 +1,13 @@
-/* 파닉스 리더 공용 뷰어 — reader/?book=폴더이름 */
+/* 파닉스 리더 공용 뷰어 — reader/?book=폴더이름&mode=word|sentence
+   word: 단어 + 단어 발음 + 단어 뜻 / sentence: 문장 + 문장 읽기 + 문장 뜻 */
 (async () => {
   const $ = id => document.getElementById(id);
-  const bookId = new URLSearchParams(location.search).get('book');
+  const params = new URLSearchParams(location.search);
+  const bookId = params.get('book');
+  const mode = params.get('mode') === 'word' ? 'word' : 'sentence';
+  const shelfUrl = `../?mode=${mode}`;
+  document.querySelectorAll('a[href="../"]').forEach(a => { a.href = shelfUrl; });
+  document.body.classList.add(mode + '-mode');
   if (!bookId || !/^[\w-]+$/.test(bookId)) { $('load-msg').innerHTML = '책 주소가 올바르지 않아요.<br><a href="../" style="color:#fde047">책장으로 가기</a>'; return; }
   const base = `../books/${bookId}/`;
   let book;
@@ -14,9 +20,15 @@
     return;
   }
   $('load-msg').remove();
-  const pagesData = book.pages.map(p => ({ ...p, img: base + p.img, audio: base + p.audio, wordAudio: p.wordAudio ? base + p.wordAudio : null }));
-  document.title = book.title;
-  $('book-title').textContent = '📖 ' + book.title;
+  const pagesData = book.pages.map(p => {
+    const q = { ...p, img: base + p.img, audio: base + p.audio, wordAudio: p.wordAudio ? base + p.wordAudio : null };
+    return mode === 'word'
+      ? { ...q, display: p.word, audio: q.wordAudio || q.audio, mean: p.meaning || '' }
+      : { ...q, display: p.text, mean: p.textMeaning || '' };
+  });
+  document.title = (mode === 'word' ? '단어 · ' : '문장 · ') + book.title;
+  $('book-title').innerHTML = `${mode === 'word' ? '🔤 단어 연습' : '📖 문장 연습'}<br><small>${book.title.replace(/[&<>"]/g, '')}</small>`;
+  document.querySelector('.sub-hint').textContent = mode === 'word' ? '🔊 단어를 누르면 다시 들어요' : '🔊 문장을 누르면 다시 읽어요 · 빨간 낱말은 낱말만';
 
   const player = $('player');
   const pageIndicator = $('page-indicator'), famBadge = $('fam-badge');
@@ -77,8 +89,8 @@
   });
 
   const cur = () => pagesData[currentPage];
-  const speakSentence = () => play(cur().audio, false, cur().text);
-  const speakWord = () => cur().wordAudio ? play(cur().wordAudio, true, cur().word) : speakSentence();
+  const speakSentence = () => play(cur().audio, false, cur().display);
+  const speakWord = () => (mode === 'sentence' && cur().wordAudio) ? play(cur().wordAudio, true, cur().word) : speakSentence();
 
   function onStart() {
     const w = sentenceTextEl.querySelector('.highlight-word');
@@ -105,15 +117,15 @@
     const item = cur();
     pageIndicator.textContent = `${currentPage + 1} / ${pagesData.length}`;
     famBadge.textContent = item.group || '';
-    let html = esc(item.text);
-    if (item.word) {
+    let html = esc(item.display);
+    if (mode === 'sentence' && item.word) {
       const w = item.word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
       const exact = new RegExp(`\\b(${w})\\b`, 'i');
       // 정확히 없으면 변형(skid → skidded)까지 강조
       html = exact.test(html) ? html.replace(exact, '<span class="highlight-word" id="hw">$1</span>')
                               : html.replace(new RegExp(`\\b(${w}\\w*)`, 'i'), '<span class="highlight-word" id="hw">$1</span>');
     }
-    $('meaning').innerHTML = item.meaning ? `<b>${esc(item.word || '')}</b>${esc(item.meaning)}` : '';
+    $('meaning').textContent = item.mean;
     sentenceTextEl.innerHTML = html;
     // 한 줄에 맞추되(최소 32px), 안 되면 두 줄로 줄바꿈하고 두 줄 안에 들어올 때까지 줄임
     const el = sentenceTextEl;

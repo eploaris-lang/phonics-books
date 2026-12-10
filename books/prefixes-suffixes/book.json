@@ -8,7 +8,8 @@
    "img": "img/01.webp",
    "audio": "audio/p008.mp3",
    "wordAudio": "audio/p003.mp3",
-   "meaning": "다시 쓰다, 고쳐 쓰다"
+   "meaning": "다시 쓰다, 고쳐 쓰다",
+   "textMeaning": "그 소년은 그것을 다시 써야할 것이다."
   },
   {
    "group": "re- words",
@@ -17,7 +18,8 @@
    "img": "img/02.webp",
    "audio": "audio/p005.mp3",
    "wordAudio": "audio/p004.mp3",
-   "meaning": "(도서 대출을) 연장하다, 갱신하다"
+   "meaning": "(도서 대출을) 연장하다, 갱신하다",
+   "textMeaning": "그 소녀는 도서대출 기간을 연장할 것이다."
   },
   {
    "group": "re- words",
@@ -26,7 +28,8 @@
    "img": "img/03.webp",
    "audio": "audio/p009.mp3",
    "wordAudio": "audio/p007.mp3",
-   "meaning": "다시 읽다"
+   "meaning": "다시 읽다",
+   "textMeaning": "그는 좋은 부분들을 다시 읽는 것을 좋아한다."
   },
   {
    "group": "re- words",
@@ -35,7 +38,8 @@
    "img": "img/04.webp",
    "audio": "audio/p006.mp3",
    "wordAudio": "audio/p010.mp3",
-   "meaning": "반납하다, 돌려주다"
+   "meaning": "반납하다, 돌려주다",
+   "textMeaning": "그는 쌓아둔 책을 반납할 것이다."
   },
   {
    "group": "re- words",
@@ -44,7 +48,8 @@
    "img": "img/05.webp",
    "audio": "audio/p012.mp3",
    "wordAudio": "audio/p011.mp3",
-   "meaning": "다시 채우다, 리필하다"
+   "meaning": "다시 채우다, 리필하다",
+   "textMeaning": "그녀는 그녀의 빨간 컵을 다시 채울 수 있다."
   },
   {
    "group": "re- words",
@@ -53,7 +58,8 @@
    "img": "img/06.webp",
    "audio": "audio/p014.mp3",
    "wordAudio": "audio/p013.mp3",
-   "meaning": "다시 걸다, 다시 매달다"
+   "meaning": "다시 걸다, 다시 매달다",
+   "textMeaning": "그는 그것을 다시 걸어야 한다."
   },
   {
    "group": "mis- words",
@@ -62,7 +68,8 @@
    "img": "img/07.webp",
    "audio": "audio/p023.mp3",
    "wordAudio": "audio/p018.mp3",
-   "meaning": "잘못 인도하다, 오해하게 하다"
+   "meaning": "잘못 인도하다, 오해하게 하다",
+   "textMeaning": "그 지도가 그녀를 잘못 인도했니?"
   },
   {
    "group": "mis- words",
@@ -71,7 +78,8 @@
    "img": "img/08.webp",
    "audio": "audio/p020.mp3",
    "wordAudio": "audio/p019.mp3",
-   "meaning": "학대하다, 함부로 대하다"
+   "meaning": "학대하다, 함부로 대하다",
+   "textMeaning": "지도자는 부하를 함부로 대한면 안 된다."
   },
   {
    "group": "mis- words",
@@ -80,7 +88,8 @@
    "img": "img/09.webp",
    "audio": "audio/p024.mp3",
    "wordAudio": "audio/p022.mp3",
-   "meaning": "제자리에 두지 않다, 분실하다"
+   "meaning": "제자리에 두지 않다, 분실하다",
+   "textMeaning": "항공사가 그의 수하물을 분실했니?"
   },
   {
    "group": "mis- words",
@@ -89,7 +98,8 @@
    "img": "img/10.webp",
    "audio": "audio/p021.mp3",
    "wordAudio": "audio/p025.mp3",
-   "meaning": "철자를 틀리다"
+   "meaning": "철자를 틀리다",
+   "textMeaning": "그는 그것의 철자를 틀리지 않으려고 노력할 것이다."
   },
   {
    "group": "mis- words",
@@ -98,7 +108,8 @@
    "img": "img/11.webp",
    "audio": "audio/p027.mp3",
    "wordAudio": "audio/p026.mp3",
-   "meaning": "짝이 맞지 않는 것, 부조화"
+   "meaning": "짝이 맞지 않는 것, 부조화",
+   "textMeaning": "그가 찾을 수 있는 건 짝이 안 맞는 것뿐이다."
   },
   {
    "group": "mis- words",
@@ -107,7 +118,8 @@
    "img": "img/12.webp",
    "audio": "audio/p029.mp3",
    "wordAudio": "audio/p028.mp3",
-   "meaning": "오용하다, 잘못 사용하다"
+   "meaning": "오용하다, 잘못 사용하다",
+   "textMeaning": "나는 그가 저것을 잘못 사용하지(오용) 않았으면 좋겠어!"
   },
   {
    "group": "un- words",
@@ -116,7 +128,8 @@
    "img": "img/13.webp",
    "audio": "audio/p034.mp3",
    "wordAudio": "audio/p033.mp3",
-   "meaning": "(감긴 것을) 풀다"
+   "meaning": "(감긴 것을) 풀다",
+   "textMeaning": "그는 팔에 감긴 뱀을 풀 수 없다."
   },
   {
    "group": "un- words",
@@ -125,7 +138,8 @@
    "img": "img/14.webp",
    "audio": "audio/p036.mp3",
    "wordAudio": "audio/p035.mp3",
-   "meaning": "깨끗하지 않은, 더러운"
+   "meaning": "깨끗하지 않은, 더러운",
+   "textMeaning": "그녀의 책상은 깨끗하지 않다.(지저분하다)"
   },
   {
    "group": "un- words",
@@ -134,7 +148,8 @@
    "img": "img/15.webp",
    "audio": "audio/p038.mp3",
    "wordAudio": "audio/p037.mp3",
-   "meaning": "자물쇠를 열다, 잠금을 풀다"
+   "meaning": "자물쇠를 열다, 잠금을 풀다",
+   "textMeaning": "그녀는 그 문을 열 수 없다."
   },
   {
    "group": "un- words",
@@ -143,7 +158,8 @@
    "img": "img/16.webp",
    "audio": "audio/p040.mp3",
    "wordAudio": "audio/p039.mp3",
-   "meaning": "포장을 풀다, 뜯다"
+   "meaning": "포장을 풀다, 뜯다",
+   "textMeaning": "그녀는 언제쯤 선물을 열어볼까?"
   },
   {
    "group": "un- words",
@@ -152,7 +168,8 @@
    "img": "img/17.webp",
    "audio": "audio/p042.mp3",
    "wordAudio": "audio/p041.mp3",
-   "meaning": "짐을 풀다"
+   "meaning": "짐을 풀다",
+   "textMeaning": "그는 진흙 속에서 짐을 풀고 싶지 않았다!"
   },
   {
    "group": "un- words",
@@ -161,7 +178,8 @@
    "img": "img/18.webp",
    "audio": "audio/p044.mp3",
    "wordAudio": "audio/p043.mp3",
-   "meaning": "불친절한, 매정한"
+   "meaning": "불친절한, 매정한",
+   "textMeaning": "그 두 남자는 불친절하게 행동하고 있다."
   },
   {
    "group": "-ful words",
@@ -170,7 +188,8 @@
    "img": "img/19.webp",
    "audio": "audio/p049.mp3",
    "wordAudio": "audio/p048.mp3",
-   "meaning": "유용한"
+   "meaning": "유용한",
+   "textMeaning": "그 망치는 유용한 도구 하나이다."
   },
   {
    "group": "-ful words",
@@ -179,7 +198,8 @@
    "img": "img/20.webp",
    "audio": "audio/p051.mp3",
    "wordAudio": "audio/p050.mp3",
-   "meaning": "조심하는, 주의하는"
+   "meaning": "조심하는, 주의하는",
+   "textMeaning": "언덕에서 조심해!"
   },
   {
    "group": "-ful words",
@@ -188,7 +208,8 @@
    "img": "img/21.webp",
    "audio": "audio/p053.mp3",
    "wordAudio": "audio/p052.mp3",
-   "meaning": "우아한, 품위 있는"
+   "meaning": "우아한, 품위 있는",
+   "textMeaning": "그는 몸놀림이 날렵하지 않다."
   },
   {
    "group": "-ful words",
@@ -197,7 +218,8 @@
    "img": "img/22.webp",
    "audio": "audio/p055.mp3",
    "wordAudio": "audio/p054.mp3",
-   "meaning": "쾌활한"
+   "meaning": "쾌활한",
+   "textMeaning": "이 사람은 매우 쾌활한 남자다!"
   },
   {
    "group": "-ful words",
@@ -206,7 +228,8 @@
    "img": "img/23.webp",
    "audio": "audio/p057.mp3",
    "wordAudio": "audio/p056.mp3",
-   "meaning": "한 아름 (두 팔로 가득 안을 분량)"
+   "meaning": "한 아름 (두 팔로 가득 안을 분량)",
+   "textMeaning": "저 버섯은 한 아름이나 된다."
   },
   {
    "group": "-ful words",
@@ -215,7 +238,8 @@
    "img": "img/24.webp",
    "audio": "audio/p059.mp3",
    "wordAudio": "audio/p058.mp3",
-   "meaning": "장난기 많은, 놀기 좋아하는"
+   "meaning": "장난기 많은, 놀기 좋아하는",
+   "textMeaning": "그 소년은 오늘 장난기가 넘치는 기분이다."
   },
   {
    "group": "-ly words",
@@ -224,7 +248,8 @@
    "img": "img/25.webp",
    "audio": "audio/p064.mp3",
    "wordAudio": "audio/p063.mp3",
-   "meaning": "느리게, 천천히"
+   "meaning": "느리게, 천천히",
+   "textMeaning": "거북이와 달팽이가 아주 천천히 가고 있다."
   },
   {
    "group": "-ly words",
@@ -233,7 +258,8 @@
    "img": "img/26.webp",
    "audio": "audio/p066.mp3",
    "wordAudio": "audio/p065.mp3",
-   "meaning": "안전하게"
+   "meaning": "안전하게",
+   "textMeaning": "그는 그의 자전거를 안전하게 타고 있다."
   },
   {
    "group": "-ly words",
@@ -242,7 +268,8 @@
    "img": "img/27.webp",
    "audio": "audio/p068.mp3",
    "wordAudio": "audio/p067.mp3",
-   "meaning": "서툴게"
+   "meaning": "서툴게",
+   "textMeaning": "그는 노래를 엉망으로 부르고 있다."
   },
   {
    "group": "-ly words",
@@ -251,7 +278,8 @@
    "img": "img/28.webp",
    "audio": "audio/p070.mp3",
    "wordAudio": "audio/p069.mp3",
-   "meaning": "기꺼이"
+   "meaning": "기꺼이",
+   "textMeaning": "그는 기꺼이 너에게 그 꽃들을 보여 줄 것이다."
   },
   {
    "group": "-ly words",
@@ -260,7 +288,8 @@
    "img": "img/29.webp",
    "audio": "audio/p072.mp3",
    "wordAudio": "audio/p071.mp3",
-   "meaning": "시끄럽게"
+   "meaning": "시끄럽게",
+   "textMeaning": "그는 그 음악을 크게 틀고 있다."
   },
   {
    "group": "-ly words",
@@ -269,7 +298,8 @@
    "img": "img/30.webp",
    "audio": "audio/p074.mp3",
    "wordAudio": "audio/p073.mp3",
-   "meaning": "자랑스럽게"
+   "meaning": "자랑스럽게",
+   "textMeaning": "그 소년은 자랑스럽게 이빨을 들고 있다."
   },
   {
    "group": "-est words",
@@ -278,7 +308,8 @@
    "img": "img/31.webp",
    "audio": "audio/p079.mp3",
    "wordAudio": "audio/p078.mp3",
-   "meaning": "가장 더운"
+   "meaning": "가장 더운",
+   "textMeaning": "오늘이 여름 중 가장 더운 날이다."
   },
   {
    "group": "-est words",
@@ -287,7 +318,8 @@
    "img": "img/32.webp",
    "audio": "audio/p081.mp3",
    "wordAudio": "audio/p080.mp3",
-   "meaning": "가장 큰"
+   "meaning": "가장 큰",
+   "textMeaning": "저것은 그 남자가 가진 가장 큰 도구이다."
   },
   {
    "group": "-est words",
@@ -296,7 +328,8 @@
    "img": "img/33.webp",
    "audio": "audio/p083.mp3",
    "wordAudio": "audio/p082.mp3",
-   "meaning": "가장 작은"
+   "meaning": "가장 작은",
+   "textMeaning": "그 광대는 가장 작은 세발자전거를 탈 것이다."
   },
   {
    "group": "-est words",
@@ -305,7 +338,8 @@
    "img": "img/34.webp",
    "audio": "audio/p085.mp3",
    "wordAudio": "audio/p084.mp3",
-   "meaning": "가장 깨끗한"
+   "meaning": "가장 깨끗한",
+   "textMeaning": "그는 가장 깨끗한 차를 가지게 될 것이다."
   },
   {
    "group": "-est words",
@@ -314,7 +348,8 @@
    "img": "img/35.webp",
    "audio": "audio/p087.mp3",
    "wordAudio": "audio/p086.mp3",
-   "meaning": "가장 추운"
+   "meaning": "가장 추운",
+   "textMeaning": "오늘은 일 년 중 가장 추운 날이다."
   },
   {
    "group": "-est words",
@@ -323,7 +358,8 @@
    "img": "img/36.webp",
    "audio": "audio/p089.mp3",
    "wordAudio": "audio/p088.mp3",
-   "meaning": "가장 싼"
+   "meaning": "가장 싼",
+   "textMeaning": "이 집은 매물로 나온 집들 중에 가장 싼 집이다."
   }
  ]
 }

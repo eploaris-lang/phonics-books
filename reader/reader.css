@@ -122,3 +122,7 @@
   .meaning:empty { display: none; }
   .meaning b { font-family: 'Andika', sans-serif; color: #e11d48; margin-right: 8px; }
   @media (max-height: 640px) { .meaning { font-size: 21px; margin-top: 6px; } }
+  /* 단어 모드: 단어를 크게 */
+  .word-mode .sentence-text { font-size: clamp(56px, 17vw, 80px); }
+  .word-mode .meaning { font-size: clamp(24px, 7.2vw, 30px); }
+  #start-overlay h1 small { display: block; font-size: 17px; color: #e2e8f0; margin-top: 6px; font-weight: 600; }

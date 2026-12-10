@@ -8,7 +8,8 @@
    "img": "img/01.webp",
    "audio": "audio/p004.mp3",
    "wordAudio": "audio/p003.mp3",
-   "meaning": "항해"
+   "meaning": "항해",
+   "textMeaning": "그 배는 긴 항해를 떠나는 중이다."
   },
   {
    "group": "-age words",
@@ -17,7 +18,8 @@
    "img": "img/02.webp",
    "audio": "audio/p006.mp3",
    "wordAudio": "audio/p005.mp3",
-   "meaning": "붕대"
+   "meaning": "붕대",
+   "textMeaning": "그는 의사에게 붕대(치료)를 받고 있다."
   },
   {
    "group": "-age words",
@@ -26,7 +28,8 @@
    "img": "img/03.webp",
    "audio": "audio/p008.mp3",
    "wordAudio": "audio/p007.mp3",
-   "meaning": "짐, 수하물"
+   "meaning": "짐, 수하물",
+   "textMeaning": "이 남자는 짐을 한가득 쌓아 들고 있다."
   },
   {
    "group": "-age words",
@@ -35,7 +38,8 @@
    "img": "img/04.webp",
    "audio": "audio/p010.mp3",
    "wordAudio": "audio/p009.mp3",
-   "meaning": "시골집"
+   "meaning": "시골집",
+   "textMeaning": "우리는 작은 오두막에 산다."
   },
   {
    "group": "-age words",
@@ -44,7 +48,8 @@
    "img": "img/05.webp",
    "audio": "audio/p012.mp3",
    "wordAudio": "audio/p011.mp3",
-   "meaning": "쓰레기"
+   "meaning": "쓰레기",
+   "textMeaning": "그는 쓰레기를 치우고 있다."
   },
   {
    "group": "-age words",
@@ -53,7 +58,8 @@
    "img": "img/06.webp",
    "audio": "audio/p014.mp3",
    "wordAudio": "audio/p013.mp3",
-   "meaning": "전언"
+   "meaning": "전언",
+   "textMeaning": "그녀는 메세지를 받아 적어야 한다."
   },
   {
    "group": "ture words",
@@ -62,7 +68,8 @@
    "img": "img/07.webp",
    "audio": "audio/p019.mp3",
    "wordAudio": "audio/p018.mp3",
-   "meaning": "혼합물"
+   "meaning": "혼합물",
+   "textMeaning": "그 반죽 안에 무엇이 있니?"
   },
   {
    "group": "ture words",
@@ -71,7 +78,8 @@
    "img": "img/08.webp",
    "audio": "audio/p021.mp3",
    "wordAudio": "audio/p020.mp3",
-   "meaning": "그림"
+   "meaning": "그림",
+   "textMeaning": "그는 돛단배 그림을 그렸다."
   },
   {
    "group": "ture words",
@@ -80,7 +88,8 @@
    "img": "img/09.webp",
    "audio": "audio/p023.mp3",
    "wordAudio": "audio/p022.mp3",
-   "meaning": "자연 (nature hike: 자연 탐방 하이킹)"
+   "meaning": "자연 (nature hike: 자연 탐방 하이킹)",
+   "textMeaning": "그들은 자연 탐방(하이킹)을 갈 것이다."
   },
   {
    "group": "ture words",
@@ -89,7 +98,8 @@
    "img": "img/10.webp",
    "audio": "audio/p025.mp3",
    "wordAudio": "audio/p024.mp3",
-   "meaning": "설비"
+   "meaning": "설비",
+   "textMeaning": "그 욕조 설비는 고장 났다."
   },
   {
    "group": "ture words",
@@ -98,7 +108,8 @@
    "img": "img/11.webp",
    "audio": "audio/p027.mp3",
    "wordAudio": "audio/p026.mp3",
-   "meaning": "생물, 생명체"
+   "meaning": "생물, 생명체",
+   "textMeaning": "내 생각에 이것은 작고 귀여운 동물(생명체) 인것 같아."
   },
   {
    "group": "ture words",
@@ -107,7 +118,8 @@
    "img": "img/12.webp",
    "audio": "audio/p029.mp3",
    "wordAudio": "audio/p028.mp3",
-   "meaning": "강의"
+   "meaning": "강의",
+   "textMeaning": "그 남자는 강의를 하고 있다."
   },
   {
    "group": "-on words",
@@ -116,7 +128,8 @@
    "img": "img/13.webp",
    "audio": "audio/p034.mp3",
    "wordAudio": "audio/p033.mp3",
-   "meaning": "앞치마"
+   "meaning": "앞치마",
+   "textMeaning": "그 요리사는 지저분한 앞치마를 하고 있다."
   },
   {
    "group": "-on words",
@@ -125,7 +138,8 @@
    "img": "img/14.webp",
    "audio": "audio/p036.mp3",
    "wordAudio": "audio/p035.mp3",
-   "meaning": "사람"
+   "meaning": "사람",
+   "textMeaning": "이 사람은 굴뚝을 만들고 있다."
   },
   {
    "group": "-on words",
@@ -134,7 +148,8 @@
    "img": "img/15.webp",
    "audio": "audio/p038.mp3",
    "wordAudio": "audio/p037.mp3",
-   "meaning": "레몬 (lemon juice: 레몬즙)"
+   "meaning": "레몬 (lemon juice: 레몬즙)",
+   "textMeaning": "그녀는 그 음식에 레몬즙을 뿌릴 것이다."
   },
   {
    "group": "-on words",
@@ -143,7 +158,8 @@
    "img": "img/16.webp",
    "audio": "audio/p040.mp3",
    "wordAudio": "audio/p039.mp3",
-   "meaning": "용, 드래곤"
+   "meaning": "용, 드래곤",
+   "textMeaning": "이것은 우스꽝스러운 초록색 용이다."
   },
   {
    "group": "-on words",
@@ -152,7 +168,8 @@
    "img": "img/17.webp",
    "audio": "audio/p042.mp3",
    "wordAudio": "audio/p041.mp3",
-   "meaning": "수레"
+   "meaning": "수레",
+   "textMeaning": "그는 수레에 카드 다발을 가지고 있다."
   },
   {
    "group": "-on words",
@@ -161,7 +178,8 @@
    "img": "img/18.webp",
    "audio": "audio/p044.mp3",
    "wordAudio": "audio/p043.mp3",
-   "meaning": "대포"
+   "meaning": "대포",
+   "textMeaning": "광대가 대포에서 발사되어 날아가고 있다."
   }
  ]
 }

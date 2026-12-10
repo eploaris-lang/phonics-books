@@ -8,7 +8,8 @@
    "img": "img/01.webp",
    "audio": "audio/p004.mp3",
    "wordAudio": "audio/p003.mp3",
-   "meaning": "세균"
+   "meaning": "세균",
+   "textMeaning": "그는 세균을 볼 수 있다."
   },
   {
    "group": "er words",
@@ -17,7 +18,8 @@
    "img": "img/02.webp",
    "audio": "audio/p006.mp3",
    "wordAudio": "audio/p005.mp3",
-   "meaning": "파마 (파마머리)"
+   "meaning": "파마 (파마머리)",
+   "textMeaning": "Pam은 큰 파마머리를 하고 있다."
   },
   {
    "group": "er words",
@@ -26,7 +28,8 @@
    "img": "img/03.webp",
    "audio": "audio/p008.mp3",
    "wordAudio": "audio/p007.mp3",
-   "meaning": "무리"
+   "meaning": "무리",
+   "textMeaning": "그것은 무리(떼) 안에 있지 않다."
   },
   {
    "group": "er words",
@@ -35,7 +38,8 @@
    "img": "img/04.webp",
    "audio": "audio/p010.mp3",
    "wordAudio": "audio/p009.mp3",
-   "meaning": "기운을 북돋우다 (perk up: 활기를 띠게 하다)"
+   "meaning": "기운을 북돋우다 (perk up: 활기를 띠게 하다)",
+   "textMeaning": "나의 개는 나를 기운 나게 할 수 있다."
   },
   {
    "group": "er words",
@@ -44,7 +48,8 @@
    "img": "img/05.webp",
    "audio": "audio/p012.mp3",
    "wordAudio": "audio/p011.mp3",
-   "meaning": "횃대 (새가 앉는 막대기)"
+   "meaning": "횃대 (새가 앉는 막대기)",
+   "textMeaning": "그 작은 새는 횃대 위에 있다."
   },
   {
    "group": "er words",
@@ -53,7 +58,8 @@
    "img": "img/06.webp",
    "audio": "audio/p014.mp3",
    "wordAudio": "audio/p013.mp3",
-   "meaning": "점원"
+   "meaning": "점원",
+   "textMeaning": "이 남자는 점원이다."
   },
   {
    "group": "ar words",
@@ -62,7 +68,8 @@
    "img": "img/07.webp",
    "audio": "audio/p019.mp3",
    "wordAudio": "audio/p018.mp3",
-   "meaning": "미술, 그림(작품)"
+   "meaning": "미술, 그림(작품)",
+   "textMeaning": "너는 나의 그림을 볼 수 있니?"
   },
   {
    "group": "ar words",
@@ -71,7 +78,8 @@
    "img": "img/08.webp",
    "audio": "audio/p021.mp3",
    "wordAudio": "audio/p020.mp3",
-   "meaning": "헛간"
+   "meaning": "헛간",
+   "textMeaning": "이것은 크고 붉은색 헛간이다."
   },
   {
    "group": "ar words",
@@ -80,7 +88,8 @@
    "img": "img/09.webp",
    "audio": "audio/p023.mp3",
    "wordAudio": "audio/p022.mp3",
-   "meaning": "자동차, 승용차"
+   "meaning": "자동차, 승용차",
+   "textMeaning": "그 차는 진흙 속에 갇혀 있다."
   },
   {
    "group": "ar words",
@@ -89,7 +98,8 @@
    "img": "img/10.webp",
    "audio": "audio/p025.mp3",
    "wordAudio": "audio/p024.mp3",
-   "meaning": "병, 유리병, 단지"
+   "meaning": "병, 유리병, 단지",
+   "textMeaning": "그는 병 안에 큰 벌레 한 마리를 가지고 있다."
   },
   {
    "group": "ar words",
@@ -98,7 +108,8 @@
    "img": "img/11.webp",
    "audio": "audio/p027.mp3",
    "wordAudio": "audio/p026.mp3",
-   "meaning": "공원"
+   "meaning": "공원",
+   "textMeaning": "그는 공원으로 달려갈 수 있다."
   },
   {
    "group": "ar words",
@@ -107,7 +118,8 @@
    "img": "img/12.webp",
    "audio": "audio/p029.mp3",
    "wordAudio": "audio/p028.mp3",
-   "meaning": "마당"
+   "meaning": "마당",
+   "textMeaning": "그는 마당에서 즐겁게 논다."
   },
   {
    "group": "ur words",
@@ -116,7 +128,8 @@
    "img": "img/13.webp",
    "audio": "audio/p034.mp3",
    "wordAudio": "audio/p033.mp3",
-   "meaning": "다친, 상처 입은"
+   "meaning": "다친, 상처 입은",
+   "textMeaning": "그 개구리는 다쳤다."
   },
   {
    "group": "ur words",
@@ -125,7 +138,8 @@
    "img": "img/14.webp",
    "audio": "audio/p036.mp3",
    "wordAudio": "audio/p035.mp3",
-   "meaning": "서핑하다, 파도타기를 하다"
+   "meaning": "서핑하다, 파도타기를 하다",
+   "textMeaning": "나는 파도타는 남자를 본다."
   },
   {
    "group": "ur words",
@@ -134,7 +148,8 @@
    "img": "img/15.webp",
    "audio": "audio/p038.mp3",
    "wordAudio": "audio/p037.mp3",
-   "meaning": "터졌다"
+   "meaning": "터졌다",
+   "textMeaning": "보아라! 펜이 터졌다."
   },
   {
    "group": "ur words",
@@ -143,7 +158,8 @@
    "img": "img/16.webp",
    "audio": "audio/p040.mp3",
    "wordAudio": "audio/p039.mp3",
-   "meaning": "불타다, 타다"
+   "meaning": "불타다, 타다",
+   "textMeaning": "그는 그것이 타는 것을 볼 수 있다."
   },
   {
    "group": "ur words",
@@ -152,7 +168,8 @@
    "img": "img/17.webp",
    "audio": "audio/p042.mp3",
    "wordAudio": "audio/p041.mp3",
-   "meaning": "켜다, 돌리다 (turn on: 켜다)"
+   "meaning": "켜다, 돌리다 (turn on: 켜다)",
+   "textMeaning": "그는 그것을 켤 것이다."
   },
   {
    "group": "ur words",
@@ -161,7 +178,8 @@
    "img": "img/18.webp",
    "audio": "audio/p044.mp3",
    "wordAudio": "audio/p043.mp3",
-   "meaning": "흐릿한 것, 흐릿하게 보이는 형체"
+   "meaning": "흐릿한 것, 흐릿하게 보이는 형체",
+   "textMeaning": "그것은 흐릿한 형체다."
   },
   {
    "group": "ir words",
@@ -170,7 +188,8 @@
    "img": "img/19.webp",
    "audio": "audio/p049.mp3",
    "wordAudio": "audio/p048.mp3",
-   "meaning": "먼지"
+   "meaning": "먼지",
+   "textMeaning": "그 남자는 먼지 속에 있다."
   },
   {
    "group": "ir words",
@@ -179,7 +198,8 @@
    "img": "img/20.webp",
    "audio": "audio/p051.mp3",
    "wordAudio": "audio/p050.mp3",
-   "meaning": "소녀"
+   "meaning": "소녀",
+   "textMeaning": "그 소녀는 지도를 볼 수 있다."
   },
   {
    "group": "ir words",
@@ -188,7 +208,8 @@
    "img": "img/21.webp",
    "audio": "audio/p053.mp3",
    "wordAudio": "audio/p052.mp3",
-   "meaning": "새"
+   "meaning": "새",
+   "textMeaning": "그것은 작은 새이다."
   },
   {
    "group": "ir words",
@@ -197,7 +218,8 @@
    "img": "img/22.webp",
    "audio": "audio/p055.mp3",
    "wordAudio": "audio/p054.mp3",
-   "meaning": "젓다, 휘젓다"
+   "meaning": "젓다, 휘젓다",
+   "textMeaning": "그는 냄비를 휘저을 수 있다."
   },
   {
    "group": "ir words",
@@ -206,7 +228,8 @@
    "img": "img/23.webp",
    "audio": "audio/p057.mp3",
    "wordAudio": "audio/p056.mp3",
-   "meaning": "치마"
+   "meaning": "치마",
+   "textMeaning": "그것은 검은색 치마다."
   },
   {
    "group": "ir words",
@@ -215,7 +238,8 @@
    "img": "img/24.webp",
    "audio": "audio/p059.mp3",
    "wordAudio": "audio/p058.mp3",
-   "meaning": "셔츠"
+   "meaning": "셔츠",
+   "textMeaning": "그는 빨간색 셔츠를 입고 있다."
   },
   {
    "group": "or words",
@@ -224,7 +248,8 @@
    "img": "img/25.webp",
    "audio": "audio/p064.mp3",
    "wordAudio": "audio/p063.mp3",
-   "meaning": "전선"
+   "meaning": "전선",
+   "textMeaning": "그는 전선에 얽혀 갇혀 있다."
   },
   {
    "group": "or words",
@@ -233,7 +258,8 @@
    "img": "img/26.webp",
    "audio": "audio/p066.mp3",
    "wordAudio": "audio/p065.mp3",
-   "meaning": "뿔"
+   "meaning": "뿔",
+   "textMeaning": "그 고양이는 호른(악기)을 불고 있다."
   },
   {
    "group": "or words",
@@ -242,7 +268,8 @@
    "img": "img/27.webp",
    "audio": "audio/p068.mp3",
    "wordAudio": "audio/p067.mp3",
-   "meaning": "요새"
+   "meaning": "요새",
+   "textMeaning": "그 상자는 작은 요새이다."
   },
   {
    "group": "or words",
@@ -251,7 +278,8 @@
    "img": "img/28.webp",
    "audio": "audio/p070.mp3",
    "wordAudio": "audio/p069.mp3",
-   "meaning": "포크"
+   "meaning": "포크",
+   "textMeaning": "그 남자는 큰 포크 하나를 가지고 있다."
   },
   {
    "group": "or words",
@@ -260,7 +288,8 @@
    "img": "img/29.webp",
    "audio": "audio/p072.mp3",
    "wordAudio": "audio/p071.mp3",
-   "meaning": "키가 작은, 짧은"
+   "meaning": "키가 작은, 짧은",
+   "textMeaning": "그 키 작은 남자는 소리칠 수 있다."
   },
   {
    "group": "or words",
@@ -269,7 +298,8 @@
    "img": "img/30.webp",
    "audio": "audio/p074.mp3",
    "wordAudio": "audio/p073.mp3",
-   "meaning": "폭풍, 폭풍우"
+   "meaning": "폭풍, 폭풍우",
+   "textMeaning": "그는 폭풍우 속에 있다."
   }
  ]
 }

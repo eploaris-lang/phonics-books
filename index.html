@@ -26,34 +26,90 @@
   .desc { font-size: 13px; color: #64748b; margin-top: 4px; }
   .pages { display: inline-block; margin-top: 8px; background: #f97316; color: #fff; font-size: 12px; font-weight: 800; padding: 3px 9px; border-radius: 10px; }
   .msg { color: #cbd5e1; }
+  .choose { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 8px; }
+  .mode { display: flex; flex-direction: column; gap: 10px; padding: 26px 22px; border-radius: 22px; text-decoration: none; color: #fff; min-height: 190px;
+          box-shadow: 0 12px 28px rgba(0,0,0,.35); transition: transform .15s; }
+  .mode:hover { transform: translateY(-3px); }
+  .mode:focus-visible { outline: 4px solid #fde047; outline-offset: 3px; }
+  .mode.word { background: #0284c7; } .mode.sent { background: #f97316; }
+  .mode .ic { font-size: 44px; line-height: 1; }
+  .mode b { font-size: 26px; }
+  .mode span { font-size: 16px; opacity: .95; line-height: 1.5; }
+  .mode em { font-style: normal; font-family: 'Andika', sans-serif; font-size: 20px; background: rgba(255,255,255,.18); border-radius: 12px; padding: 8px 12px; margin-top: auto; }
+  .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 20px; }
+  .badge { display: inline-flex; align-items: center; gap: 6px; font-weight: 800; font-size: 16px; padding: 8px 14px; border-radius: 14px; }
+  .badge.word { background: #0284c7; } .badge.sent { background: #f97316; }
+  .switch { color: #cbd5e1; font-size: 15px; text-decoration: none; border: 2px solid #475569; border-radius: 12px; padding: 7px 12px; }
+  .switch:hover { border-color: #94a3b8; }
+  .word-shelf .book { border-bottom-color: #0284c7; } .word-shelf .pages { background: #0284c7; }
+  .act.word { background: #0284c7; } .act.sent { background: #f97316; } .act.rep { background: #0f766e; }
+  .hidden { display: none !important; }
+  @media (prefers-reduced-motion: reduce) { .mode { transition: none; } }
   
 </style>
 </head>
 <body>
 <div class="wrap">
   <h1>📚 파닉스 책장</h1>
-  <p class="sub">책을 고르면 한 쪽씩 소리 내어 읽어 줍니다. 단어 따라 읽기와 녹음도 할 수 있어요.</p>
-  <div class="grid" id="grid"><p class="msg">책 목록을 불러오는 중…</p></div>
+
+  <!-- 첫 화면: 연습 방법 고르기 -->
+  <section id="chooser">
+    <p class="sub">무엇으로 연습할까요?</p>
+    <div class="choose">
+      <a class="mode word" href="?mode=word">
+        <span class="ic">🔤</span><b>단어로 연습</b>
+        <span>단어를 보고, 발음을 듣고, 뜻을 알아봐요.<br>단어 따라 읽기·녹음도 할 수 있어요.</span>
+        <em>cat · 고양이</em>
+      </a>
+      <a class="mode sent" href="?mode=sentence">
+        <span class="ic">📖</span><b>문장으로 연습</b>
+        <span>문장을 보고, 읽는 소리를 듣고, 문장의 뜻을 알아봐요.</span>
+        <em>I see a cat. · 나는 고양이를 본다.</em>
+      </a>
+    </div>
+  </section>
+
+  <!-- 책장 -->
+  <section id="shelf" class="hidden">
+    <div class="bar">
+      <span class="badge" id="mode-badge"></span>
+      <a class="switch" href="./">↺ 연습 방법 바꾸기</a>
+    </div>
+    <div class="grid" id="grid"><p class="msg">책 목록을 불러오는 중…</p></div>
+  </section>
 </div>
 <script>
 (async () => {
+  const p = new URLSearchParams(location.search).get('mode');
+  const mode = p === 'word' ? 'word' : p === 'sentence' ? 'sentence' : null;
+  if (!mode) return;                       // 모드가 없으면 첫 화면(선택)만 보여 줌
+  document.getElementById('chooser').classList.add('hidden');
+  document.getElementById('shelf').classList.remove('hidden');
+  const isWord = mode === 'word';
+  document.body.classList.toggle('word-shelf', isWord);
+  const badge = document.getElementById('mode-badge');
+  badge.className = 'badge ' + (isWord ? 'word' : 'sent');
+  badge.textContent = isWord ? '🔤 단어로 연습 · 단어 · 발음 · 뜻' : '📖 문장으로 연습 · 문장 · 읽기 · 뜻';
+  document.title = (isWord ? '단어 연습' : '문장 연습') + ' · 파닉스 책장';
+
   const grid = document.getElementById('grid');
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   try {
     const books = await (await fetch('books.json', { cache: 'no-cache' })).json();
     grid.innerHTML = books.map(b => {
       const id = encodeURIComponent(b.id);
+      const read = `reader/?book=${id}&mode=${mode}`;
+      const acts = isWord
+        ? `<a class="act word" href="${read}">🔤 단어 책</a><a class="act rep" href="repeat/?book=${id}">🗣️ 따라 읽기</a>`
+        : `<a class="act sent" href="${read}">📖 문장 책</a>`;
       return `
       <div class="book">
-        <a class="cover" href="reader/?book=${id}"><img src="${esc(b.cover)}" alt="" loading="lazy"></a>
+        <a class="cover" href="${read}"><img src="${esc(b.cover)}" alt="" loading="lazy"></a>
         <div class="info">
           <div class="title">${esc(b.title)}</div>
           <div class="desc">${esc(b.desc)}</div>
-          <span class="pages">${esc(b.pages)}쪽</span>
-          <div class="acts">
-            <a class="act read" href="reader/?book=${id}">📖 책 읽기</a>
-            <a class="act rep" href="repeat/?book=${id}">🗣️ 따라 읽기</a>
-          </div>
+          <span class="pages">${isWord ? esc(b.pages) + '단어' : esc(b.pages) + '문장'}</span>
+          <div class="acts">${acts}</div>
         </div>
       </div>`;
     }).join('');

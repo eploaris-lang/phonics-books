@@ -8,7 +8,8 @@
    "img": "img/01.webp",
    "audio": "audio/p004.mp3",
    "wordAudio": "audio/p003.mp3",
-   "meaning": "선인장"
+   "meaning": "선인장",
+   "textMeaning": "그는 선인장 분장을 하고 있다."
   },
   {
    "group": "vccv words 1",
@@ -17,7 +18,8 @@
    "img": "img/02.webp",
    "audio": "audio/p006.mp3",
    "wordAudio": "audio/p005.mp3",
-   "meaning": "챕터 (책의 한 단원)"
+   "meaning": "챕터 (책의 한 단원)",
+   "textMeaning": "그는 새로운 챕터(장)를 시작하고 있다."
   },
   {
    "group": "vccv words 1",
@@ -26,7 +28,8 @@
    "img": "img/03.webp",
    "audio": "audio/p008.mp3",
    "wordAudio": "audio/p007.mp3",
-   "meaning": "창문"
+   "meaning": "창문",
+   "textMeaning": "그 남자는 창문을 닦고 있다."
   },
   {
    "group": "vccv words 1",
@@ -35,7 +38,8 @@
    "img": "img/04.webp",
    "audio": "audio/p010.mp3",
    "wordAudio": "audio/p009.mp3",
-   "meaning": "플라스틱"
+   "meaning": "플라스틱",
+   "textMeaning": "그녀의 장난감들은 플라스틱으로 만들어져 있다."
   },
   {
    "group": "vccv words 1",
@@ -44,7 +48,8 @@
    "img": "img/05.webp",
    "audio": "audio/p012.mp3",
    "wordAudio": "audio/p011.mp3",
-   "meaning": "파충류"
+   "meaning": "파충류",
+   "textMeaning": "이 소년은 파충류를 애완동물로 가지고 있다."
   },
   {
    "group": "vccv words 1",
@@ -53,7 +58,8 @@
    "img": "img/06.webp",
    "audio": "audio/p014.mp3",
    "wordAudio": "audio/p013.mp3",
-   "meaning": "바구니"
+   "meaning": "바구니",
+   "textMeaning": "개미들은 바구니에서 음식을 물어가고 있다."
   },
   {
    "group": "vccv words 2",
@@ -62,7 +68,8 @@
    "img": "img/07.webp",
    "audio": "audio/p019.mp3",
    "wordAudio": "audio/p018.mp3",
-   "meaning": "겨울"
+   "meaning": "겨울",
+   "textMeaning": "그 남자는 추운 겨울을 좋아하지 않는다."
   },
   {
    "group": "vccv words 2",
@@ -71,7 +78,8 @@
    "img": "img/08.webp",
    "audio": "audio/p021.mp3",
    "wordAudio": "audio/p020.mp3",
-   "meaning": "치과의사"
+   "meaning": "치과의사",
+   "textMeaning": "그 치과 의사는 매우 큰 칫솔을 가지고 있다."
   },
   {
    "group": "vccv words 2",
@@ -80,7 +88,8 @@
    "img": "img/09.webp",
    "audio": "audio/p023.mp3",
    "wordAudio": "audio/p022.mp3",
-   "meaning": "성미"
+   "meaning": "성미",
+   "textMeaning": "그는 성질이 매우 나쁘다(화를 잘낸다)."
   },
   {
    "group": "vccv words 2",
@@ -89,7 +98,8 @@
    "img": "img/10.webp",
    "audio": "audio/p025.mp3",
    "wordAudio": "audio/p024.mp3",
-   "meaning": "의상"
+   "meaning": "의상",
+   "textMeaning": "나는 그의 우스꽝스러운 의상이 마음에 든다."
   },
   {
    "group": "vccv words 2",
@@ -98,7 +108,8 @@
    "img": "img/11.webp",
    "audio": "audio/p027.mp3",
    "wordAudio": "audio/p026.mp3",
-   "meaning": "트럼펫"
+   "meaning": "트럼펫",
+   "textMeaning": "그녀는 그녀의 트럼펫을 연주할 수 있다."
   },
   {
    "group": "vccv words 2",
@@ -107,7 +118,8 @@
    "img": "img/12.webp",
    "audio": "audio/p029.mp3",
    "wordAudio": "audio/p028.mp3",
-   "meaning": "여동생"
+   "meaning": "여동생",
+   "textMeaning": "나의 여동생은 줄넘기하는 것을 좋아한다."
   },
   {
    "group": "vccv words 3",
@@ -116,7 +128,8 @@
    "img": "img/13.webp",
    "audio": "audio/p034.mp3",
    "wordAudio": "audio/p033.mp3",
-   "meaning": "여름"
+   "meaning": "여름",
+   "textMeaning": "올 여름은 정말 무더웠다."
   },
   {
    "group": "vccv words 3",
@@ -125,7 +138,8 @@
    "img": "img/14.webp",
    "audio": "audio/p036.mp3",
    "wordAudio": "audio/p035.mp3",
-   "meaning": "베개"
+   "meaning": "베개",
+   "textMeaning": "그는 베개에서 쉬고 있다."
   },
   {
    "group": "vccv words 3",
@@ -134,7 +148,8 @@
    "img": "img/15.webp",
    "audio": "audio/p038.mp3",
    "wordAudio": "audio/p037.mp3",
-   "meaning": "테니스"
+   "meaning": "테니스",
+   "textMeaning": "그녀는 테니스 치는 것을 좋아한다."
   },
   {
    "group": "vccv words 3",
@@ -143,7 +158,8 @@
    "img": "img/16.webp",
    "audio": "audio/p040.mp3",
    "wordAudio": "audio/p039.mp3",
-   "meaning": "무늬"
+   "meaning": "무늬",
+   "textMeaning": "그의 바지에는 우스꽝스러운 무늬가 있다."
   },
   {
    "group": "vccv words 3",
@@ -152,7 +168,8 @@
    "img": "img/17.webp",
    "audio": "audio/p042.mp3",
    "wordAudio": "audio/p041.mp3",
-   "meaning": "토끼"
+   "meaning": "토끼",
+   "textMeaning": "그 토끼는 높다란 모자를 쓰고 있다."
   },
   {
    "group": "vccv words 3",
@@ -161,7 +178,8 @@
    "img": "img/18.webp",
    "audio": "audio/p044.mp3",
    "wordAudio": "audio/p043.mp3",
-   "meaning": "~하는 편이 낫다 (had better: ~하는 게 좋겠다)"
+   "meaning": "~하는 편이 낫다 (had better: ~하는 게 좋겠다)",
+   "textMeaning": "그는 저 불을 끄는 게 좋을 거야!"
   },
   {
    "group": "vccv words 4",
@@ -170,7 +188,8 @@
    "img": "img/19.webp",
    "audio": "audio/p049.mp3",
    "wordAudio": "audio/p048.mp3",
-   "meaning": "버터"
+   "meaning": "버터",
+   "textMeaning": "옛날에는 사람들이 우유를 저어서 버터를 만들었다."
   },
   {
    "group": "vccv words 4",
@@ -179,7 +198,8 @@
    "img": "img/20.webp",
    "audio": "audio/p051.mp3",
    "wordAudio": "audio/p050.mp3",
-   "meaning": "매트리스"
+   "meaning": "매트리스",
+   "textMeaning": "그녀는 매트리스를 두두려 먼지를 털어 내고 있다."
   },
   {
    "group": "vccv words 4",
@@ -188,7 +208,8 @@
    "img": "img/21.webp",
    "audio": "audio/p053.mp3",
    "wordAudio": "audio/p052.mp3",
-   "meaning": "결혼식"
+   "meaning": "결혼식",
+   "textMeaning": "신랑 신부는 멋진 결혼식을 올렸다."
   },
   {
    "group": "vccv words 4",
@@ -197,7 +218,8 @@
    "img": "img/22.webp",
    "audio": "audio/p055.mp3",
    "wordAudio": "audio/p054.mp3",
-   "meaning": "저녁 식사"
+   "meaning": "저녁 식사",
+   "textMeaning": "그 소년은 저녁 식사로 생선을 원하지 않는다."
   },
   {
    "group": "vccv words 4",
@@ -206,7 +228,8 @@
    "img": "img/23.webp",
    "audio": "audio/p057.mp3",
    "wordAudio": "audio/p056.mp3",
-   "meaning": "축구 (soccer ball: 축구공)"
+   "meaning": "축구 (soccer ball: 축구공)",
+   "textMeaning": "그는 축구공을 차고 있다."
   },
   {
    "group": "vccv words 4",
@@ -215,7 +238,8 @@
    "img": "img/24.webp",
    "audio": "audio/p059.mp3",
    "wordAudio": "audio/p058.mp3",
-   "meaning": "라쿤, 미국너구리"
+   "meaning": "라쿤, 미국너구리",
+   "textMeaning": "그는 너구리와 (음식을) 나눌 것이다."
   }
  ]
 }
