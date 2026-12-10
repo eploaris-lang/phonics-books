@@ -128,3 +128,8 @@
   .word-mode .sentence-text { font-size: clamp(56px, 17vw, 80px); }
   .word-mode .meaning { font-size: clamp(24px, 7.2vw, 30px); }
   #start-overlay h1 small { display: block; font-size: 17px; color: #e2e8f0; margin-top: 6px; font-weight: 600; }
+  /* 시작 화면: 뜻 보기 / 뜻 없이 */
+  .mean-opt { display: flex; width: 100%; margin-bottom: 18px; background: #334155; border-radius: 18px; padding: 5px; gap: 5px; }
+  .mean-opt button { flex: 1; min-height: 50px; border: none; border-radius: 14px; background: transparent; color: #cbd5e1; font-size: 18px; font-weight: 800; font-family: inherit; cursor: pointer; }
+  .mean-opt button.sel { background: #fde047; color: #0f172a; }
+  .no-meaning #meaning { display: none; }

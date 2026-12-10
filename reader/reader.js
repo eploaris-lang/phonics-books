@@ -165,6 +165,20 @@
       startPage = pagesData.findIndex(p => p.group === b.dataset.g);
     });
   }
+  // 뜻 보기 / 뜻 없이 (기기에 기억)
+  let showMeaning = true;
+  try { showMeaning = localStorage.getItem('show-meaning') !== 'off'; } catch (e) {}
+  const meanOpt = document.querySelector('.mean-opt');
+  const paintMeanOpt = () => {
+    meanOpt.querySelectorAll('button').forEach(b => b.classList.toggle('sel', (b.dataset.v === 'on') === showMeaning));
+    document.body.classList.toggle('no-meaning', !showMeaning);
+  };
+  paintMeanOpt();
+  meanOpt.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    showMeaning = b.dataset.v === 'on'; paintMeanOpt();
+    try { localStorage.setItem('show-meaning', showMeaning ? 'on' : 'off'); } catch (e) {}
+  });
   $('start-btn').addEventListener('click', () => {
     $('start-overlay').style.display = 'none';
     if ($('tts-check').checked) useTTS = true;
