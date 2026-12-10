@@ -278,7 +278,7 @@
    "img": "img/31.webp",
    "audio": "audio/p079.mp3",
    "wordAudio": "audio/p078.mp3",
-   "meaning": "가장 더운 (hot의 최상급)"
+   "meaning": "가장 더운"
   },
   {
    "group": "-est words",
@@ -287,7 +287,7 @@
    "img": "img/32.webp",
    "audio": "audio/p081.mp3",
    "wordAudio": "audio/p080.mp3",
-   "meaning": "가장 큰 (big의 최상급)"
+   "meaning": "가장 큰"
   },
   {
    "group": "-est words",
@@ -296,7 +296,7 @@
    "img": "img/33.webp",
    "audio": "audio/p083.mp3",
    "wordAudio": "audio/p082.mp3",
-   "meaning": "가장 작은 (small의 최상급)"
+   "meaning": "가장 작은"
   },
   {
    "group": "-est words",
@@ -305,7 +305,7 @@
    "img": "img/34.webp",
    "audio": "audio/p085.mp3",
    "wordAudio": "audio/p084.mp3",
-   "meaning": "가장 깨끗한 (clean의 최상급)"
+   "meaning": "가장 깨끗한"
   },
   {
    "group": "-est words",
@@ -314,7 +314,7 @@
    "img": "img/35.webp",
    "audio": "audio/p087.mp3",
    "wordAudio": "audio/p086.mp3",
-   "meaning": "가장 추운 (cold의 최상급)"
+   "meaning": "가장 추운"
   },
   {
    "group": "-est words",
@@ -323,7 +323,7 @@
    "img": "img/36.webp",
    "audio": "audio/p089.mp3",
    "wordAudio": "audio/p088.mp3",
-   "meaning": "가장 싼 (cheap의 최상급)"
+   "meaning": "가장 싼"
   }
  ]
 }

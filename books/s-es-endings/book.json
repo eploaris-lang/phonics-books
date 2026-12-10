@@ -8,7 +8,7 @@
    "img": "img/01.webp",
    "audio": "audio/p004.mp3",
    "wordAudio": "audio/p003.mp3",
-   "meaning": "벽돌들 (brick의 복수형)"
+   "meaning": "벽돌들"
   },
   {
    "group": "-s words 1",
@@ -17,7 +17,7 @@
    "img": "img/02.webp",
    "audio": "audio/p006.mp3",
    "wordAudio": "audio/p005.mp3",
-   "meaning": "자르다, 썰다 (chop의 3인칭 단수 현재형)"
+   "meaning": "자르다, 썰다"
   },
   {
    "group": "-s words 1",
@@ -26,7 +26,7 @@
    "img": "img/03.webp",
    "audio": "audio/p008.mp3",
    "wordAudio": "audio/p007.mp3",
-   "meaning": "의자들 (chair의 복수형)"
+   "meaning": "의자들"
   },
   {
    "group": "-s words 1",
@@ -35,7 +35,7 @@
    "img": "img/04.webp",
    "audio": "audio/p010.mp3",
    "wordAudio": "audio/p009.mp3",
-   "meaning": "전등, 손전등 (light의 복수형)"
+   "meaning": "전등, 손전등"
   },
   {
    "group": "-s words 1",
@@ -44,7 +44,7 @@
    "img": "img/05.webp",
    "audio": "audio/p012.mp3",
    "wordAudio": "audio/p011.mp3",
-   "meaning": "놀다 (play의 3인칭 단수 현재형)"
+   "meaning": "놀다"
   },
   {
    "group": "-s words 1",
@@ -62,7 +62,7 @@
    "img": "img/07.webp",
    "audio": "audio/p019.mp3",
    "wordAudio": "audio/p018.mp3",
-   "meaning": "타다 (ride의 3인칭 단수 현재형)"
+   "meaning": "타다"
   },
   {
    "group": "-s words 2",
@@ -71,7 +71,7 @@
    "img": "img/08.webp",
    "audio": "audio/p021.mp3",
    "wordAudio": "audio/p020.mp3",
-   "meaning": "요리하다, 굽다 (cook의 3인칭 단수 현재형)"
+   "meaning": "요리하다, 굽다"
   },
   {
    "group": "-s words 2",
@@ -80,7 +80,7 @@
    "img": "img/09.webp",
    "audio": "audio/p023.mp3",
    "wordAudio": "audio/p022.mp3",
-   "meaning": "읽다, 읽어 주다 (read의 3인칭 단수 현재형)"
+   "meaning": "읽다, 읽어 주다"
   },
   {
    "group": "-s words 2",
@@ -89,7 +89,7 @@
    "img": "img/10.webp",
    "audio": "audio/p025.mp3",
    "wordAudio": "audio/p024.mp3",
-   "meaning": "닦다 (wipe의 3인칭 단수 현재형)"
+   "meaning": "닦다"
   },
   {
    "group": "-s words 2",
@@ -98,7 +98,7 @@
    "img": "img/11.webp",
    "audio": "audio/p027.mp3",
    "wordAudio": "audio/p026.mp3",
-   "meaning": "마시다 (drink의 3인칭 단수 현재형)"
+   "meaning": "마시다"
   },
   {
    "group": "-s words 2",
@@ -107,7 +107,7 @@
    "img": "img/12.webp",
    "audio": "audio/p029.mp3",
    "wordAudio": "audio/p028.mp3",
-   "meaning": "썰매를 타다 (sled의 3인칭 단수 현재형)"
+   "meaning": "썰매를 타다"
   },
   {
    "group": "-s words 3",
@@ -116,7 +116,7 @@
    "img": "img/13.webp",
    "audio": "audio/p034.mp3",
    "wordAudio": "audio/p033.mp3",
-   "meaning": "기다리다 (wait의 3인칭 단수 현재형)"
+   "meaning": "기다리다"
   },
   {
    "group": "-s words 3",
@@ -125,7 +125,7 @@
    "img": "img/14.webp",
    "audio": "audio/p036.mp3",
    "wordAudio": "audio/p035.mp3",
-   "meaning": "자다, 잠자다 (sleep의 3인칭 단수 현재형)"
+   "meaning": "자다, 잠자다"
   },
   {
    "group": "-s words 3",
@@ -134,7 +134,7 @@
    "img": "img/15.webp",
    "audio": "audio/p038.mp3",
    "wordAudio": "audio/p037.mp3",
-   "meaning": "먹다 (eat의 3인칭 단수 현재형)"
+   "meaning": "먹다"
   },
   {
    "group": "-s words 3",
@@ -143,7 +143,7 @@
    "img": "img/16.webp",
    "audio": "audio/p040.mp3",
    "wordAudio": "audio/p039.mp3",
-   "meaning": "털다, 흔들다 (shake의 3인칭 단수 현재형)"
+   "meaning": "털다, 흔들다"
   },
   {
    "group": "-s words 3",
@@ -152,7 +152,7 @@
    "img": "img/17.webp",
    "audio": "audio/p042.mp3",
    "wordAudio": "audio/p041.mp3",
-   "meaning": "부르다 (call의 3인칭 단수 현재형)"
+   "meaning": "부르다"
   },
   {
    "group": "-s words 3",
@@ -161,7 +161,7 @@
    "img": "img/18.webp",
    "audio": "audio/p044.mp3",
    "wordAudio": "audio/p043.mp3",
-   "meaning": "자르다, 썰다 (cut의 3인칭 단수 현재형)"
+   "meaning": "자르다, 썰다"
   },
   {
    "group": "-es words 1",
@@ -170,7 +170,7 @@
    "img": "img/19.webp",
    "audio": "audio/p049.mp3",
    "wordAudio": "audio/p048.mp3",
-   "meaning": "고치다, 수리하다 (fix의 3인칭 단수 현재형)"
+   "meaning": "고치다, 수리하다"
   },
   {
    "group": "-es words 1",
@@ -179,7 +179,7 @@
    "img": "img/20.webp",
    "audio": "audio/p051.mp3",
    "wordAudio": "audio/p050.mp3",
-   "meaning": "입을 맞추다, 뽀뽀하다 (kiss의 3인칭 단수 현재형)"
+   "meaning": "입을 맞추다, 뽀뽀하다"
   },
   {
    "group": "-es words 1",
@@ -188,7 +188,7 @@
    "img": "img/21.webp",
    "audio": "audio/p053.mp3",
    "wordAudio": "audio/p052.mp3",
-   "meaning": "물어오다, 가져오다 (fetch의 3인칭 단수 현재형)"
+   "meaning": "물어오다, 가져오다"
   },
   {
    "group": "-es words 1",
@@ -197,7 +197,7 @@
    "img": "img/22.webp",
    "audio": "audio/p055.mp3",
    "wordAudio": "audio/p054.mp3",
-   "meaning": "섞다, 젓다 (mix의 3인칭 단수 현재형)"
+   "meaning": "섞다, 젓다"
   },
   {
    "group": "-es words 1",
@@ -206,7 +206,7 @@
    "img": "img/23.webp",
    "audio": "audio/p057.mp3",
    "wordAudio": "audio/p056.mp3",
-   "meaning": "낚시하다 (fish의 3인칭 단수 현재형)"
+   "meaning": "낚시하다"
   },
   {
    "group": "-es words 1",
@@ -215,7 +215,7 @@
    "img": "img/24.webp",
    "audio": "audio/p059.mp3",
    "wordAudio": "audio/p058.mp3",
-   "meaning": "행진하다 (march의 3인칭 단수 현재형)"
+   "meaning": "행진하다"
   },
   {
    "group": "-es words 2",
@@ -224,7 +224,7 @@
    "img": "img/25.webp",
    "audio": "audio/p064.mp3",
    "wordAudio": "audio/p063.mp3",
-   "meaning": "잡다 (catch의 3인칭 단수 현재형)"
+   "meaning": "잡다"
   },
   {
    "group": "-es words 2",
@@ -242,7 +242,7 @@
    "img": "img/27.webp",
    "audio": "audio/p068.mp3",
    "wordAudio": "audio/p067.mp3",
-   "meaning": "상자들 (box의 복수형)"
+   "meaning": "상자들"
   },
   {
    "group": "-es words 2",
@@ -251,7 +251,7 @@
    "img": "img/28.webp",
    "audio": "audio/p070.mp3",
    "wordAudio": "audio/p069.mp3",
-   "meaning": "물장구를 치다, 물을 튀기다 (splash의 3인칭 단수 현재형)"
+   "meaning": "물장구를 치다, 물을 튀기다"
   },
   {
    "group": "-es words 2",
@@ -260,7 +260,7 @@
    "img": "img/29.webp",
    "audio": "audio/p072.mp3",
    "wordAudio": "audio/p071.mp3",
-   "meaning": "복숭아들 (peach의 복수형)"
+   "meaning": "복숭아들"
   },
   {
    "group": "-es words 2",
@@ -269,7 +269,7 @@
    "img": "img/30.webp",
    "audio": "audio/p074.mp3",
    "wordAudio": "audio/p073.mp3",
-   "meaning": "충돌하다, 부딪혀 떨어지다 (crash의 3인칭 단수 현재형)"
+   "meaning": "충돌하다, 부딪혀 떨어지다"
   }
  ]
 }
