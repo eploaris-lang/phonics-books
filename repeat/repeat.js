@@ -1,10 +1,18 @@
-/* 단어 따라 읽기 — repeat/?book=폴더이름
-   단어 소리 → 따라 말할 시간 → 다음 단어. 녹음을 켜면 원어민 소리 + 마이크를 한 파일로 녹음. */
+/* 따라 읽기 — repeat/?book=폴더이름&mode=word|sentence
+   소리 → 따라 말할 시간 → 다음. 녹음을 켜면 원어민 소리 + 마이크를 한 파일로 녹음. */
 (async () => {
   const $ = id => document.getElementById(id);
-  const bookId = new URLSearchParams(location.search).get('book') || 'short-a';
+  const params = new URLSearchParams(location.search);
+  const bookId = params.get('book') || 'short-a';
+  const mode = params.get('mode') === 'sentence' ? 'sentence' : 'word';
+  const isSent = mode === 'sentence';
+  const unit = isSent ? '문장' : '단어';
   const base = `../books/${encodeURIComponent(bookId)}/`;
-  $('read-link').href = `../reader/?book=${encodeURIComponent(bookId)}&mode=word`;
+  document.body.classList.add(mode + '-mode');
+  $('read-link').href = `../reader/?book=${encodeURIComponent(bookId)}&mode=${mode}`;
+  $('read-link').textContent = isSent ? '📖 문장 책' : '🔤 단어 책';
+  document.querySelectorAll('a[href="../?mode=word"]').forEach(a => { a.href = `../?mode=${mode}`; });
+  document.querySelector('#setup h1').textContent = `🗣️ ${unit} 따라 읽기`;
 
   // ---------- 책 데이터 ----------
   let words = [];
@@ -12,19 +20,20 @@
     const res = await fetch(base + 'book.json', { cache: 'no-cache' });
     if (!res.ok) throw new Error(res.status);
     const book = await res.json();
-    document.title = '따라 읽기 · ' + book.title;
-    $('book-title').innerHTML = `<b>${esc(book.title)}</b><br>단어를 듣고, 초록색이 되면 따라 말해요!`;
+    document.title = `${unit} 따라 읽기 · ` + book.title;
+    $('book-title').innerHTML = `<b>${esc(book.title)}</b><br>${isSent ? '문장을' : '단어를'} 듣고, 초록색이 되면 따라 말해요!`;
     const seen = new Set();
     for (const p of book.pages) {
-      if (!p.word || !p.wordAudio) continue;
-      const key = p.word.toLowerCase();
+      const text = isSent ? p.text : p.word, audio = isSent ? p.audio : p.wordAudio;
+      if (!text || !audio) continue;
+      const key = text.toLowerCase();
       if (seen.has(key)) continue;
       seen.add(key);
-      words.push({ word: p.word, meaning: p.meaning || '', group: p.group || '', img: base + p.img, audio: base + p.wordAudio });
+      words.push({ word: text, meaning: (isSent ? p.textMeaning : p.meaning) || '', group: p.group || '', img: base + p.img, audio: base + audio });
     }
     if (!words.length) throw new Error('no words');
   } catch (e) {
-    $('err').textContent = `“${bookId}” 책의 단어를 불러오지 못했어요.`;
+    $('err').textContent = `“${bookId}” 책의 ${isSent ? '문장을' : '단어를'} 불러오지 못했어요.`;
     $('start').disabled = true;
     return;
   }
@@ -32,14 +41,15 @@
 
   // ---------- 설정 ----------
   const groups = [...new Set(words.map(w => w.group).filter(Boolean))];
-  let selGroup = 'all', reps = 1, order = 'seq', gapSec = 3, wantRec = false;
+  let selGroup = 'all', reps = 1, order = 'seq', gapSec = isSent ? 5 : 3, wantRec = false;
+  const KEY = isSent ? 'repeat-settings-sentence' : 'repeat-settings';
   try {
-    const s = JSON.parse(localStorage.getItem('repeat-settings') || '{}');
-    if (s.gap >= 1.5 && s.gap <= 8) gapSec = s.gap;
+    const s = JSON.parse(localStorage.getItem(KEY) || '{}');
+    if (s.gap >= 1.5 && s.gap <= 10) gapSec = s.gap;
     if ([1, 2, 3].includes(s.reps)) reps = s.reps;
     if (s.order === 'shuffle') order = 'shuffle';
   } catch (e) {}
-  const saveSettings = () => { try { localStorage.setItem('repeat-settings', JSON.stringify({ gap: gapSec, reps, order })); } catch (e) {} };
+  const saveSettings = () => { try { localStorage.setItem(KEY, JSON.stringify({ gap: gapSec, reps, order })); } catch (e) {} };
 
   $('groups').innerHTML = `<button data-v="all" class="sel">전체 (${words.length})</button>` +
     groups.map(g => `<button data-v="${esc(g)}">${esc(g.replace(/ family$/, ''))}</button>`).join('');
@@ -56,6 +66,9 @@
   chipGroup('reps', v => { reps = +v; saveSettings(); }, reps);
   chipGroup('order', v => { order = v; saveSettings(); }, order);
   const gapEl = $('gap');
+  if (isSent) gapEl.max = 10;
+  document.querySelector('#reps').previousElementSibling.textContent = `한 ${isSent ? '문장을' : '단어를'} 몇 번?`;
+  document.querySelector('#groups').previousElementSibling.textContent = `어떤 ${isSent ? '문장을' : '단어를'} 할까요?`;
   const showGap = () => { $('gap-val').textContent = gapSec + '초'; };
   gapEl.value = gapSec; showGap();
   gapEl.addEventListener('input', () => { gapSec = parseFloat(gapEl.value); showGap(); saveSettings(); });
@@ -216,7 +229,7 @@
     setStatus('', ''); bar.style.width = '0%';
     if (recorder || micStream) await stopRecording();
     const n = completed ? list.length : doneCount;
-    $('done-msg').textContent = n ? `${n}개 단어를 따라 읽었어요.` : '다음에 또 해 봐요!';
+    $('done-msg').textContent = n ? `${n}개 ${isSent ? '문장을' : '단어를'} 따라 읽었어요.` : '다음에 또 해 봐요!';
     const hasRec = !!(recBlob && recBlob.size);
     $('rec-result').classList.toggle('hidden', !hasRec);
     if (hasRec) {
@@ -230,7 +243,7 @@
   function recFile() {
     const ext = (MIMES.find(([m]) => recMime.startsWith(m.split(';')[0])) || [, 'webm'])[1];
     const d = new Date(), p = n => String(n).padStart(2, '0');
-    const name = `따라읽기_${bookId}_${d.getFullYear()}${p(d.getMonth() + 1)}${p(d.getDate())}-${p(d.getHours())}${p(d.getMinutes())}.${ext}`;
+    const name = `${unit}따라읽기_${bookId}_${d.getFullYear()}${p(d.getMonth() + 1)}${p(d.getDate())}-${p(d.getHours())}${p(d.getMinutes())}.${ext}`;
     return new File([recBlob], name, { type: recBlob.type });
   }
 
@@ -244,7 +257,7 @@
     $('pause').textContent = paused ? '▶ 계속하기' : '⏸ 잠깐 멈춤';
     $('rec').classList.toggle('paused', paused);
     if (recorder) { try { paused ? recorder.pause() : recorder.resume(); } catch (e) {} }
-    if (paused) setStatus('', '⏸ 멈춤 · 단어를 누르면 다시 들어요');
+    if (paused) setStatus('', `⏸ 멈춤 · ${isSent ? '문장을' : '단어를'} 누르면 다시 들어요`);
   });
   card.addEventListener('click', () => {
     if (!paused || !list[idx]) return;

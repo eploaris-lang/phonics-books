@@ -90,3 +90,7 @@ main { flex: 1; min-height: 0; display: flex; flex-direction: column; align-item
   .btn { min-height: 46px; }
 }
 @media (prefers-reduced-motion: reduce) { .rec i { animation: none; } }
+
+/* 문장 따라 읽기: 문장은 작게, 두 줄까지 */
+.sentence-mode .word { font-size: clamp(30px, 8.6vw, 42px); line-height: 1.2; word-break: keep-all; }
+.sentence-mode .mean { font-size: clamp(19px, 5.6vw, 24px); }

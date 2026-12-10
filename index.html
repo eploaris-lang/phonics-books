@@ -63,7 +63,7 @@
       </a>
       <a class="mode sent" href="?mode=sentence">
         <span class="ic">📖</span><b>문장으로 연습</b>
-        <span>문장을 보고, 읽는 소리를 듣고, 문장의 뜻을 알아봐요.</span>
+        <span>문장을 보고, 읽는 소리를 듣고, 문장의 뜻을 알아봐요.<br>문장 따라 읽기·녹음도 할 수 있어요.</span>
         <em>I see a cat. · 나는 고양이를 본다.</em>
       </a>
     </div>
@@ -100,8 +100,8 @@
       const id = encodeURIComponent(b.id);
       const read = `reader/?book=${id}&mode=${mode}`;
       const acts = isWord
-        ? `<a class="act word" href="${read}">🔤 단어 책</a><a class="act rep" href="repeat/?book=${id}">🗣️ 따라 읽기</a>`
-        : `<a class="act sent" href="${read}">📖 문장 책</a>`;
+        ? `<a class="act word" href="${read}">🔤 단어 책</a><a class="act rep" href="repeat/?book=${id}&mode=word">🗣️ 따라 읽기</a>`
+        : `<a class="act sent" href="${read}">📖 문장 책</a><a class="act rep" href="repeat/?book=${id}&mode=sentence">🗣️ 따라 읽기</a>`;
       return `
       <div class="book">
         <a class="cover" href="${read}"><img src="${esc(b.cover)}" alt="" loading="lazy"></a>
