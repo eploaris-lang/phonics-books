@@ -18,9 +18,9 @@
   /* 상단 바 */
   header { background: #ffedd5; border-bottom: 2px solid #fed7aa; z-index: 10; padding: 10px 12px 8px; }
   .row { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
-  .left { display: flex; gap: 6px; align-items: center; }
+  .left { display: flex; gap: 6px; align-items: center; min-width: 0; }
   .page-badge { background: #f97316; color: #fff; font-weight: 800; padding: 5px 11px; border-radius: 16px; font-size: 14px; white-space: nowrap; }
-  .fam-badge { color: #9a3412; font-weight: 800; font-size: 15px; white-space: nowrap; font-family: 'Andika', sans-serif; }
+  .fam-badge { color: #9a3412; font-weight: 800; font-size: 15px; white-space: nowrap; font-family: 'Andika', sans-serif; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
   .ctrl-btn {
     background: #fff; border: 2px solid #fdba74; color: #ea580c;
     padding: 6px 11px; border-radius: 14px; font-size: 13px; font-weight: 800;
@@ -115,7 +115,9 @@
     .sentence-card { padding: 12px 8px 10px; }
     .sub-hint { display: none; }
   }
-  .home-btn { text-decoration: none; font-size: 18px; line-height: 1; padding: 4px 6px; border-radius: 10px; background: #fff; border: 2px solid #fdba74; }
+  .home-btn { display: inline-flex; align-items: center; gap: 4px; flex: none; text-decoration: none; min-height: 40px; padding: 0 12px; border-radius: 20px;
+    background: #ea580c; color: #fff; font-size: 16px; font-weight: 800; white-space: nowrap; box-shadow: 0 2px 6px rgba(234,88,12,.35); }
+  .home-btn:active { transform: scale(.95); }
   .shelf-link { margin-top: 14px; color: #94a3b8; font-size: 14px; text-decoration: none; }
   .load-msg { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #fff; background: #0f172a; z-index: 60; padding: 24px; text-align: center; line-height: 1.6; }
   .meaning { margin-top: 10px; font-size: clamp(22px, 6.6vw, 28px); font-weight: 700; color: #334155; line-height: 1.35; word-break: keep-all; }
