@@ -7,7 +7,8 @@
    "word": "germ",
    "img": "img/01.webp",
    "audio": "audio/p004.mp3",
-   "wordAudio": "audio/p003.mp3"
+   "wordAudio": "audio/p003.mp3",
+   "meaning": "세균"
   },
   {
    "group": "er words",
@@ -15,7 +16,8 @@
    "word": "perm",
    "img": "img/02.webp",
    "audio": "audio/p006.mp3",
-   "wordAudio": "audio/p005.mp3"
+   "wordAudio": "audio/p005.mp3",
+   "meaning": "파마 (파마머리)"
   },
   {
    "group": "er words",
@@ -23,7 +25,8 @@
    "word": "herd",
    "img": "img/03.webp",
    "audio": "audio/p008.mp3",
-   "wordAudio": "audio/p007.mp3"
+   "wordAudio": "audio/p007.mp3",
+   "meaning": "무리"
   },
   {
    "group": "er words",
@@ -31,7 +34,8 @@
    "word": "perk",
    "img": "img/04.webp",
    "audio": "audio/p010.mp3",
-   "wordAudio": "audio/p009.mp3"
+   "wordAudio": "audio/p009.mp3",
+   "meaning": "기운을 북돋우다 (perk up: 활기를 띠게 하다)"
   },
   {
    "group": "er words",
@@ -39,7 +43,8 @@
    "word": "perch",
    "img": "img/05.webp",
    "audio": "audio/p012.mp3",
-   "wordAudio": "audio/p011.mp3"
+   "wordAudio": "audio/p011.mp3",
+   "meaning": "횃대 (새가 앉는 막대기)"
   },
   {
    "group": "er words",
@@ -47,7 +52,8 @@
    "word": "clerk",
    "img": "img/06.webp",
    "audio": "audio/p014.mp3",
-   "wordAudio": "audio/p013.mp3"
+   "wordAudio": "audio/p013.mp3",
+   "meaning": "점원"
   },
   {
    "group": "ar words",
@@ -55,7 +61,8 @@
    "word": "art",
    "img": "img/07.webp",
    "audio": "audio/p019.mp3",
-   "wordAudio": "audio/p018.mp3"
+   "wordAudio": "audio/p018.mp3",
+   "meaning": "미술, 그림(작품)"
   },
   {
    "group": "ar words",
@@ -63,7 +70,8 @@
    "word": "barn",
    "img": "img/08.webp",
    "audio": "audio/p021.mp3",
-   "wordAudio": "audio/p020.mp3"
+   "wordAudio": "audio/p020.mp3",
+   "meaning": "헛간"
   },
   {
    "group": "ar words",
@@ -71,7 +79,8 @@
    "word": "car",
    "img": "img/09.webp",
    "audio": "audio/p023.mp3",
-   "wordAudio": "audio/p022.mp3"
+   "wordAudio": "audio/p022.mp3",
+   "meaning": "자동차, 승용차"
   },
   {
    "group": "ar words",
@@ -79,7 +88,8 @@
    "word": "jar",
    "img": "img/10.webp",
    "audio": "audio/p025.mp3",
-   "wordAudio": "audio/p024.mp3"
+   "wordAudio": "audio/p024.mp3",
+   "meaning": "병, 유리병, 단지"
   },
   {
    "group": "ar words",
@@ -87,7 +97,8 @@
    "word": "park",
    "img": "img/11.webp",
    "audio": "audio/p027.mp3",
-   "wordAudio": "audio/p026.mp3"
+   "wordAudio": "audio/p026.mp3",
+   "meaning": "공원"
   },
   {
    "group": "ar words",
@@ -95,7 +106,8 @@
    "word": "yard",
    "img": "img/12.webp",
    "audio": "audio/p029.mp3",
-   "wordAudio": "audio/p028.mp3"
+   "wordAudio": "audio/p028.mp3",
+   "meaning": "마당"
   },
   {
    "group": "ur words",
@@ -103,7 +115,8 @@
    "word": "hurt",
    "img": "img/13.webp",
    "audio": "audio/p034.mp3",
-   "wordAudio": "audio/p033.mp3"
+   "wordAudio": "audio/p033.mp3",
+   "meaning": "다친, 상처 입은"
   },
   {
    "group": "ur words",
@@ -111,7 +124,8 @@
    "word": "surf",
    "img": "img/14.webp",
    "audio": "audio/p036.mp3",
-   "wordAudio": "audio/p035.mp3"
+   "wordAudio": "audio/p035.mp3",
+   "meaning": "서핑하다, 파도타기를 하다"
   },
   {
    "group": "ur words",
@@ -119,7 +133,8 @@
    "word": "burst",
    "img": "img/15.webp",
    "audio": "audio/p038.mp3",
-   "wordAudio": "audio/p037.mp3"
+   "wordAudio": "audio/p037.mp3",
+   "meaning": "터졌다"
   },
   {
    "group": "ur words",
@@ -127,7 +142,8 @@
    "word": "burn",
    "img": "img/16.webp",
    "audio": "audio/p040.mp3",
-   "wordAudio": "audio/p039.mp3"
+   "wordAudio": "audio/p039.mp3",
+   "meaning": "불타다, 타다"
   },
   {
    "group": "ur words",
@@ -135,7 +151,8 @@
    "word": "turn",
    "img": "img/17.webp",
    "audio": "audio/p042.mp3",
-   "wordAudio": "audio/p041.mp3"
+   "wordAudio": "audio/p041.mp3",
+   "meaning": "켜다, 돌리다 (turn on: 켜다)"
   },
   {
    "group": "ur words",
@@ -143,7 +160,8 @@
    "word": "blur",
    "img": "img/18.webp",
    "audio": "audio/p044.mp3",
-   "wordAudio": "audio/p043.mp3"
+   "wordAudio": "audio/p043.mp3",
+   "meaning": "흐릿한 것, 흐릿하게 보이는 형체"
   },
   {
    "group": "ir words",
@@ -151,7 +169,8 @@
    "word": "dirt",
    "img": "img/19.webp",
    "audio": "audio/p049.mp3",
-   "wordAudio": "audio/p048.mp3"
+   "wordAudio": "audio/p048.mp3",
+   "meaning": "먼지"
   },
   {
    "group": "ir words",
@@ -159,7 +178,8 @@
    "word": "girl",
    "img": "img/20.webp",
    "audio": "audio/p051.mp3",
-   "wordAudio": "audio/p050.mp3"
+   "wordAudio": "audio/p050.mp3",
+   "meaning": "소녀"
   },
   {
    "group": "ir words",
@@ -167,7 +187,8 @@
    "word": "bird",
    "img": "img/21.webp",
    "audio": "audio/p053.mp3",
-   "wordAudio": "audio/p052.mp3"
+   "wordAudio": "audio/p052.mp3",
+   "meaning": "새"
   },
   {
    "group": "ir words",
@@ -175,7 +196,8 @@
    "word": "stir",
    "img": "img/22.webp",
    "audio": "audio/p055.mp3",
-   "wordAudio": "audio/p054.mp3"
+   "wordAudio": "audio/p054.mp3",
+   "meaning": "젓다, 휘젓다"
   },
   {
    "group": "ir words",
@@ -183,7 +205,8 @@
    "word": "skirt",
    "img": "img/23.webp",
    "audio": "audio/p057.mp3",
-   "wordAudio": "audio/p056.mp3"
+   "wordAudio": "audio/p056.mp3",
+   "meaning": "치마"
   },
   {
    "group": "ir words",
@@ -191,7 +214,8 @@
    "word": "shirt",
    "img": "img/24.webp",
    "audio": "audio/p059.mp3",
-   "wordAudio": "audio/p058.mp3"
+   "wordAudio": "audio/p058.mp3",
+   "meaning": "셔츠"
   },
   {
    "group": "or words",
@@ -199,7 +223,8 @@
    "word": "cord",
    "img": "img/25.webp",
    "audio": "audio/p064.mp3",
-   "wordAudio": "audio/p063.mp3"
+   "wordAudio": "audio/p063.mp3",
+   "meaning": "전선"
   },
   {
    "group": "or words",
@@ -207,7 +232,8 @@
    "word": "horn",
    "img": "img/26.webp",
    "audio": "audio/p066.mp3",
-   "wordAudio": "audio/p065.mp3"
+   "wordAudio": "audio/p065.mp3",
+   "meaning": "뿔"
   },
   {
    "group": "or words",
@@ -215,7 +241,8 @@
    "word": "fort",
    "img": "img/27.webp",
    "audio": "audio/p068.mp3",
-   "wordAudio": "audio/p067.mp3"
+   "wordAudio": "audio/p067.mp3",
+   "meaning": "요새"
   },
   {
    "group": "or words",
@@ -223,7 +250,8 @@
    "word": "fork",
    "img": "img/28.webp",
    "audio": "audio/p070.mp3",
-   "wordAudio": "audio/p069.mp3"
+   "wordAudio": "audio/p069.mp3",
+   "meaning": "포크"
   },
   {
    "group": "or words",
@@ -231,7 +259,8 @@
    "word": "short",
    "img": "img/29.webp",
    "audio": "audio/p072.mp3",
-   "wordAudio": "audio/p071.mp3"
+   "wordAudio": "audio/p071.mp3",
+   "meaning": "키가 작은, 짧은"
   },
   {
    "group": "or words",
@@ -239,7 +268,8 @@
    "word": "storm",
    "img": "img/30.webp",
    "audio": "audio/p074.mp3",
-   "wordAudio": "audio/p073.mp3"
+   "wordAudio": "audio/p073.mp3",
+   "meaning": "폭풍, 폭풍우"
   }
  ]
 }

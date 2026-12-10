@@ -7,7 +7,8 @@
    "word": "fever",
    "img": "img/01.webp",
    "audio": "audio/p004.mp3",
-   "wordAudio": "audio/p003.mp3"
+   "wordAudio": "audio/p003.mp3",
+   "meaning": "열, 발열"
   },
   {
    "group": "vcv words 1",
@@ -15,7 +16,8 @@
    "word": "teacher",
    "img": "img/02.webp",
    "audio": "audio/p006.mp3",
-   "wordAudio": "audio/p005.mp3"
+   "wordAudio": "audio/p005.mp3",
+   "meaning": "선생님"
   },
   {
    "group": "vcv words 1",
@@ -23,7 +25,8 @@
    "word": "final",
    "img": "img/03.webp",
    "audio": "audio/p008.mp3",
-   "wordAudio": "audio/p007.mp3"
+   "wordAudio": "audio/p007.mp3",
+   "meaning": "최종의, 마지막의"
   },
   {
    "group": "vcv words 1",
@@ -31,7 +34,8 @@
    "word": "crater",
    "img": "img/04.webp",
    "audio": "audio/p010.mp3",
-   "wordAudio": "audio/p009.mp3"
+   "wordAudio": "audio/p009.mp3",
+   "meaning": "분화구"
   },
   {
    "group": "vcv words 1",
@@ -39,7 +43,8 @@
    "word": "student",
    "img": "img/05.webp",
    "audio": "audio/p012.mp3",
-   "wordAudio": "audio/p011.mp3"
+   "wordAudio": "audio/p011.mp3",
+   "meaning": "학생"
   },
   {
    "group": "vcv words 1",
@@ -47,7 +52,8 @@
    "word": "glider",
    "img": "img/06.webp",
    "audio": "audio/p014.mp3",
-   "wordAudio": "audio/p013.mp3"
+   "wordAudio": "audio/p013.mp3",
+   "meaning": "글라이더 (hang glider: 행글라이더)"
   },
   {
    "group": "vcv words 2",
@@ -55,7 +61,8 @@
    "word": "rodent",
    "img": "img/07.webp",
    "audio": "audio/p019.mp3",
-   "wordAudio": "audio/p018.mp3"
+   "wordAudio": "audio/p018.mp3",
+   "meaning": "설치류 (쥐·다람쥐 등)"
   },
   {
    "group": "vcv words 2",
@@ -63,7 +70,8 @@
    "word": "music",
    "img": "img/08.webp",
    "audio": "audio/p021.mp3",
-   "wordAudio": "audio/p020.mp3"
+   "wordAudio": "audio/p020.mp3",
+   "meaning": "음악"
   },
   {
    "group": "vcv words 2",
@@ -71,7 +79,8 @@
    "word": "clover",
    "img": "img/09.webp",
    "audio": "audio/p023.mp3",
-   "wordAudio": "audio/p022.mp3"
+   "wordAudio": "audio/p022.mp3",
+   "meaning": "클로버"
   },
   {
    "group": "vcv words 2",
@@ -79,7 +88,8 @@
    "word": "frozen",
    "img": "img/10.webp",
    "audio": "audio/p025.mp3",
-   "wordAudio": "audio/p024.mp3"
+   "wordAudio": "audio/p024.mp3",
+   "meaning": "얼어붙은 (freeze의 과거분사 · 예문에는 과거형 froze로 쓰임)"
   },
   {
    "group": "vcv words 2",
@@ -87,7 +97,8 @@
    "word": "acorn",
    "img": "img/11.webp",
    "audio": "audio/p027.mp3",
-   "wordAudio": "audio/p026.mp3"
+   "wordAudio": "audio/p026.mp3",
+   "meaning": "도토리"
   },
   {
    "group": "vcv words 2",
@@ -95,7 +106,8 @@
    "word": "spider",
    "img": "img/12.webp",
    "audio": "audio/p029.mp3",
-   "wordAudio": "audio/p028.mp3"
+   "wordAudio": "audio/p028.mp3",
+   "meaning": "거미"
   },
   {
    "group": "vcv words 3",
@@ -103,7 +115,8 @@
    "word": "closet",
    "img": "img/13.webp",
    "audio": "audio/p034.mp3",
-   "wordAudio": "audio/p033.mp3"
+   "wordAudio": "audio/p033.mp3",
+   "meaning": "벽장"
   },
   {
    "group": "vcv words 3",
@@ -111,7 +124,8 @@
    "word": "vanish",
    "img": "img/14.webp",
    "audio": "audio/p036.mp3",
-   "wordAudio": "audio/p035.mp3"
+   "wordAudio": "audio/p035.mp3",
+   "meaning": "사라지다, 없어지다"
   },
   {
    "group": "vcv words 3",
@@ -119,7 +133,8 @@
    "word": "limit",
    "img": "img/15.webp",
    "audio": "audio/p038.mp3",
-   "wordAudio": "audio/p037.mp3"
+   "wordAudio": "audio/p037.mp3",
+   "meaning": "제한 (speed limit: 제한 속도)"
   },
   {
    "group": "vcv words 3",
@@ -127,7 +142,8 @@
    "word": "travel",
    "img": "img/16.webp",
    "audio": "audio/p040.mp3",
-   "wordAudio": "audio/p039.mp3"
+   "wordAudio": "audio/p039.mp3",
+   "meaning": "여행하다, 이동하다"
   },
   {
    "group": "vcv words 3",
@@ -135,7 +151,8 @@
    "word": "Robin",
    "img": "img/17.webp",
    "audio": "audio/p042.mp3",
-   "wordAudio": "audio/p041.mp3"
+   "wordAudio": "audio/p041.mp3",
+   "meaning": "로빈 (Robin Hood: 로빈 후드, 사람 이름)"
   },
   {
    "group": "vcv words 3",
@@ -143,7 +160,8 @@
    "word": "river",
    "img": "img/18.webp",
    "audio": "audio/p044.mp3",
-   "wordAudio": "audio/p043.mp3"
+   "wordAudio": "audio/p043.mp3",
+   "meaning": "강"
   },
   {
    "group": "vcv words 4",
@@ -151,7 +169,8 @@
    "word": "clever",
    "img": "img/19.webp",
    "audio": "audio/p049.mp3",
-   "wordAudio": "audio/p048.mp3"
+   "wordAudio": "audio/p048.mp3",
+   "meaning": "영리한, 똑똑한"
   },
   {
    "group": "vcv words 4",
@@ -159,7 +178,8 @@
    "word": "comet",
    "img": "img/20.webp",
    "audio": "audio/p051.mp3",
-   "wordAudio": "audio/p050.mp3"
+   "wordAudio": "audio/p050.mp3",
+   "meaning": "혜성"
   },
   {
    "group": "vcv words 4",
@@ -167,7 +187,8 @@
    "word": "talent",
    "img": "img/21.webp",
    "audio": "audio/p053.mp3",
-   "wordAudio": "audio/p052.mp3"
+   "wordAudio": "audio/p052.mp3",
+   "meaning": "재능"
   },
   {
    "group": "vcv words 4",
@@ -175,7 +196,8 @@
    "word": "magic",
    "img": "img/22.webp",
    "audio": "audio/p055.mp3",
-   "wordAudio": "audio/p054.mp3"
+   "wordAudio": "audio/p054.mp3",
+   "meaning": "마술"
   },
   {
    "group": "vcv words 4",
@@ -183,7 +205,8 @@
    "word": "visit",
    "img": "img/23.webp",
    "audio": "audio/p057.mp3",
-   "wordAudio": "audio/p056.mp3"
+   "wordAudio": "audio/p056.mp3",
+   "meaning": "방문"
   },
   {
    "group": "vcv words 4",
@@ -191,7 +214,8 @@
    "word": "cabin",
    "img": "img/24.webp",
    "audio": "audio/p059.mp3",
-   "wordAudio": "audio/p058.mp3"
+   "wordAudio": "audio/p058.mp3",
+   "meaning": "오두막"
   }
  ]
 }

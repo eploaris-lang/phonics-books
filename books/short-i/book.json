@@ -7,7 +7,8 @@
    "word": "hit",
    "img": "img/01.webp",
    "audio": "audio/p004.mp3",
-   "wordAudio": "audio/p003.mp3"
+   "wordAudio": "audio/p003.mp3",
+   "meaning": "치다, 때리다"
   },
   {
    "group": "-it family",
@@ -15,7 +16,8 @@
    "word": "pit",
    "img": "img/02.webp",
    "audio": "audio/p006.mp3",
-   "wordAudio": "audio/p005.mp3"
+   "wordAudio": "audio/p005.mp3",
+   "meaning": "구덩이"
   },
   {
    "group": "-it family",
@@ -23,7 +25,8 @@
    "word": "sit",
    "img": "img/03.webp",
    "audio": "audio/p008.mp3",
-   "wordAudio": "audio/p007.mp3"
+   "wordAudio": "audio/p007.mp3",
+   "meaning": "앉다"
   },
   {
    "group": "-it family",
@@ -31,7 +34,8 @@
    "word": "kit",
    "img": "img/04.webp",
    "audio": "audio/p010.mp3",
-   "wordAudio": "audio/p009.mp3"
+   "wordAudio": "audio/p009.mp3",
+   "meaning": "도구 상자, 장비 세트"
   },
   {
    "group": "-it family",
@@ -39,7 +43,8 @@
    "word": "bit",
    "img": "img/05.webp",
    "audio": "audio/p012.mp3",
-   "wordAudio": "audio/p011.mp3"
+   "wordAudio": "audio/p011.mp3",
+   "meaning": "물었다"
   },
   {
    "group": "-it family",
@@ -47,7 +52,8 @@
    "word": "fit",
    "img": "img/06.webp",
    "audio": "audio/p014.mp3",
-   "wordAudio": "audio/p013.mp3"
+   "wordAudio": "audio/p013.mp3",
+   "meaning": "울화, 짜증"
   },
   {
    "group": "-ill family",
@@ -55,7 +61,8 @@
    "word": "hill",
    "img": "img/07.webp",
    "audio": "audio/p019.mp3",
-   "wordAudio": "audio/p018.mp3"
+   "wordAudio": "audio/p018.mp3",
+   "meaning": "언덕"
   },
   {
    "group": "-ill family",
@@ -63,7 +70,8 @@
    "word": "bill",
    "img": "img/08.webp",
    "audio": "audio/p021.mp3",
-   "wordAudio": "audio/p020.mp3"
+   "wordAudio": "audio/p020.mp3",
+   "meaning": "(새의) 부리"
   },
   {
    "group": "-ill family",
@@ -71,7 +79,8 @@
    "word": "pill",
    "img": "img/09.webp",
    "audio": "audio/p023.mp3",
-   "wordAudio": "audio/p022.mp3"
+   "wordAudio": "audio/p022.mp3",
+   "meaning": "알약"
   },
   {
    "group": "-ill family",
@@ -79,7 +88,8 @@
    "word": "fill",
    "img": "img/10.webp",
    "audio": "audio/p025.mp3",
-   "wordAudio": "audio/p024.mp3"
+   "wordAudio": "audio/p024.mp3",
+   "meaning": "채우다"
   },
   {
    "group": "-ill family",
@@ -87,7 +97,8 @@
    "word": "drill",
    "img": "img/11.webp",
    "audio": "audio/p027.mp3",
-   "wordAudio": "audio/p026.mp3"
+   "wordAudio": "audio/p026.mp3",
+   "meaning": "드릴"
   },
   {
    "group": "-ill family",
@@ -95,7 +106,8 @@
    "word": "grill",
    "img": "img/12.webp",
    "audio": "audio/p029.mp3",
-   "wordAudio": "audio/p028.mp3"
+   "wordAudio": "audio/p028.mp3",
+   "meaning": "석쇠"
   },
   {
    "group": "-in family",
@@ -103,7 +115,8 @@
    "word": "pin",
    "img": "img/13.webp",
    "audio": "audio/p034.mp3",
-   "wordAudio": "audio/p033.mp3"
+   "wordAudio": "audio/p033.mp3",
+   "meaning": "핀, 옷핀"
   },
   {
    "group": "-in family",
@@ -111,7 +124,8 @@
    "word": "fin",
    "img": "img/14.webp",
    "audio": "audio/p036.mp3",
-   "wordAudio": "audio/p035.mp3"
+   "wordAudio": "audio/p035.mp3",
+   "meaning": "지느러미"
   },
   {
    "group": "-in family",
@@ -119,7 +133,8 @@
    "word": "bin",
    "img": "img/15.webp",
    "audio": "audio/p038.mp3",
-   "wordAudio": "audio/p037.mp3"
+   "wordAudio": "audio/p037.mp3",
+   "meaning": "쓰레기통"
   },
   {
    "group": "-in family",
@@ -127,7 +142,8 @@
    "word": "win",
    "img": "img/16.webp",
    "audio": "audio/p040.mp3",
-   "wordAudio": "audio/p039.mp3"
+   "wordAudio": "audio/p039.mp3",
+   "meaning": "이기다"
   },
   {
    "group": "-in family",
@@ -135,7 +151,8 @@
    "word": "grin",
    "img": "img/17.webp",
    "audio": "audio/p042.mp3",
-   "wordAudio": "audio/p041.mp3"
+   "wordAudio": "audio/p041.mp3",
+   "meaning": "활짝 웃음"
   },
   {
    "group": "-in family",
@@ -143,7 +160,8 @@
    "word": "chin",
    "img": "img/18.webp",
    "audio": "audio/p044.mp3",
-   "wordAudio": "audio/p043.mp3"
+   "wordAudio": "audio/p043.mp3",
+   "meaning": "턱"
   },
   {
    "group": "-ig family",
@@ -151,7 +169,8 @@
    "word": "pig",
    "img": "img/19.webp",
    "audio": "audio/p049.mp3",
-   "wordAudio": "audio/p048.mp3"
+   "wordAudio": "audio/p048.mp3",
+   "meaning": "돼지"
   },
   {
    "group": "-ig family",
@@ -159,7 +178,8 @@
    "word": "dig",
    "img": "img/20.webp",
    "audio": "audio/p051.mp3",
-   "wordAudio": "audio/p050.mp3"
+   "wordAudio": "audio/p050.mp3",
+   "meaning": "파다, 땅을 파다"
   },
   {
    "group": "-ig family",
@@ -167,7 +187,8 @@
    "word": "wig",
    "img": "img/21.webp",
    "audio": "audio/p053.mp3",
-   "wordAudio": "audio/p052.mp3"
+   "wordAudio": "audio/p052.mp3",
+   "meaning": "가발"
   },
   {
    "group": "-ig family",
@@ -175,7 +196,8 @@
    "word": "jig",
    "img": "img/22.webp",
    "audio": "audio/p055.mp3",
-   "wordAudio": "audio/p054.mp3"
+   "wordAudio": "audio/p054.mp3",
+   "meaning": "춤추다"
   },
   {
    "group": "-ig family",
@@ -183,7 +205,8 @@
    "word": "rig",
    "img": "img/23.webp",
    "audio": "audio/p057.mp3",
-   "wordAudio": "audio/p056.mp3"
+   "wordAudio": "audio/p056.mp3",
+   "meaning": "장비"
   },
   {
    "group": "-ig family",
@@ -191,7 +214,8 @@
    "word": "twig",
    "img": "img/24.webp",
    "audio": "audio/p059.mp3",
-   "wordAudio": "audio/p058.mp3"
+   "wordAudio": "audio/p058.mp3",
+   "meaning": "잔가지, 나뭇가지"
   },
   {
    "group": "-ip family",
@@ -199,7 +223,8 @@
    "word": "rip",
    "img": "img/25.webp",
    "audio": "audio/p064.mp3",
-   "wordAudio": "audio/p063.mp3"
+   "wordAudio": "audio/p063.mp3",
+   "meaning": "찢어진 곳"
   },
   {
    "group": "-ip family",
@@ -207,7 +232,8 @@
    "word": "sip",
    "img": "img/26.webp",
    "audio": "audio/p066.mp3",
-   "wordAudio": "audio/p065.mp3"
+   "wordAudio": "audio/p065.mp3",
+   "meaning": "홀짝이다, 조금씩 마시다"
   },
   {
    "group": "-ip family",
@@ -215,7 +241,8 @@
    "word": "tip",
    "img": "img/27.webp",
    "audio": "audio/p068.mp3",
-   "wordAudio": "audio/p067.mp3"
+   "wordAudio": "audio/p067.mp3",
+   "meaning": "기울다, 넘어지다"
   },
   {
    "group": "-ip family",
@@ -223,7 +250,8 @@
    "word": "ship",
    "img": "img/28.webp",
    "audio": "audio/p070.mp3",
-   "wordAudio": "audio/p069.mp3"
+   "wordAudio": "audio/p069.mp3",
+   "meaning": "큰 배"
   },
   {
    "group": "-ip family",
@@ -231,7 +259,8 @@
    "word": "trip",
    "img": "img/29.webp",
    "audio": "audio/p072.mp3",
-   "wordAudio": "audio/p071.mp3"
+   "wordAudio": "audio/p071.mp3",
+   "meaning": "발이 걸려 넘어지다, 비틀거리다"
   },
   {
    "group": "-ip family",
@@ -239,7 +268,8 @@
    "word": "drip",
    "img": "img/30.webp",
    "audio": "audio/p074.mp3",
-   "wordAudio": "audio/p073.mp3"
+   "wordAudio": "audio/p073.mp3",
+   "meaning": "(물방울이) 똑똑 떨어지다"
   },
   {
    "group": "-id family",
@@ -247,7 +277,8 @@
    "word": "lid",
    "img": "img/31.webp",
    "audio": "audio/p079.mp3",
-   "wordAudio": "audio/p078.mp3"
+   "wordAudio": "audio/p078.mp3",
+   "meaning": "뚜껑"
   },
   {
    "group": "-id family",
@@ -255,7 +286,8 @@
    "word": "did",
    "img": "img/32.webp",
    "audio": "audio/p081.mp3",
-   "wordAudio": "audio/p080.mp3"
+   "wordAudio": "audio/p080.mp3",
+   "meaning": "했다, 해냈다"
   },
   {
    "group": "-id family",
@@ -263,7 +295,8 @@
    "word": "hid",
    "img": "img/33.webp",
    "audio": "audio/p083.mp3",
-   "wordAudio": "audio/p082.mp3"
+   "wordAudio": "audio/p082.mp3",
+   "meaning": "숨었다"
   },
   {
    "group": "-id family",
@@ -271,7 +304,8 @@
    "word": "kid",
    "img": "img/34.webp",
    "audio": "audio/p085.mp3",
-   "wordAudio": "audio/p084.mp3"
+   "wordAudio": "audio/p084.mp3",
+   "meaning": "아이"
   },
   {
    "group": "-id family",
@@ -279,15 +313,17 @@
    "word": "slid",
    "img": "img/35.webp",
    "audio": "audio/p087.mp3",
-   "wordAudio": "audio/p086.mp3"
+   "wordAudio": "audio/p086.mp3",
+   "meaning": "미끄러졌다"
   },
   {
    "group": "-id family",
-   "text": "It skid.",
+   "text": "It skidded.",
    "word": "skid",
    "img": "img/36.webp",
    "audio": "audio/p089.mp3",
-   "wordAudio": "audio/p088.mp3"
+   "wordAudio": "audio/p088.mp3",
+   "meaning": "미끄러지다"
   },
   {
    "group": "-ick family",
@@ -295,7 +331,8 @@
    "word": "kick",
    "img": "img/37.webp",
    "audio": "audio/p094.mp3",
-   "wordAudio": "audio/p093.mp3"
+   "wordAudio": "audio/p093.mp3",
+   "meaning": "차다, 발로 차다"
   },
   {
    "group": "-ick family",
@@ -303,7 +340,8 @@
    "word": "sick",
    "img": "img/38.webp",
    "audio": "audio/p096.mp3",
-   "wordAudio": "audio/p095.mp3"
+   "wordAudio": "audio/p095.mp3",
+   "meaning": "아픈"
   },
   {
    "group": "-ick family",
@@ -311,7 +349,8 @@
    "word": "pick",
    "img": "img/39.webp",
    "audio": "audio/p098.mp3",
-   "wordAudio": "audio/p097.mp3"
+   "wordAudio": "audio/p097.mp3",
+   "meaning": "고르다, 줍다, 따다"
   },
   {
    "group": "-ick family",
@@ -319,7 +358,8 @@
    "word": "lick",
    "img": "img/40.webp",
    "audio": "audio/p100.mp3",
-   "wordAudio": "audio/p099.mp3"
+   "wordAudio": "audio/p099.mp3",
+   "meaning": "핥다"
   },
   {
    "group": "-ick family",
@@ -327,7 +367,8 @@
    "word": "chick",
    "img": "img/41.webp",
    "audio": "audio/p102.mp3",
-   "wordAudio": "audio/p101.mp3"
+   "wordAudio": "audio/p101.mp3",
+   "meaning": "병아리"
   },
   {
    "group": "-ick family",
@@ -335,7 +376,8 @@
    "word": "trick",
    "img": "img/42.webp",
    "audio": "audio/p104.mp3",
-   "wordAudio": "audio/p103.mp3"
+   "wordAudio": "audio/p103.mp3",
+   "meaning": "속임수"
   }
  ]
 }

@@ -7,7 +7,8 @@
    "word": "I’m",
    "img": "img/01.webp",
    "audio": "audio/p004.mp3",
-   "wordAudio": "audio/p003.mp3"
+   "wordAudio": "audio/p003.mp3",
+   "meaning": "나는 ~이다 (I am)"
   },
   {
    "group": "contractions 1",
@@ -15,7 +16,8 @@
    "word": "you’re",
    "img": "img/02.webp",
    "audio": "audio/p006.mp3",
-   "wordAudio": "audio/p005.mp3"
+   "wordAudio": "audio/p005.mp3",
+   "meaning": "너는 ~이다 (You are)"
   },
   {
    "group": "contractions 1",
@@ -23,7 +25,8 @@
    "word": "he’s",
    "img": "img/03.webp",
    "audio": "audio/p008.mp3",
-   "wordAudio": "audio/p007.mp3"
+   "wordAudio": "audio/p007.mp3",
+   "meaning": "그는 ~이다 (He is)"
   },
   {
    "group": "contractions 1",
@@ -31,7 +34,8 @@
    "word": "she’s",
    "img": "img/04.webp",
    "audio": "audio/p010.mp3",
-   "wordAudio": "audio/p009.mp3"
+   "wordAudio": "audio/p009.mp3",
+   "meaning": "그녀는 ~이다 (She is)"
   },
   {
    "group": "contractions 1",
@@ -39,7 +43,8 @@
    "word": "it’s",
    "img": "img/05.webp",
    "audio": "audio/p012.mp3",
-   "wordAudio": "audio/p011.mp3"
+   "wordAudio": "audio/p011.mp3",
+   "meaning": "그것은 ~이다 (It is)"
   },
   {
    "group": "contractions 1",
@@ -47,7 +52,8 @@
    "word": "they’re",
    "img": "img/06.webp",
    "audio": "audio/p014.mp3",
-   "wordAudio": "audio/p013.mp3"
+   "wordAudio": "audio/p013.mp3",
+   "meaning": "그들은 ~이다 (They are)"
   },
   {
    "group": "contractions 2",
@@ -55,7 +61,8 @@
    "word": "isn’t",
    "img": "img/07.webp",
    "audio": "audio/p019.mp3",
-   "wordAudio": "audio/p018.mp3"
+   "wordAudio": "audio/p018.mp3",
+   "meaning": "~이 아니다 (is not)"
   },
   {
    "group": "contractions 2",
@@ -63,7 +70,8 @@
    "word": "haven’t",
    "img": "img/08.webp",
    "audio": "audio/p021.mp3",
-   "wordAudio": "audio/p020.mp3"
+   "wordAudio": "audio/p020.mp3",
+   "meaning": "아직 ~하지 않았다 (have not)"
   },
   {
    "group": "contractions 2",
@@ -71,7 +79,8 @@
    "word": "won’t",
    "img": "img/09.webp",
    "audio": "audio/p023.mp3",
-   "wordAudio": "audio/p022.mp3"
+   "wordAudio": "audio/p022.mp3",
+   "meaning": "~하지 않을 것이다 (will not)"
   },
   {
    "group": "contractions 2",
@@ -79,7 +88,8 @@
    "word": "wouldn’t",
    "img": "img/10.webp",
    "audio": "audio/p025.mp3",
-   "wordAudio": "audio/p024.mp3"
+   "wordAudio": "audio/p024.mp3",
+   "meaning": "~하지 않을 것이다 (would not)"
   },
   {
    "group": "contractions 2",
@@ -87,7 +97,8 @@
    "word": "can’t",
    "img": "img/11.webp",
    "audio": "audio/p027.mp3",
-   "wordAudio": "audio/p026.mp3"
+   "wordAudio": "audio/p026.mp3",
+   "meaning": "~할 수 없다 (cannot)"
   },
   {
    "group": "contractions 2",
@@ -95,7 +106,8 @@
    "word": "doesn’t",
    "img": "img/12.webp",
    "audio": "audio/p029.mp3",
-   "wordAudio": "audio/p028.mp3"
+   "wordAudio": "audio/p028.mp3",
+   "meaning": "~하지 않는다 (does not)"
   },
   {
    "group": "contractions 3",
@@ -103,7 +115,8 @@
    "word": "you’d",
    "img": "img/13.webp",
    "audio": "audio/p034.mp3",
-   "wordAudio": "audio/p033.mp3"
+   "wordAudio": "audio/p033.mp3",
+   "meaning": "너는 ~하고 싶을 것이다 (you would)"
   },
   {
    "group": "contractions 3",
@@ -111,7 +124,8 @@
    "word": "I’d",
    "img": "img/14.webp",
    "audio": "audio/p036.mp3",
-   "wordAudio": "audio/p035.mp3"
+   "wordAudio": "audio/p035.mp3",
+   "meaning": "나는 ~하고 싶다 (I would)"
   },
   {
    "group": "contractions 3",
@@ -119,7 +133,8 @@
    "word": "he’d",
    "img": "img/15.webp",
    "audio": "audio/p038.mp3",
-   "wordAudio": "audio/p037.mp3"
+   "wordAudio": "audio/p037.mp3",
+   "meaning": "그는 ~하고 싶어 한다 (He would)"
   },
   {
    "group": "contractions 3",
@@ -127,7 +142,8 @@
    "word": "she’d",
    "img": "img/16.webp",
    "audio": "audio/p040.mp3",
-   "wordAudio": "audio/p039.mp3"
+   "wordAudio": "audio/p039.mp3",
+   "meaning": "그녀는 ~하고 싶어 한다 (She would)"
   },
   {
    "group": "contractions 3",
@@ -135,7 +151,8 @@
    "word": "we’d",
    "img": "img/17.webp",
    "audio": "audio/p042.mp3",
-   "wordAudio": "audio/p041.mp3"
+   "wordAudio": "audio/p041.mp3",
+   "meaning": "우리는 ~하고 싶다 (We would)"
   },
   {
    "group": "contractions 3",
@@ -143,7 +160,8 @@
    "word": "they’d",
    "img": "img/18.webp",
    "audio": "audio/p044.mp3",
-   "wordAudio": "audio/p043.mp3"
+   "wordAudio": "audio/p043.mp3",
+   "meaning": "그들은 ~하고 싶어 한다 (They would)"
   },
   {
    "group": "contractions 4",
@@ -151,7 +169,8 @@
    "word": "I’ll",
    "img": "img/19.webp",
    "audio": "audio/p049.mp3",
-   "wordAudio": "audio/p048.mp3"
+   "wordAudio": "audio/p048.mp3",
+   "meaning": "나는 ~할 것이다 (I will)"
   },
   {
    "group": "contractions 4",
@@ -159,7 +178,8 @@
    "word": "you’ll",
    "img": "img/20.webp",
    "audio": "audio/p051.mp3",
-   "wordAudio": "audio/p050.mp3"
+   "wordAudio": "audio/p050.mp3",
+   "meaning": "너희는 ~할 것이다 (You will)"
   },
   {
    "group": "contractions 4",
@@ -167,7 +187,8 @@
    "word": "he’ll",
    "img": "img/21.webp",
    "audio": "audio/p053.mp3",
-   "wordAudio": "audio/p052.mp3"
+   "wordAudio": "audio/p052.mp3",
+   "meaning": "그는 ~할 것이다 (He will)"
   },
   {
    "group": "contractions 4",
@@ -175,7 +196,8 @@
    "word": "she’ll",
    "img": "img/22.webp",
    "audio": "audio/p055.mp3",
-   "wordAudio": "audio/p054.mp3"
+   "wordAudio": "audio/p054.mp3",
+   "meaning": "그녀는 ~할 것이다 (She will)"
   },
   {
    "group": "contractions 4",
@@ -183,7 +205,8 @@
    "word": "they’ll",
    "img": "img/23.webp",
    "audio": "audio/p057.mp3",
-   "wordAudio": "audio/p056.mp3"
+   "wordAudio": "audio/p056.mp3",
+   "meaning": "그들은 ~할 것이다 (They will)"
   },
   {
    "group": "contractions 4",
@@ -191,7 +214,8 @@
    "word": "we’ll",
    "img": "img/24.webp",
    "audio": "audio/p059.mp3",
-   "wordAudio": "audio/p058.mp3"
+   "wordAudio": "audio/p058.mp3",
+   "meaning": "우리는 ~할 것이다 (We will)"
   },
   {
    "group": "contractions 5",
@@ -199,7 +223,8 @@
    "word": "I’ve",
    "img": "img/25.webp",
    "audio": "audio/p064.mp3",
-   "wordAudio": "audio/p063.mp3"
+   "wordAudio": "audio/p063.mp3",
+   "meaning": "나는 ~해 왔다 (I have)"
   },
   {
    "group": "contractions 5",
@@ -207,7 +232,8 @@
    "word": "they’ve",
    "img": "img/26.webp",
    "audio": "audio/p066.mp3",
-   "wordAudio": "audio/p065.mp3"
+   "wordAudio": "audio/p065.mp3",
+   "meaning": "그들은 ~해 왔다 (They have)"
   },
   {
    "group": "contractions 5",
@@ -215,7 +241,8 @@
    "word": "you’ve",
    "img": "img/27.webp",
    "audio": "audio/p068.mp3",
-   "wordAudio": "audio/p067.mp3"
+   "wordAudio": "audio/p067.mp3",
+   "meaning": "너는 ~해 왔다 (You have)"
   },
   {
    "group": "contractions 5",
@@ -223,7 +250,8 @@
    "word": "he’s",
    "img": "img/28.webp",
    "audio": "audio/p070.mp3",
-   "wordAudio": "audio/p069.mp3"
+   "wordAudio": "audio/p069.mp3",
+   "meaning": "그는 ~해 왔다 (He has)"
   },
   {
    "group": "contractions 5",
@@ -231,7 +259,8 @@
    "word": "she’s",
    "img": "img/29.webp",
    "audio": "audio/p072.mp3",
-   "wordAudio": "audio/p071.mp3"
+   "wordAudio": "audio/p071.mp3",
+   "meaning": "그녀는 ~했다 (She has)"
   },
   {
    "group": "contractions 5",
@@ -239,7 +268,8 @@
    "word": "we’ve",
    "img": "img/30.webp",
    "audio": "audio/p074.mp3",
-   "wordAudio": "audio/p073.mp3"
+   "wordAudio": "audio/p073.mp3",
+   "meaning": "우리는 ~해 왔다 (We have)"
   }
  ]
 }

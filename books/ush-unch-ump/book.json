@@ -7,7 +7,8 @@
    "word": "junk",
    "img": "img/01.webp",
    "audio": "audio/p004.mp3",
-   "wordAudio": "audio/p003.mp3"
+   "wordAudio": "audio/p003.mp3",
+   "meaning": "잡동사니"
   },
   {
    "group": "unk words",
@@ -15,7 +16,8 @@
    "word": "flunk",
    "img": "img/02.webp",
    "audio": "audio/p006.mp3",
-   "wordAudio": "audio/p005.mp3"
+   "wordAudio": "audio/p005.mp3",
+   "meaning": "낙제하다, 시험에 떨어지다"
   },
   {
    "group": "unk words",
@@ -23,7 +25,8 @@
    "word": "stunk",
    "img": "img/03.webp",
    "audio": "audio/p008.mp3",
-   "wordAudio": "audio/p007.mp3"
+   "wordAudio": "audio/p007.mp3",
+   "meaning": "악취가 났다 (stink의 과거형)"
   },
   {
    "group": "unk words",
@@ -31,7 +34,8 @@
    "word": "bunk",
    "img": "img/04.webp",
    "audio": "audio/p010.mp3",
-   "wordAudio": "audio/p009.mp3"
+   "wordAudio": "audio/p009.mp3",
+   "meaning": "이층 침대 (top bunk: 위층 침대)"
   },
   {
    "group": "unk words",
@@ -39,7 +43,8 @@
    "word": "chunk",
    "img": "img/05.webp",
    "audio": "audio/p012.mp3",
-   "wordAudio": "audio/p011.mp3"
+   "wordAudio": "audio/p011.mp3",
+   "meaning": "덩어리"
   },
   {
    "group": "unk words",
@@ -47,7 +52,8 @@
    "word": "skunk",
    "img": "img/06.webp",
    "audio": "audio/p014.mp3",
-   "wordAudio": "audio/p013.mp3"
+   "wordAudio": "audio/p013.mp3",
+   "meaning": "스컹크"
   },
   {
    "group": "ush words",
@@ -55,7 +61,8 @@
    "word": "rush",
    "img": "img/07.webp",
    "audio": "audio/p019.mp3",
-   "wordAudio": "audio/p018.mp3"
+   "wordAudio": "audio/p018.mp3",
+   "meaning": "서두르다, 급히 움직이다"
   },
   {
    "group": "ush words",
@@ -63,7 +70,8 @@
    "word": "mush",
    "img": "img/08.webp",
    "audio": "audio/p021.mp3",
-   "wordAudio": "audio/p020.mp3"
+   "wordAudio": "audio/p020.mp3",
+   "meaning": "죽 (곡물을 묽게 끓인 음식)"
   },
   {
    "group": "ush words",
@@ -71,7 +79,8 @@
    "word": "brush",
    "img": "img/09.webp",
    "audio": "audio/p023.mp3",
-   "wordAudio": "audio/p022.mp3"
+   "wordAudio": "audio/p022.mp3",
+   "meaning": "빗, 솔, 붓"
   },
   {
    "group": "ush words",
@@ -79,7 +88,8 @@
    "word": "crush",
    "img": "img/10.webp",
    "audio": "audio/p025.mp3",
-   "wordAudio": "audio/p024.mp3"
+   "wordAudio": "audio/p024.mp3",
+   "meaning": "으깨다, 찌그러뜨리다, 부수다"
   },
   {
    "group": "ush words",
@@ -87,7 +97,8 @@
    "word": "hush",
    "img": "img/11.webp",
    "audio": "audio/p027.mp3",
-   "wordAudio": "audio/p026.mp3"
+   "wordAudio": "audio/p026.mp3",
+   "meaning": "쉿!"
   },
   {
    "group": "ush words",
@@ -95,7 +106,8 @@
    "word": "flush",
    "img": "img/12.webp",
    "audio": "audio/p029.mp3",
-   "wordAudio": "audio/p028.mp3"
+   "wordAudio": "audio/p028.mp3",
+   "meaning": "(변기 등의) 물이 내려가다"
   },
   {
    "group": "unch words",
@@ -103,7 +115,8 @@
    "word": "lunch",
    "img": "img/13.webp",
    "audio": "audio/p034.mp3",
-   "wordAudio": "audio/p033.mp3"
+   "wordAudio": "audio/p033.mp3",
+   "meaning": "점심, 점심 식사"
   },
   {
    "group": "unch words",
@@ -111,7 +124,8 @@
    "word": "bunch",
    "img": "img/14.webp",
    "audio": "audio/p036.mp3",
-   "wordAudio": "audio/p035.mp3"
+   "wordAudio": "audio/p035.mp3",
+   "meaning": "송이, 다발"
   },
   {
    "group": "unch words",
@@ -119,7 +133,8 @@
    "word": "munch",
    "img": "img/15.webp",
    "audio": "audio/p038.mp3",
-   "wordAudio": "audio/p037.mp3"
+   "wordAudio": "audio/p037.mp3",
+   "meaning": "우적우적 먹다, 씹어 먹다"
   },
   {
    "group": "unch words",
@@ -127,7 +142,8 @@
    "word": "punch",
    "img": "img/16.webp",
    "audio": "audio/p040.mp3",
-   "wordAudio": "audio/p039.mp3"
+   "wordAudio": "audio/p039.mp3",
+   "meaning": "주먹으로 치다, 펀치를 날리다"
   },
   {
    "group": "unch words",
@@ -135,7 +151,8 @@
    "word": "crunch",
    "img": "img/17.webp",
    "audio": "audio/p042.mp3",
-   "wordAudio": "audio/p041.mp3"
+   "wordAudio": "audio/p041.mp3",
+   "meaning": "아삭아삭(오도독) 씹어 먹다"
   },
   {
    "group": "unch words",
@@ -143,7 +160,8 @@
    "word": "brunch",
    "img": "img/18.webp",
    "audio": "audio/p044.mp3",
-   "wordAudio": "audio/p043.mp3"
+   "wordAudio": "audio/p043.mp3",
+   "meaning": "브런치 (아침 겸 점심)"
   },
   {
    "group": "ump words",
@@ -151,7 +169,8 @@
    "word": "jump",
    "img": "img/19.webp",
    "audio": "audio/p049.mp3",
-   "wordAudio": "audio/p048.mp3"
+   "wordAudio": "audio/p048.mp3",
+   "meaning": "점프하다, 뛰어오르다"
   },
   {
    "group": "ump words",
@@ -159,7 +178,8 @@
    "word": "hump",
    "img": "img/20.webp",
    "audio": "audio/p051.mp3",
-   "wordAudio": "audio/p050.mp3"
+   "wordAudio": "audio/p050.mp3",
+   "meaning": "(낙타 등의) 혹, 불룩 솟은 곳"
   },
   {
    "group": "ump words",
@@ -167,7 +187,8 @@
    "word": "pump",
    "img": "img/21.webp",
    "audio": "audio/p053.mp3",
-   "wordAudio": "audio/p052.mp3"
+   "wordAudio": "audio/p052.mp3",
+   "meaning": "펌프질하다, 공기를 넣다"
   },
   {
    "group": "ump words",
@@ -175,7 +196,8 @@
    "word": "stump",
    "img": "img/22.webp",
    "audio": "audio/p055.mp3",
-   "wordAudio": "audio/p054.mp3"
+   "wordAudio": "audio/p054.mp3",
+   "meaning": "나무 그루터기"
   },
   {
    "group": "ump words",
@@ -183,7 +205,8 @@
    "word": "dump",
    "img": "img/23.webp",
    "audio": "audio/p057.mp3",
-   "wordAudio": "audio/p056.mp3"
+   "wordAudio": "audio/p056.mp3",
+   "meaning": "덤프 (dump truck: 덤프트럭)"
   },
   {
    "group": "ump words",
@@ -191,7 +214,8 @@
    "word": "grump",
    "img": "img/24.webp",
    "audio": "audio/p059.mp3",
-   "wordAudio": "audio/p058.mp3"
+   "wordAudio": "audio/p058.mp3",
+   "meaning": "심술쟁이"
   },
   {
    "group": "ung words",
@@ -199,7 +223,8 @@
    "word": "hung",
    "img": "img/25.webp",
    "audio": "audio/p064.mp3",
-   "wordAudio": "audio/p063.mp3"
+   "wordAudio": "audio/p063.mp3",
+   "meaning": "널었다 (hang의 과거형)"
   },
   {
    "group": "ung words",
@@ -207,7 +232,8 @@
    "word": "sung",
    "img": "img/26.webp",
    "audio": "audio/p066.mp3",
-   "wordAudio": "audio/p065.mp3"
+   "wordAudio": "audio/p065.mp3",
+   "meaning": "노래했다 (sing의 과거분사)"
   },
   {
    "group": "ung words",
@@ -215,7 +241,8 @@
    "word": "rung",
    "img": "img/27.webp",
    "audio": "audio/p068.mp3",
-   "wordAudio": "audio/p067.mp3"
+   "wordAudio": "audio/p067.mp3",
+   "meaning": "울렸다 (ring의 과거분사)"
   },
   {
    "group": "ung words",
@@ -223,7 +250,8 @@
    "word": "clung",
    "img": "img/28.webp",
    "audio": "audio/p070.mp3",
-   "wordAudio": "audio/p069.mp3"
+   "wordAudio": "audio/p069.mp3",
+   "meaning": "달라붙었다 (cling의 과거형)"
   },
   {
    "group": "ung words",
@@ -231,7 +259,8 @@
    "word": "flung",
    "img": "img/29.webp",
    "audio": "audio/p072.mp3",
-   "wordAudio": "audio/p071.mp3"
+   "wordAudio": "audio/p071.mp3",
+   "meaning": "내던졌다 (fling의 과거형)"
   },
   {
    "group": "ung words",
@@ -239,7 +268,8 @@
    "word": "wrung",
    "img": "img/30.webp",
    "audio": "audio/p074.mp3",
-   "wordAudio": "audio/p073.mp3"
+   "wordAudio": "audio/p073.mp3",
+   "meaning": "(물기를) 짰다 (wring의 과거형)"
   },
   {
    "group": "ust words",
@@ -247,7 +277,8 @@
    "word": "must",
    "img": "img/31.webp",
    "audio": "audio/p079.mp3",
-   "wordAudio": "audio/p078.mp3"
+   "wordAudio": "audio/p078.mp3",
+   "meaning": "~해야 한다"
   },
   {
    "group": "ust words",
@@ -255,7 +286,8 @@
    "word": "dust",
    "img": "img/32.webp",
    "audio": "audio/p081.mp3",
-   "wordAudio": "audio/p080.mp3"
+   "wordAudio": "audio/p080.mp3",
+   "meaning": "먼지"
   },
   {
    "group": "ust words",
@@ -263,7 +295,8 @@
    "word": "just",
    "img": "img/33.webp",
    "audio": "audio/p083.mp3",
-   "wordAudio": "audio/p082.mp3"
+   "wordAudio": "audio/p082.mp3",
+   "meaning": "단지"
   },
   {
    "group": "ust words",
@@ -271,7 +304,8 @@
    "word": "gust",
    "img": "img/34.webp",
    "audio": "audio/p085.mp3",
-   "wordAudio": "audio/p084.mp3"
+   "wordAudio": "audio/p084.mp3",
+   "meaning": "돌풍"
   },
   {
    "group": "ust words",
@@ -279,7 +313,8 @@
    "word": "bust",
    "img": "img/35.webp",
    "audio": "audio/p087.mp3",
-   "wordAudio": "audio/p086.mp3"
+   "wordAudio": "audio/p086.mp3",
+   "meaning": "부수다, 망가뜨리다"
   },
   {
    "group": "ust words",
@@ -287,7 +322,8 @@
    "word": "crust",
    "img": "img/36.webp",
    "audio": "audio/p089.mp3",
-   "wordAudio": "audio/p088.mp3"
+   "wordAudio": "audio/p088.mp3",
+   "meaning": "빵 껍질"
   }
  ]
 }

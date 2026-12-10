@@ -7,7 +7,8 @@
    "word": "rewrite",
    "img": "img/01.webp",
    "audio": "audio/p008.mp3",
-   "wordAudio": "audio/p003.mp3"
+   "wordAudio": "audio/p003.mp3",
+   "meaning": "다시 쓰다, 고쳐 쓰다"
   },
   {
    "group": "re- words",
@@ -15,7 +16,8 @@
    "word": "renew",
    "img": "img/02.webp",
    "audio": "audio/p005.mp3",
-   "wordAudio": "audio/p004.mp3"
+   "wordAudio": "audio/p004.mp3",
+   "meaning": "(도서 대출을) 연장하다, 갱신하다"
   },
   {
    "group": "re- words",
@@ -23,7 +25,8 @@
    "word": "reread",
    "img": "img/03.webp",
    "audio": "audio/p009.mp3",
-   "wordAudio": "audio/p007.mp3"
+   "wordAudio": "audio/p007.mp3",
+   "meaning": "다시 읽다"
   },
   {
    "group": "re- words",
@@ -31,7 +34,8 @@
    "word": "return",
    "img": "img/04.webp",
    "audio": "audio/p006.mp3",
-   "wordAudio": "audio/p010.mp3"
+   "wordAudio": "audio/p010.mp3",
+   "meaning": "반납하다, 돌려주다"
   },
   {
    "group": "re- words",
@@ -39,7 +43,8 @@
    "word": "refill",
    "img": "img/05.webp",
    "audio": "audio/p012.mp3",
-   "wordAudio": "audio/p011.mp3"
+   "wordAudio": "audio/p011.mp3",
+   "meaning": "다시 채우다, 리필하다"
   },
   {
    "group": "re- words",
@@ -47,7 +52,8 @@
    "word": "rehang",
    "img": "img/06.webp",
    "audio": "audio/p014.mp3",
-   "wordAudio": "audio/p013.mp3"
+   "wordAudio": "audio/p013.mp3",
+   "meaning": "다시 걸다, 다시 매달다"
   },
   {
    "group": "mis- words",
@@ -55,7 +61,8 @@
    "word": "mislead",
    "img": "img/07.webp",
    "audio": "audio/p023.mp3",
-   "wordAudio": "audio/p018.mp3"
+   "wordAudio": "audio/p018.mp3",
+   "meaning": "잘못 인도하다, 오해하게 하다"
   },
   {
    "group": "mis- words",
@@ -63,7 +70,8 @@
    "word": "mistreat",
    "img": "img/08.webp",
    "audio": "audio/p020.mp3",
-   "wordAudio": "audio/p019.mp3"
+   "wordAudio": "audio/p019.mp3",
+   "meaning": "학대하다, 함부로 대하다"
   },
   {
    "group": "mis- words",
@@ -71,7 +79,8 @@
    "word": "misplace",
    "img": "img/09.webp",
    "audio": "audio/p024.mp3",
-   "wordAudio": "audio/p022.mp3"
+   "wordAudio": "audio/p022.mp3",
+   "meaning": "제자리에 두지 않다, 분실하다"
   },
   {
    "group": "mis- words",
@@ -79,7 +88,8 @@
    "word": "misspell",
    "img": "img/10.webp",
    "audio": "audio/p021.mp3",
-   "wordAudio": "audio/p025.mp3"
+   "wordAudio": "audio/p025.mp3",
+   "meaning": "철자를 틀리다"
   },
   {
    "group": "mis- words",
@@ -87,7 +97,8 @@
    "word": "mismatch",
    "img": "img/11.webp",
    "audio": "audio/p027.mp3",
-   "wordAudio": "audio/p026.mp3"
+   "wordAudio": "audio/p026.mp3",
+   "meaning": "짝이 맞지 않는 것, 부조화"
   },
   {
    "group": "mis- words",
@@ -95,7 +106,8 @@
    "word": "misuse",
    "img": "img/12.webp",
    "audio": "audio/p029.mp3",
-   "wordAudio": "audio/p028.mp3"
+   "wordAudio": "audio/p028.mp3",
+   "meaning": "오용하다, 잘못 사용하다"
   },
   {
    "group": "un- words",
@@ -103,7 +115,8 @@
    "word": "unwind",
    "img": "img/13.webp",
    "audio": "audio/p034.mp3",
-   "wordAudio": "audio/p033.mp3"
+   "wordAudio": "audio/p033.mp3",
+   "meaning": "(감긴 것을) 풀다"
   },
   {
    "group": "un- words",
@@ -111,7 +124,8 @@
    "word": "unclean",
    "img": "img/14.webp",
    "audio": "audio/p036.mp3",
-   "wordAudio": "audio/p035.mp3"
+   "wordAudio": "audio/p035.mp3",
+   "meaning": "깨끗하지 않은, 더러운"
   },
   {
    "group": "un- words",
@@ -119,7 +133,8 @@
    "word": "unlock",
    "img": "img/15.webp",
    "audio": "audio/p038.mp3",
-   "wordAudio": "audio/p037.mp3"
+   "wordAudio": "audio/p037.mp3",
+   "meaning": "자물쇠를 열다, 잠금을 풀다"
   },
   {
    "group": "un- words",
@@ -127,7 +142,8 @@
    "word": "unwrap",
    "img": "img/16.webp",
    "audio": "audio/p040.mp3",
-   "wordAudio": "audio/p039.mp3"
+   "wordAudio": "audio/p039.mp3",
+   "meaning": "포장을 풀다, 뜯다"
   },
   {
    "group": "un- words",
@@ -135,7 +151,8 @@
    "word": "unpack",
    "img": "img/17.webp",
    "audio": "audio/p042.mp3",
-   "wordAudio": "audio/p041.mp3"
+   "wordAudio": "audio/p041.mp3",
+   "meaning": "짐을 풀다"
   },
   {
    "group": "un- words",
@@ -143,7 +160,8 @@
    "word": "unkind",
    "img": "img/18.webp",
    "audio": "audio/p044.mp3",
-   "wordAudio": "audio/p043.mp3"
+   "wordAudio": "audio/p043.mp3",
+   "meaning": "불친절한, 매정한"
   },
   {
    "group": "-ful words",
@@ -151,7 +169,8 @@
    "word": "useful",
    "img": "img/19.webp",
    "audio": "audio/p049.mp3",
-   "wordAudio": "audio/p048.mp3"
+   "wordAudio": "audio/p048.mp3",
+   "meaning": "유용한"
   },
   {
    "group": "-ful words",
@@ -159,7 +178,8 @@
    "word": "careful",
    "img": "img/20.webp",
    "audio": "audio/p051.mp3",
-   "wordAudio": "audio/p050.mp3"
+   "wordAudio": "audio/p050.mp3",
+   "meaning": "조심하는, 주의하는"
   },
   {
    "group": "-ful words",
@@ -167,7 +187,8 @@
    "word": "graceful",
    "img": "img/21.webp",
    "audio": "audio/p053.mp3",
-   "wordAudio": "audio/p052.mp3"
+   "wordAudio": "audio/p052.mp3",
+   "meaning": "우아한, 품위 있는"
   },
   {
    "group": "-ful words",
@@ -175,7 +196,8 @@
    "word": "cheerful",
    "img": "img/22.webp",
    "audio": "audio/p055.mp3",
-   "wordAudio": "audio/p054.mp3"
+   "wordAudio": "audio/p054.mp3",
+   "meaning": "쾌활한"
   },
   {
    "group": "-ful words",
@@ -183,7 +205,8 @@
    "word": "armful",
    "img": "img/23.webp",
    "audio": "audio/p057.mp3",
-   "wordAudio": "audio/p056.mp3"
+   "wordAudio": "audio/p056.mp3",
+   "meaning": "한 아름 (두 팔로 가득 안을 분량)"
   },
   {
    "group": "-ful words",
@@ -191,7 +214,8 @@
    "word": "playful",
    "img": "img/24.webp",
    "audio": "audio/p059.mp3",
-   "wordAudio": "audio/p058.mp3"
+   "wordAudio": "audio/p058.mp3",
+   "meaning": "장난기 많은, 놀기 좋아하는"
   },
   {
    "group": "-ly words",
@@ -199,7 +223,8 @@
    "word": "slowly",
    "img": "img/25.webp",
    "audio": "audio/p064.mp3",
-   "wordAudio": "audio/p063.mp3"
+   "wordAudio": "audio/p063.mp3",
+   "meaning": "느리게, 천천히"
   },
   {
    "group": "-ly words",
@@ -207,7 +232,8 @@
    "word": "safely",
    "img": "img/26.webp",
    "audio": "audio/p066.mp3",
-   "wordAudio": "audio/p065.mp3"
+   "wordAudio": "audio/p065.mp3",
+   "meaning": "안전하게"
   },
   {
    "group": "-ly words",
@@ -215,7 +241,8 @@
    "word": "badly",
    "img": "img/27.webp",
    "audio": "audio/p068.mp3",
-   "wordAudio": "audio/p067.mp3"
+   "wordAudio": "audio/p067.mp3",
+   "meaning": "서툴게"
   },
   {
    "group": "-ly words",
@@ -223,7 +250,8 @@
    "word": "gladly",
    "img": "img/28.webp",
    "audio": "audio/p070.mp3",
-   "wordAudio": "audio/p069.mp3"
+   "wordAudio": "audio/p069.mp3",
+   "meaning": "기꺼이"
   },
   {
    "group": "-ly words",
@@ -231,7 +259,8 @@
    "word": "loudly",
    "img": "img/29.webp",
    "audio": "audio/p072.mp3",
-   "wordAudio": "audio/p071.mp3"
+   "wordAudio": "audio/p071.mp3",
+   "meaning": "시끄럽게"
   },
   {
    "group": "-ly words",
@@ -239,7 +268,8 @@
    "word": "proudly",
    "img": "img/30.webp",
    "audio": "audio/p074.mp3",
-   "wordAudio": "audio/p073.mp3"
+   "wordAudio": "audio/p073.mp3",
+   "meaning": "자랑스럽게"
   },
   {
    "group": "-est words",
@@ -247,7 +277,8 @@
    "word": "hottest",
    "img": "img/31.webp",
    "audio": "audio/p079.mp3",
-   "wordAudio": "audio/p078.mp3"
+   "wordAudio": "audio/p078.mp3",
+   "meaning": "가장 더운 (hot의 최상급)"
   },
   {
    "group": "-est words",
@@ -255,7 +286,8 @@
    "word": "biggest",
    "img": "img/32.webp",
    "audio": "audio/p081.mp3",
-   "wordAudio": "audio/p080.mp3"
+   "wordAudio": "audio/p080.mp3",
+   "meaning": "가장 큰 (big의 최상급)"
   },
   {
    "group": "-est words",
@@ -263,7 +295,8 @@
    "word": "smallest",
    "img": "img/33.webp",
    "audio": "audio/p083.mp3",
-   "wordAudio": "audio/p082.mp3"
+   "wordAudio": "audio/p082.mp3",
+   "meaning": "가장 작은 (small의 최상급)"
   },
   {
    "group": "-est words",
@@ -271,7 +304,8 @@
    "word": "cleanest",
    "img": "img/34.webp",
    "audio": "audio/p085.mp3",
-   "wordAudio": "audio/p084.mp3"
+   "wordAudio": "audio/p084.mp3",
+   "meaning": "가장 깨끗한 (clean의 최상급)"
   },
   {
    "group": "-est words",
@@ -279,7 +313,8 @@
    "word": "coldest",
    "img": "img/35.webp",
    "audio": "audio/p087.mp3",
-   "wordAudio": "audio/p086.mp3"
+   "wordAudio": "audio/p086.mp3",
+   "meaning": "가장 추운 (cold의 최상급)"
   },
   {
    "group": "-est words",
@@ -287,7 +322,8 @@
    "word": "cheapest",
    "img": "img/36.webp",
    "audio": "audio/p089.mp3",
-   "wordAudio": "audio/p088.mp3"
+   "wordAudio": "audio/p088.mp3",
+   "meaning": "가장 싼 (cheap의 최상급)"
   }
  ]
 }

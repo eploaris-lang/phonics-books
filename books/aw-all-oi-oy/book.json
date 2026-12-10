@@ -7,7 +7,8 @@
    "word": "call",
    "img": "img/01.webp",
    "audio": "audio/p004.mp3",
-   "wordAudio": "audio/p003.mp3"
+   "wordAudio": "audio/p003.mp3",
+   "meaning": "부르다, 외치다 (call for help: 도움을 요청하다)"
   },
   {
    "group": "all words",
@@ -15,7 +16,8 @@
    "word": "ball",
    "img": "img/02.webp",
    "audio": "audio/p006.mp3",
-   "wordAudio": "audio/p005.mp3"
+   "wordAudio": "audio/p005.mp3",
+   "meaning": "공"
   },
   {
    "group": "all words",
@@ -23,7 +25,8 @@
    "word": "tall",
    "img": "img/03.webp",
    "audio": "audio/p008.mp3",
-   "wordAudio": "audio/p007.mp3"
+   "wordAudio": "audio/p007.mp3",
+   "meaning": "키가 큰, 높이가 높은"
   },
   {
    "group": "all words",
@@ -31,7 +34,8 @@
    "word": "small",
    "img": "img/04.webp",
    "audio": "audio/p010.mp3",
-   "wordAudio": "audio/p009.mp3"
+   "wordAudio": "audio/p009.mp3",
+   "meaning": "작은"
   },
   {
    "group": "all words",
@@ -39,7 +43,8 @@
    "word": "wall",
    "img": "img/05.webp",
    "audio": "audio/p012.mp3",
-   "wordAudio": "audio/p011.mp3"
+   "wordAudio": "audio/p011.mp3",
+   "meaning": "벽, 담"
   },
   {
    "group": "all words",
@@ -47,7 +52,8 @@
    "word": "fall",
    "img": "img/06.webp",
    "audio": "audio/p014.mp3",
-   "wordAudio": "audio/p013.mp3"
+   "wordAudio": "audio/p013.mp3",
+   "meaning": "넘어지다, 떨어지다"
   },
   {
    "group": "aw words",
@@ -55,7 +61,8 @@
    "word": "claw",
    "img": "img/07.webp",
    "audio": "audio/p019.mp3",
-   "wordAudio": "audio/p018.mp3"
+   "wordAudio": "audio/p018.mp3",
+   "meaning": "발톱 (동물의 날카로운 발톱)"
   },
   {
    "group": "aw words",
@@ -63,7 +70,8 @@
    "word": "lawn",
    "img": "img/08.webp",
    "audio": "audio/p021.mp3",
-   "wordAudio": "audio/p020.mp3"
+   "wordAudio": "audio/p020.mp3",
+   "meaning": "잔디"
   },
   {
    "group": "aw words",
@@ -71,7 +79,8 @@
    "word": "saw",
    "img": "img/09.webp",
    "audio": "audio/p023.mp3",
-   "wordAudio": "audio/p022.mp3"
+   "wordAudio": "audio/p022.mp3",
+   "meaning": "톱"
   },
   {
    "group": "aw words",
@@ -79,7 +88,8 @@
    "word": "yawn",
    "img": "img/10.webp",
    "audio": "audio/p025.mp3",
-   "wordAudio": "audio/p024.mp3"
+   "wordAudio": "audio/p024.mp3",
+   "meaning": "하품"
   },
   {
    "group": "aw words",
@@ -87,7 +97,8 @@
    "word": "draw",
    "img": "img/11.webp",
    "audio": "audio/p027.mp3",
-   "wordAudio": "audio/p026.mp3"
+   "wordAudio": "audio/p026.mp3",
+   "meaning": "그리다"
   },
   {
    "group": "aw words",
@@ -95,7 +106,8 @@
    "word": "straw",
    "img": "img/12.webp",
    "audio": "audio/p029.mp3",
-   "wordAudio": "audio/p028.mp3"
+   "wordAudio": "audio/p028.mp3",
+   "meaning": "짚, 지푸라기"
   },
   {
    "group": "ue & ui words",
@@ -103,7 +115,8 @@
    "word": "juice",
    "img": "img/13.webp",
    "audio": "audio/p034.mp3",
-   "wordAudio": "audio/p033.mp3"
+   "wordAudio": "audio/p033.mp3",
+   "meaning": "주스"
   },
   {
    "group": "ue & ui words",
@@ -111,7 +124,8 @@
    "word": "glue",
    "img": "img/14.webp",
    "audio": "audio/p036.mp3",
-   "wordAudio": "audio/p035.mp3"
+   "wordAudio": "audio/p035.mp3",
+   "meaning": "접착제"
   },
   {
    "group": "ue & ui words",
@@ -119,7 +133,8 @@
    "word": "suit",
    "img": "img/15.webp",
    "audio": "audio/p038.mp3",
-   "wordAudio": "audio/p037.mp3"
+   "wordAudio": "audio/p037.mp3",
+   "meaning": "정장"
   },
   {
    "group": "ue & ui words",
@@ -127,7 +142,8 @@
    "word": "blue",
    "img": "img/16.webp",
    "audio": "audio/p040.mp3",
-   "wordAudio": "audio/p039.mp3"
+   "wordAudio": "audio/p039.mp3",
+   "meaning": "파란"
   },
   {
    "group": "ue & ui words",
@@ -135,7 +151,8 @@
    "word": "clue",
    "img": "img/17.webp",
    "audio": "audio/p042.mp3",
-   "wordAudio": "audio/p041.mp3"
+   "wordAudio": "audio/p041.mp3",
+   "meaning": "단서"
   },
   {
    "group": "ue & ui words",
@@ -143,7 +160,8 @@
    "word": "fruit",
    "img": "img/18.webp",
    "audio": "audio/p044.mp3",
-   "wordAudio": "audio/p043.mp3"
+   "wordAudio": "audio/p043.mp3",
+   "meaning": "과일"
   },
   {
    "group": "ew words",
@@ -151,7 +169,8 @@
    "word": "new",
    "img": "img/19.webp",
    "audio": "audio/p049.mp3",
-   "wordAudio": "audio/p048.mp3"
+   "wordAudio": "audio/p048.mp3",
+   "meaning": "새로운 (new year: 새해)"
   },
   {
    "group": "ew words",
@@ -159,7 +178,8 @@
    "word": "stew",
    "img": "img/20.webp",
    "audio": "audio/p051.mp3",
-   "wordAudio": "audio/p050.mp3"
+   "wordAudio": "audio/p050.mp3",
+   "meaning": "스튜"
   },
   {
    "group": "ew words",
@@ -167,7 +187,8 @@
    "word": "chew",
    "img": "img/21.webp",
    "audio": "audio/p053.mp3",
-   "wordAudio": "audio/p052.mp3"
+   "wordAudio": "audio/p052.mp3",
+   "meaning": "씹다, 물어뜯다"
   },
   {
    "group": "ew words",
@@ -175,7 +196,8 @@
    "word": "flew",
    "img": "img/22.webp",
    "audio": "audio/p055.mp3",
-   "wordAudio": "audio/p054.mp3"
+   "wordAudio": "audio/p054.mp3",
+   "meaning": "조종했다"
   },
   {
    "group": "ew words",
@@ -183,7 +205,8 @@
    "word": "grew",
    "img": "img/23.webp",
    "audio": "audio/p057.mp3",
-   "wordAudio": "audio/p056.mp3"
+   "wordAudio": "audio/p056.mp3",
+   "meaning": "자랐다, 성장했다 (grow의 과거형)"
   },
   {
    "group": "ew words",
@@ -191,7 +214,8 @@
    "word": "drew",
    "img": "img/24.webp",
    "audio": "audio/p059.mp3",
-   "wordAudio": "audio/p058.mp3"
+   "wordAudio": "audio/p058.mp3",
+   "meaning": "그렸다 (draw의 과거형)"
   },
   {
    "group": "ou words",
@@ -199,7 +223,8 @@
    "word": "shout",
    "img": "img/25.webp",
    "audio": "audio/p064.mp3",
-   "wordAudio": "audio/p063.mp3"
+   "wordAudio": "audio/p063.mp3",
+   "meaning": "소리치다, 고함치다"
   },
   {
    "group": "ou words",
@@ -207,7 +232,8 @@
    "word": "house",
    "img": "img/26.webp",
    "audio": "audio/p066.mp3",
-   "wordAudio": "audio/p065.mp3"
+   "wordAudio": "audio/p065.mp3",
+   "meaning": "집, 주택"
   },
   {
    "group": "ou words",
@@ -215,7 +241,8 @@
    "word": "loud",
    "img": "img/27.webp",
    "audio": "audio/p068.mp3",
-   "wordAudio": "audio/p067.mp3"
+   "wordAudio": "audio/p067.mp3",
+   "meaning": "(소리가) 큰, 시끄러운"
   },
   {
    "group": "ou words",
@@ -223,7 +250,8 @@
    "word": "mouth",
    "img": "img/28.webp",
    "audio": "audio/p070.mp3",
-   "wordAudio": "audio/p069.mp3"
+   "wordAudio": "audio/p069.mp3",
+   "meaning": "입"
   },
   {
    "group": "ou words",
@@ -231,7 +259,8 @@
    "word": "proud",
    "img": "img/29.webp",
    "audio": "audio/p072.mp3",
-   "wordAudio": "audio/p071.mp3"
+   "wordAudio": "audio/p071.mp3",
+   "meaning": "자랑스러워하는, 뿌듯한 (be proud of: ~을 자랑스러워하다)"
   },
   {
    "group": "ou words",
@@ -239,7 +268,8 @@
    "word": "cloud",
    "img": "img/30.webp",
    "audio": "audio/p074.mp3",
-   "wordAudio": "audio/p073.mp3"
+   "wordAudio": "audio/p073.mp3",
+   "meaning": "구름"
   },
   {
    "group": "ow words",
@@ -247,7 +277,8 @@
    "word": "wow",
    "img": "img/31.webp",
    "audio": "audio/p079.mp3",
-   "wordAudio": "audio/p078.mp3"
+   "wordAudio": "audio/p078.mp3",
+   "meaning": "와!"
   },
   {
    "group": "ow words",
@@ -255,7 +286,8 @@
    "word": "how",
    "img": "img/32.webp",
    "audio": "audio/p081.mp3",
-   "wordAudio": "audio/p080.mp3"
+   "wordAudio": "audio/p080.mp3",
+   "meaning": "어떻게"
   },
   {
    "group": "ow words",
@@ -263,7 +295,8 @@
    "word": "clown",
    "img": "img/33.webp",
    "audio": "audio/p083.mp3",
-   "wordAudio": "audio/p082.mp3"
+   "wordAudio": "audio/p082.mp3",
+   "meaning": "광대"
   },
   {
    "group": "ow words",
@@ -271,7 +304,8 @@
    "word": "crown",
    "img": "img/34.webp",
    "audio": "audio/p085.mp3",
-   "wordAudio": "audio/p084.mp3"
+   "wordAudio": "audio/p084.mp3",
+   "meaning": "왕관"
   },
   {
    "group": "ow words",
@@ -279,7 +313,8 @@
    "word": "down",
    "img": "img/35.webp",
    "audio": "audio/p087.mp3",
-   "wordAudio": "audio/p086.mp3"
+   "wordAudio": "audio/p086.mp3",
+   "meaning": "아래로"
   },
   {
    "group": "ow words",
@@ -287,7 +322,8 @@
    "word": "gown",
    "img": "img/36.webp",
    "audio": "audio/p089.mp3",
-   "wordAudio": "audio/p088.mp3"
+   "wordAudio": "audio/p088.mp3",
+   "meaning": "드레스, 가운 (긴 드레스)"
   },
   {
    "group": "oi & oy words",
@@ -295,7 +331,8 @@
    "word": "coin",
    "img": "img/37.webp",
    "audio": "audio/p094.mp3",
-   "wordAudio": "audio/p093.mp3"
+   "wordAudio": "audio/p093.mp3",
+   "meaning": "동전"
   },
   {
    "group": "oi & oy words",
@@ -303,7 +340,8 @@
    "word": "boy",
    "img": "img/38.webp",
    "audio": "audio/p096.mp3",
-   "wordAudio": "audio/p095.mp3"
+   "wordAudio": "audio/p095.mp3",
+   "meaning": "소년"
   },
   {
    "group": "oi & oy words",
@@ -311,7 +349,8 @@
    "word": "oil",
    "img": "img/39.webp",
    "audio": "audio/p098.mp3",
-   "wordAudio": "audio/p097.mp3"
+   "wordAudio": "audio/p097.mp3",
+   "meaning": "기름"
   },
   {
    "group": "oi & oy words",
@@ -319,7 +358,8 @@
    "word": "toy",
    "img": "img/40.webp",
    "audio": "audio/p100.mp3",
-   "wordAudio": "audio/p099.mp3"
+   "wordAudio": "audio/p099.mp3",
+   "meaning": "장난감"
   },
   {
    "group": "oi & oy words",
@@ -327,7 +367,8 @@
    "word": "soil",
    "img": "img/41.webp",
    "audio": "audio/p102.mp3",
-   "wordAudio": "audio/p101.mp3"
+   "wordAudio": "audio/p101.mp3",
+   "meaning": "흙, 토양"
   },
   {
    "group": "oi & oy words",
@@ -335,7 +376,8 @@
    "word": "voice",
    "img": "img/42.webp",
    "audio": "audio/p104.mp3",
-   "wordAudio": "audio/p103.mp3"
+   "wordAudio": "audio/p103.mp3",
+   "meaning": "목소리"
   },
   {
    "group": "dge words",
@@ -343,7 +385,8 @@
    "word": "fudge",
    "img": "img/43.webp",
    "audio": "audio/p109.mp3",
-   "wordAudio": "audio/p108.mp3"
+   "wordAudio": "audio/p108.mp3",
+   "meaning": "퍼지 (초콜릿·버터 등으로 만든 부드러운 사탕)"
   },
   {
    "group": "dge words",
@@ -351,7 +394,8 @@
    "word": "judge",
    "img": "img/44.webp",
    "audio": "audio/p111.mp3",
-   "wordAudio": "audio/p110.mp3"
+   "wordAudio": "audio/p110.mp3",
+   "meaning": "판사"
   },
   {
    "group": "dge words",
@@ -359,7 +403,8 @@
    "word": "hedge",
    "img": "img/45.webp",
    "audio": "audio/p113.mp3",
-   "wordAudio": "audio/p112.mp3"
+   "wordAudio": "audio/p112.mp3",
+   "meaning": "산울타리"
   },
   {
    "group": "dge words",
@@ -367,7 +412,8 @@
    "word": "bridge",
    "img": "img/46.webp",
    "audio": "audio/p115.mp3",
-   "wordAudio": "audio/p114.mp3"
+   "wordAudio": "audio/p114.mp3",
+   "meaning": "다리"
   },
   {
    "group": "dge words",
@@ -375,7 +421,8 @@
    "word": "budge",
    "img": "img/47.webp",
    "audio": "audio/p117.mp3",
-   "wordAudio": "audio/p116.mp3"
+   "wordAudio": "audio/p116.mp3",
+   "meaning": "꿈쩍하다, 조금 움직이다"
   },
   {
    "group": "dge words",
@@ -383,7 +430,8 @@
    "word": "smudge",
    "img": "img/48.webp",
    "audio": "audio/p119.mp3",
-   "wordAudio": "audio/p118.mp3"
+   "wordAudio": "audio/p118.mp3",
+   "meaning": "얼룩"
   }
  ]
 }

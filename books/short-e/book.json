@@ -7,7 +7,8 @@
    "word": "bed",
    "img": "img/01.webp",
    "audio": "audio/p004.mp3",
-   "wordAudio": "audio/p003.mp3"
+   "wordAudio": "audio/p003.mp3",
+   "meaning": "침대"
   },
   {
    "group": "-ed family",
@@ -15,7 +16,8 @@
    "word": "red",
    "img": "img/02.webp",
    "audio": "audio/p006.mp3",
-   "wordAudio": "audio/p005.mp3"
+   "wordAudio": "audio/p005.mp3",
+   "meaning": "빨간"
   },
   {
    "group": "-ed family",
@@ -23,7 +25,8 @@
    "word": "fed",
    "img": "img/03.webp",
    "audio": "audio/p008.mp3",
-   "wordAudio": "audio/p007.mp3"
+   "wordAudio": "audio/p007.mp3",
+   "meaning": "먹이를 주었다"
   },
   {
    "group": "-ed family",
@@ -31,7 +34,8 @@
    "word": "Ted",
    "img": "img/04.webp",
    "audio": "audio/p010.mp3",
-   "wordAudio": "audio/p009.mp3"
+   "wordAudio": "audio/p009.mp3",
+   "meaning": "테드"
   },
   {
    "group": "-ed family",
@@ -39,7 +43,8 @@
    "word": "shed",
    "img": "img/05.webp",
    "audio": "audio/p012.mp3",
-   "wordAudio": "audio/p011.mp3"
+   "wordAudio": "audio/p011.mp3",
+   "meaning": "헛간"
   },
   {
    "group": "-ed family",
@@ -47,7 +52,8 @@
    "word": "sled",
    "img": "img/06.webp",
    "audio": "audio/p014.mp3",
-   "wordAudio": "audio/p013.mp3"
+   "wordAudio": "audio/p013.mp3",
+   "meaning": "썰매를 타다"
   },
   {
    "group": "-ell family",
@@ -55,7 +61,8 @@
    "word": "bell",
    "img": "img/07.webp",
    "audio": "audio/p019.mp3",
-   "wordAudio": "audio/p018.mp3"
+   "wordAudio": "audio/p018.mp3",
+   "meaning": "종, 벨"
   },
   {
    "group": "-ell family",
@@ -63,7 +70,8 @@
    "word": "well",
    "img": "img/08.webp",
    "audio": "audio/p021.mp3",
-   "wordAudio": "audio/p020.mp3"
+   "wordAudio": "audio/p020.mp3",
+   "meaning": "우물"
   },
   {
    "group": "-ell family",
@@ -71,7 +79,8 @@
    "word": "fell",
    "img": "img/09.webp",
    "audio": "audio/p023.mp3",
-   "wordAudio": "audio/p022.mp3"
+   "wordAudio": "audio/p022.mp3",
+   "meaning": "넘어졌다, 떨어졌다"
   },
   {
    "group": "-ell family",
@@ -79,7 +88,8 @@
    "word": "sell",
    "img": "img/10.webp",
    "audio": "audio/p025.mp3",
-   "wordAudio": "audio/p024.mp3"
+   "wordAudio": "audio/p024.mp3",
+   "meaning": "팔다, 판매하다"
   },
   {
    "group": "-ell family",
@@ -87,7 +97,8 @@
    "word": "shell",
    "img": "img/11.webp",
    "audio": "audio/p027.mp3",
-   "wordAudio": "audio/p026.mp3"
+   "wordAudio": "audio/p026.mp3",
+   "meaning": "조개껍데기, 껍질"
   },
   {
    "group": "-ell family",
@@ -95,7 +106,8 @@
    "word": "smell",
    "img": "img/12.webp",
    "audio": "audio/p029.mp3",
-   "wordAudio": "audio/p028.mp3"
+   "wordAudio": "audio/p028.mp3",
+   "meaning": "냄새"
   },
   {
    "group": "-en family",
@@ -103,7 +115,8 @@
    "word": "hen",
    "img": "img/13.webp",
    "audio": "audio/p034.mp3",
-   "wordAudio": "audio/p033.mp3"
+   "wordAudio": "audio/p033.mp3",
+   "meaning": "암탉"
   },
   {
    "group": "-en family",
@@ -111,7 +124,8 @@
    "word": "men",
    "img": "img/14.webp",
    "audio": "audio/p036.mp3",
-   "wordAudio": "audio/p035.mp3"
+   "wordAudio": "audio/p035.mp3",
+   "meaning": "남자들"
   },
   {
    "group": "-en family",
@@ -119,7 +133,8 @@
    "word": "pen",
    "img": "img/15.webp",
    "audio": "audio/p038.mp3",
-   "wordAudio": "audio/p037.mp3"
+   "wordAudio": "audio/p037.mp3",
+   "meaning": "펜, 볼펜"
   },
   {
    "group": "-en family",
@@ -127,7 +142,8 @@
    "word": "ten",
    "img": "img/16.webp",
    "audio": "audio/p040.mp3",
-   "wordAudio": "audio/p039.mp3"
+   "wordAudio": "audio/p039.mp3",
+   "meaning": "숫자 10"
   },
   {
    "group": "-en family",
@@ -135,7 +151,8 @@
    "word": "Ben",
    "img": "img/17.webp",
    "audio": "audio/p042.mp3",
-   "wordAudio": "audio/p041.mp3"
+   "wordAudio": "audio/p041.mp3",
+   "meaning": "벤"
   },
   {
    "group": "-en family",
@@ -143,7 +160,8 @@
    "word": "wren",
    "img": "img/18.webp",
    "audio": "audio/p044.mp3",
-   "wordAudio": "audio/p043.mp3"
+   "wordAudio": "audio/p043.mp3",
+   "meaning": "굴뚝새"
   },
   {
    "group": "-et family",
@@ -151,7 +169,8 @@
    "word": "vet",
    "img": "img/19.webp",
    "audio": "audio/p049.mp3",
-   "wordAudio": "audio/p048.mp3"
+   "wordAudio": "audio/p048.mp3",
+   "meaning": "수의사"
   },
   {
    "group": "-et family",
@@ -159,7 +178,8 @@
    "word": "wet",
    "img": "img/20.webp",
    "audio": "audio/p051.mp3",
-   "wordAudio": "audio/p050.mp3"
+   "wordAudio": "audio/p050.mp3",
+   "meaning": "젖은, 물에 젖은"
   },
   {
    "group": "-et family",
@@ -167,7 +187,8 @@
    "word": "jet",
    "img": "img/21.webp",
    "audio": "audio/p053.mp3",
-   "wordAudio": "audio/p052.mp3"
+   "wordAudio": "audio/p052.mp3",
+   "meaning": "제트기"
   },
   {
    "group": "-et family",
@@ -175,7 +196,8 @@
    "word": "net",
    "img": "img/22.webp",
    "audio": "audio/p055.mp3",
-   "wordAudio": "audio/p054.mp3"
+   "wordAudio": "audio/p054.mp3",
+   "meaning": "그물"
   },
   {
    "group": "-et family",
@@ -183,7 +205,8 @@
    "word": "pet",
    "img": "img/23.webp",
    "audio": "audio/p057.mp3",
-   "wordAudio": "audio/p056.mp3"
+   "wordAudio": "audio/p056.mp3",
+   "meaning": "애완동물"
   },
   {
    "group": "-et family",
@@ -191,7 +214,8 @@
    "word": "get",
    "img": "img/24.webp",
    "audio": "audio/p059.mp3",
-   "wordAudio": "audio/p058.mp3"
+   "wordAudio": "audio/p058.mp3",
+   "meaning": "얻다, 갖다, 잡다"
   },
   {
    "group": "-eck family",
@@ -199,7 +223,8 @@
    "word": "peck",
    "img": "img/25.webp",
    "audio": "audio/p064.mp3",
-   "wordAudio": "audio/p063.mp3"
+   "wordAudio": "audio/p063.mp3",
+   "meaning": "(부리로) 쪼다"
   },
   {
    "group": "-eck family",
@@ -207,7 +232,8 @@
    "word": "deck",
    "img": "img/26.webp",
    "audio": "audio/p066.mp3",
-   "wordAudio": "audio/p065.mp3"
+   "wordAudio": "audio/p065.mp3",
+   "meaning": "갑판"
   },
   {
    "group": "-eck family",
@@ -215,7 +241,8 @@
    "word": "neck",
    "img": "img/27.webp",
    "audio": "audio/p068.mp3",
-   "wordAudio": "audio/p067.mp3"
+   "wordAudio": "audio/p067.mp3",
+   "meaning": "목"
   },
   {
    "group": "-eck family",
@@ -223,7 +250,8 @@
    "word": "speck",
    "img": "img/28.webp",
    "audio": "audio/p070.mp3",
-   "wordAudio": "audio/p069.mp3"
+   "wordAudio": "audio/p069.mp3",
+   "meaning": "티끌"
   },
   {
    "group": "-eck family",
@@ -231,7 +259,8 @@
    "word": "check",
    "img": "img/29.webp",
    "audio": "audio/p072.mp3",
-   "wordAudio": "audio/p071.mp3"
+   "wordAudio": "audio/p071.mp3",
+   "meaning": "점검"
   },
   {
    "group": "-eck family",
@@ -239,7 +268,8 @@
    "word": "wreck",
    "img": "img/30.webp",
    "audio": "audio/p074.mp3",
-   "wordAudio": "audio/p073.mp3"
+   "wordAudio": "audio/p073.mp3",
+   "meaning": "난파"
   }
  ]
 }

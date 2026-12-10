@@ -106,7 +106,14 @@
     pageIndicator.textContent = `${currentPage + 1} / ${pagesData.length}`;
     famBadge.textContent = item.group || '';
     let html = esc(item.text);
-    if (item.word) html = html.replace(new RegExp(`\\b(${item.word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})\\b`, 'i'), '<span class="highlight-word" id="hw">$1</span>');
+    if (item.word) {
+      const w = item.word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const exact = new RegExp(`\\b(${w})\\b`, 'i');
+      // 정확히 없으면 변형(skid → skidded)까지 강조
+      html = exact.test(html) ? html.replace(exact, '<span class="highlight-word" id="hw">$1</span>')
+                              : html.replace(new RegExp(`\\b(${w}\\w*)`, 'i'), '<span class="highlight-word" id="hw">$1</span>');
+    }
+    $('meaning').innerHTML = item.meaning ? `<b>${esc(item.word || '')}</b>${esc(item.meaning)}` : '';
     sentenceTextEl.innerHTML = html;
     // 한 줄에 맞추되(최소 32px), 안 되면 두 줄로 줄바꿈하고 두 줄 안에 들어올 때까지 줄임
     const el = sentenceTextEl;

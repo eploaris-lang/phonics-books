@@ -20,7 +20,7 @@
       const key = p.word.toLowerCase();
       if (seen.has(key)) continue;
       seen.add(key);
-      words.push({ word: p.word, group: p.group || '', img: base + p.img, audio: base + p.wordAudio });
+      words.push({ word: p.word, meaning: p.meaning || '', group: p.group || '', img: base + p.img, audio: base + p.wordAudio });
     }
     if (!words.length) throw new Error('no words');
   } catch (e) {
@@ -132,6 +132,7 @@
     $('count').textContent = `${i + 1} / ${list.length}`;
     $('group').textContent = w.group;
     $('word').textContent = w.word;
+    $('mean').textContent = w.meaning || '';
     $('img').src = w.img; $('img').alt = w.word;
     if (list[i + 1]) { getBuffer(list[i + 1].audio).catch(() => {}); new Image().src = list[i + 1].img; }
   }

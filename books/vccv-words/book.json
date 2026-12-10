@@ -7,7 +7,8 @@
    "word": "cactus",
    "img": "img/01.webp",
    "audio": "audio/p004.mp3",
-   "wordAudio": "audio/p003.mp3"
+   "wordAudio": "audio/p003.mp3",
+   "meaning": "선인장"
   },
   {
    "group": "vccv words 1",
@@ -15,7 +16,8 @@
    "word": "chapter",
    "img": "img/02.webp",
    "audio": "audio/p006.mp3",
-   "wordAudio": "audio/p005.mp3"
+   "wordAudio": "audio/p005.mp3",
+   "meaning": "챕터 (책의 한 단원)"
   },
   {
    "group": "vccv words 1",
@@ -23,7 +25,8 @@
    "word": "window",
    "img": "img/03.webp",
    "audio": "audio/p008.mp3",
-   "wordAudio": "audio/p007.mp3"
+   "wordAudio": "audio/p007.mp3",
+   "meaning": "창문"
   },
   {
    "group": "vccv words 1",
@@ -31,7 +34,8 @@
    "word": "plastic",
    "img": "img/04.webp",
    "audio": "audio/p010.mp3",
-   "wordAudio": "audio/p009.mp3"
+   "wordAudio": "audio/p009.mp3",
+   "meaning": "플라스틱"
   },
   {
    "group": "vccv words 1",
@@ -39,7 +43,8 @@
    "word": "reptile",
    "img": "img/05.webp",
    "audio": "audio/p012.mp3",
-   "wordAudio": "audio/p011.mp3"
+   "wordAudio": "audio/p011.mp3",
+   "meaning": "파충류"
   },
   {
    "group": "vccv words 1",
@@ -47,7 +52,8 @@
    "word": "basket",
    "img": "img/06.webp",
    "audio": "audio/p014.mp3",
-   "wordAudio": "audio/p013.mp3"
+   "wordAudio": "audio/p013.mp3",
+   "meaning": "바구니"
   },
   {
    "group": "vccv words 2",
@@ -55,7 +61,8 @@
    "word": "winter",
    "img": "img/07.webp",
    "audio": "audio/p019.mp3",
-   "wordAudio": "audio/p018.mp3"
+   "wordAudio": "audio/p018.mp3",
+   "meaning": "겨울"
   },
   {
    "group": "vccv words 2",
@@ -63,7 +70,8 @@
    "word": "dentist",
    "img": "img/08.webp",
    "audio": "audio/p021.mp3",
-   "wordAudio": "audio/p020.mp3"
+   "wordAudio": "audio/p020.mp3",
+   "meaning": "치과의사"
   },
   {
    "group": "vccv words 2",
@@ -71,7 +79,8 @@
    "word": "temper",
    "img": "img/09.webp",
    "audio": "audio/p023.mp3",
-   "wordAudio": "audio/p022.mp3"
+   "wordAudio": "audio/p022.mp3",
+   "meaning": "성미"
   },
   {
    "group": "vccv words 2",
@@ -79,7 +88,8 @@
    "word": "costume",
    "img": "img/10.webp",
    "audio": "audio/p025.mp3",
-   "wordAudio": "audio/p024.mp3"
+   "wordAudio": "audio/p024.mp3",
+   "meaning": "의상"
   },
   {
    "group": "vccv words 2",
@@ -87,7 +97,8 @@
    "word": "trumpet",
    "img": "img/11.webp",
    "audio": "audio/p027.mp3",
-   "wordAudio": "audio/p026.mp3"
+   "wordAudio": "audio/p026.mp3",
+   "meaning": "트럼펫"
   },
   {
    "group": "vccv words 2",
@@ -95,7 +106,8 @@
    "word": "sister",
    "img": "img/12.webp",
    "audio": "audio/p029.mp3",
-   "wordAudio": "audio/p028.mp3"
+   "wordAudio": "audio/p028.mp3",
+   "meaning": "여동생"
   },
   {
    "group": "vccv words 3",
@@ -103,7 +115,8 @@
    "word": "summer",
    "img": "img/13.webp",
    "audio": "audio/p034.mp3",
-   "wordAudio": "audio/p033.mp3"
+   "wordAudio": "audio/p033.mp3",
+   "meaning": "여름"
   },
   {
    "group": "vccv words 3",
@@ -111,7 +124,8 @@
    "word": "pillow",
    "img": "img/14.webp",
    "audio": "audio/p036.mp3",
-   "wordAudio": "audio/p035.mp3"
+   "wordAudio": "audio/p035.mp3",
+   "meaning": "베개"
   },
   {
    "group": "vccv words 3",
@@ -119,7 +133,8 @@
    "word": "tennis",
    "img": "img/15.webp",
    "audio": "audio/p038.mp3",
-   "wordAudio": "audio/p037.mp3"
+   "wordAudio": "audio/p037.mp3",
+   "meaning": "테니스"
   },
   {
    "group": "vccv words 3",
@@ -127,7 +142,8 @@
    "word": "pattern",
    "img": "img/16.webp",
    "audio": "audio/p040.mp3",
-   "wordAudio": "audio/p039.mp3"
+   "wordAudio": "audio/p039.mp3",
+   "meaning": "무늬"
   },
   {
    "group": "vccv words 3",
@@ -135,7 +151,8 @@
    "word": "rabbit",
    "img": "img/17.webp",
    "audio": "audio/p042.mp3",
-   "wordAudio": "audio/p041.mp3"
+   "wordAudio": "audio/p041.mp3",
+   "meaning": "토끼"
   },
   {
    "group": "vccv words 3",
@@ -143,7 +160,8 @@
    "word": "better",
    "img": "img/18.webp",
    "audio": "audio/p044.mp3",
-   "wordAudio": "audio/p043.mp3"
+   "wordAudio": "audio/p043.mp3",
+   "meaning": "~하는 편이 낫다 (had better: ~하는 게 좋겠다)"
   },
   {
    "group": "vccv words 4",
@@ -151,7 +169,8 @@
    "word": "butter",
    "img": "img/19.webp",
    "audio": "audio/p049.mp3",
-   "wordAudio": "audio/p048.mp3"
+   "wordAudio": "audio/p048.mp3",
+   "meaning": "버터"
   },
   {
    "group": "vccv words 4",
@@ -159,7 +178,8 @@
    "word": "mattress",
    "img": "img/20.webp",
    "audio": "audio/p051.mp3",
-   "wordAudio": "audio/p050.mp3"
+   "wordAudio": "audio/p050.mp3",
+   "meaning": "매트리스"
   },
   {
    "group": "vccv words 4",
@@ -167,7 +187,8 @@
    "word": "wedding",
    "img": "img/21.webp",
    "audio": "audio/p053.mp3",
-   "wordAudio": "audio/p052.mp3"
+   "wordAudio": "audio/p052.mp3",
+   "meaning": "결혼식"
   },
   {
    "group": "vccv words 4",
@@ -175,7 +196,8 @@
    "word": "supper",
    "img": "img/22.webp",
    "audio": "audio/p055.mp3",
-   "wordAudio": "audio/p054.mp3"
+   "wordAudio": "audio/p054.mp3",
+   "meaning": "저녁 식사"
   },
   {
    "group": "vccv words 4",
@@ -183,7 +205,8 @@
    "word": "soccer",
    "img": "img/23.webp",
    "audio": "audio/p057.mp3",
-   "wordAudio": "audio/p056.mp3"
+   "wordAudio": "audio/p056.mp3",
+   "meaning": "축구 (soccer ball: 축구공)"
   },
   {
    "group": "vccv words 4",
@@ -191,7 +214,8 @@
    "word": "raccoon",
    "img": "img/24.webp",
    "audio": "audio/p059.mp3",
-   "wordAudio": "audio/p058.mp3"
+   "wordAudio": "audio/p058.mp3",
+   "meaning": "라쿤, 미국너구리"
   }
  ]
 }

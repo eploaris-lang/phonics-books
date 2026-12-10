@@ -7,7 +7,8 @@
    "word": "towel",
    "img": "img/01.webp",
    "audio": "audio/p006.mp3",
-   "wordAudio": "audio/p005.mp3"
+   "wordAudio": "audio/p005.mp3",
+   "meaning": "수건"
   },
   {
    "group": "-el words",
@@ -15,7 +16,8 @@
    "word": "model",
    "img": "img/02.webp",
    "audio": "audio/p004.mp3",
-   "wordAudio": "audio/p003.mp3"
+   "wordAudio": "audio/p003.mp3",
+   "meaning": "모형"
   },
   {
    "group": "-el words",
@@ -23,7 +25,8 @@
    "word": "kennel",
    "img": "img/03.webp",
    "audio": "audio/p008.mp3",
-   "wordAudio": "audio/p007.mp3"
+   "wordAudio": "audio/p007.mp3",
+   "meaning": "개집"
   },
   {
    "group": "-el words",
@@ -31,7 +34,8 @@
    "word": "level",
    "img": "img/04.webp",
    "audio": "audio/p010.mp3",
-   "wordAudio": "audio/p009.mp3"
+   "wordAudio": "audio/p009.mp3",
+   "meaning": "수평의, 평평한"
   },
   {
    "group": "-el words",
@@ -39,7 +43,8 @@
    "word": "tunnel",
    "img": "img/05.webp",
    "audio": "audio/p012.mp3",
-   "wordAudio": "audio/p011.mp3"
+   "wordAudio": "audio/p011.mp3",
+   "meaning": "터널"
   },
   {
    "group": "-el words",
@@ -47,7 +52,8 @@
    "word": "gravel",
    "img": "img/06.webp",
    "audio": "audio/p014.mp3",
-   "wordAudio": "audio/p013.mp3"
+   "wordAudio": "audio/p013.mp3",
+   "meaning": "자갈"
   },
   {
    "group": "-le words",
@@ -55,7 +61,8 @@
    "word": "buckle",
    "img": "img/07.webp",
    "audio": "audio/p019.mp3",
-   "wordAudio": "audio/p018.mp3"
+   "wordAudio": "audio/p018.mp3",
+   "meaning": "버클"
   },
   {
    "group": "-le words",
@@ -63,7 +70,8 @@
    "word": "apple",
    "img": "img/08.webp",
    "audio": "audio/p021.mp3",
-   "wordAudio": "audio/p020.mp3"
+   "wordAudio": "audio/p020.mp3",
+   "meaning": "사과"
   },
   {
    "group": "-le words",
@@ -71,7 +79,8 @@
    "word": "candle",
    "img": "img/09.webp",
    "audio": "audio/p023.mp3",
-   "wordAudio": "audio/p022.mp3"
+   "wordAudio": "audio/p022.mp3",
+   "meaning": "양초"
   },
   {
    "group": "-le words",
@@ -79,7 +88,8 @@
    "word": "paddle",
    "img": "img/10.webp",
    "audio": "audio/p025.mp3",
-   "wordAudio": "audio/p024.mp3"
+   "wordAudio": "audio/p024.mp3",
+   "meaning": "노를 젓다"
   },
   {
    "group": "-le words",
@@ -87,7 +97,8 @@
    "word": "bubble",
    "img": "img/11.webp",
    "audio": "audio/p027.mp3",
-   "wordAudio": "audio/p026.mp3"
+   "wordAudio": "audio/p026.mp3",
+   "meaning": "비눗방울"
   },
   {
    "group": "-le words",
@@ -95,7 +106,8 @@
    "word": "turtle",
    "img": "img/12.webp",
    "audio": "audio/p029.mp3",
-   "wordAudio": "audio/p028.mp3"
+   "wordAudio": "audio/p028.mp3",
+   "meaning": "거북이"
   },
   {
    "group": "-er words",
@@ -103,7 +115,8 @@
    "word": "barber",
    "img": "img/13.webp",
    "audio": "audio/p034.mp3",
-   "wordAudio": "audio/p033.mp3"
+   "wordAudio": "audio/p033.mp3",
+   "meaning": "이발사"
   },
   {
    "group": "-er words",
@@ -111,7 +124,8 @@
    "word": "singer",
    "img": "img/14.webp",
    "audio": "audio/p036.mp3",
-   "wordAudio": "audio/p035.mp3"
+   "wordAudio": "audio/p035.mp3",
+   "meaning": "가수"
   },
   {
    "group": "-er words",
@@ -119,7 +133,8 @@
    "word": "cleaner",
    "img": "img/15.webp",
    "audio": "audio/p038.mp3",
-   "wordAudio": "audio/p037.mp3"
+   "wordAudio": "audio/p037.mp3",
+   "meaning": "더 깨끗한 (clean의 비교급)"
   },
   {
    "group": "-er words",
@@ -127,7 +142,8 @@
    "word": "slower",
    "img": "img/16.webp",
    "audio": "audio/p040.mp3",
-   "wordAudio": "audio/p039.mp3"
+   "wordAudio": "audio/p039.mp3",
+   "meaning": "더 느린 (slow의 비교급)"
   },
   {
    "group": "-er words",
@@ -135,7 +151,8 @@
    "word": "baker",
    "img": "img/17.webp",
    "audio": "audio/p042.mp3",
-   "wordAudio": "audio/p041.mp3"
+   "wordAudio": "audio/p041.mp3",
+   "meaning": "제빵사"
   },
   {
    "group": "-er words",
@@ -143,7 +160,8 @@
    "word": "trainer",
    "img": "img/18.webp",
    "audio": "audio/p044.mp3",
-   "wordAudio": "audio/p043.mp3"
+   "wordAudio": "audio/p043.mp3",
+   "meaning": "트레이너"
   },
   {
    "group": "-or words",
@@ -151,7 +169,8 @@
    "word": "sailor",
    "img": "img/19.webp",
    "audio": "audio/p049.mp3",
-   "wordAudio": "audio/p048.mp3"
+   "wordAudio": "audio/p048.mp3",
+   "meaning": "선원"
   },
   {
    "group": "-or words",
@@ -159,7 +178,8 @@
    "word": "doctor",
    "img": "img/20.webp",
    "audio": "audio/p051.mp3",
-   "wordAudio": "audio/p050.mp3"
+   "wordAudio": "audio/p050.mp3",
+   "meaning": "의사"
   },
   {
    "group": "-or words",
@@ -167,7 +187,8 @@
    "word": "color",
    "img": "img/21.webp",
    "audio": "audio/p053.mp3",
-   "wordAudio": "audio/p052.mp3"
+   "wordAudio": "audio/p052.mp3",
+   "meaning": "색깔"
   },
   {
    "group": "-or words",
@@ -175,7 +196,8 @@
    "word": "mayor",
    "img": "img/22.webp",
    "audio": "audio/p055.mp3",
-   "wordAudio": "audio/p054.mp3"
+   "wordAudio": "audio/p054.mp3",
+   "meaning": "시장 (도시의 대표)"
   },
   {
    "group": "-or words",
@@ -183,7 +205,8 @@
    "word": "motor",
    "img": "img/23.webp",
    "audio": "audio/p057.mp3",
-   "wordAudio": "audio/p056.mp3"
+   "wordAudio": "audio/p056.mp3",
+   "meaning": "모터, 엔진"
   },
   {
    "group": "-or words",
@@ -191,7 +214,8 @@
    "word": "tailor",
    "img": "img/24.webp",
    "audio": "audio/p059.mp3",
-   "wordAudio": "audio/p058.mp3"
+   "wordAudio": "audio/p058.mp3",
+   "meaning": "재단사"
   },
   {
    "group": "-ar words",
@@ -199,7 +223,8 @@
    "word": "dollar",
    "img": "img/25.webp",
    "audio": "audio/p064.mp3",
-   "wordAudio": "audio/p063.mp3"
+   "wordAudio": "audio/p063.mp3",
+   "meaning": "달러 (one dollar bill: 1달러 지폐)"
   },
   {
    "group": "-ar words",
@@ -207,7 +232,8 @@
    "word": "burglar",
    "img": "img/26.webp",
    "audio": "audio/p066.mp3",
-   "wordAudio": "audio/p065.mp3"
+   "wordAudio": "audio/p065.mp3",
+   "meaning": "강도"
   },
   {
    "group": "-ar words",
@@ -215,7 +241,8 @@
    "word": "cellar",
    "img": "img/27.webp",
    "audio": "audio/p068.mp3",
-   "wordAudio": "audio/p067.mp3"
+   "wordAudio": "audio/p067.mp3",
+   "meaning": "저장실"
   },
   {
    "group": "-ar words",
@@ -223,7 +250,8 @@
    "word": "cheddar",
    "img": "img/28.webp",
    "audio": "audio/p070.mp3",
-   "wordAudio": "audio/p069.mp3"
+   "wordAudio": "audio/p069.mp3",
+   "meaning": "체다 치즈"
   },
   {
    "group": "-ar words",
@@ -231,7 +259,8 @@
    "word": "collar",
    "img": "img/29.webp",
    "audio": "audio/p072.mp3",
-   "wordAudio": "audio/p071.mp3"
+   "wordAudio": "audio/p071.mp3",
+   "meaning": "목줄"
   },
   {
    "group": "-ar words",
@@ -239,7 +268,8 @@
    "word": "molar",
    "img": "img/30.webp",
    "audio": "audio/p074.mp3",
-   "wordAudio": "audio/p073.mp3"
+   "wordAudio": "audio/p073.mp3",
+   "meaning": "어금니"
   }
  ]
 }

@@ -7,7 +7,8 @@
    "word": "wait",
    "img": "img/01.webp",
    "audio": "audio/p004.mp3",
-   "wordAudio": "audio/p003.mp3"
+   "wordAudio": "audio/p003.mp3",
+   "meaning": "기다리다"
   },
   {
    "group": "ai words 1",
@@ -15,7 +16,8 @@
    "word": "rain",
    "img": "img/02.webp",
    "audio": "audio/p006.mp3",
-   "wordAudio": "audio/p005.mp3"
+   "wordAudio": "audio/p005.mp3",
+   "meaning": "비"
   },
   {
    "group": "ai words 1",
@@ -23,7 +25,8 @@
    "word": "sail",
    "img": "img/03.webp",
    "audio": "audio/p008.mp3",
-   "wordAudio": "audio/p007.mp3"
+   "wordAudio": "audio/p007.mp3",
+   "meaning": "돛 (sail boat: 돛단배, 범선)"
   },
   {
    "group": "ai words 1",
@@ -31,7 +34,8 @@
    "word": "pail",
    "img": "img/04.webp",
    "audio": "audio/p010.mp3",
-   "wordAudio": "audio/p009.mp3"
+   "wordAudio": "audio/p009.mp3",
+   "meaning": "양동이"
   },
   {
    "group": "ai words 1",
@@ -39,7 +43,8 @@
    "word": "mail",
    "img": "img/05.webp",
    "audio": "audio/p012.mp3",
-   "wordAudio": "audio/p011.mp3"
+   "wordAudio": "audio/p011.mp3",
+   "meaning": "우편물"
   },
   {
    "group": "ai words 1",
@@ -47,7 +52,8 @@
    "word": "maid",
    "img": "img/06.webp",
    "audio": "audio/p014.mp3",
-   "wordAudio": "audio/p013.mp3"
+   "wordAudio": "audio/p013.mp3",
+   "meaning": "하녀, 가정부"
   },
   {
    "group": "ai words 2",
@@ -55,7 +61,8 @@
    "word": "pain",
    "img": "img/07.webp",
    "audio": "audio/p019.mp3",
-   "wordAudio": "audio/p018.mp3"
+   "wordAudio": "audio/p018.mp3",
+   "meaning": "통증"
   },
   {
    "group": "ai words 2",
@@ -63,7 +70,8 @@
    "word": "plain",
    "img": "img/08.webp",
    "audio": "audio/p021.mp3",
-   "wordAudio": "audio/p020.mp3"
+   "wordAudio": "audio/p020.mp3",
+   "meaning": "아무것도 곁들이지 않고, 그냥 그대로"
   },
   {
    "group": "ai words 2",
@@ -71,15 +79,17 @@
    "word": "train",
    "img": "img/09.webp",
    "audio": "audio/p023.mp3",
-   "wordAudio": "audio/p022.mp3"
+   "wordAudio": "audio/p022.mp3",
+   "meaning": "기차 (장난감 기차)"
   },
   {
    "group": "ai words 2",
-   "text": "The snail has a big shell",
+   "text": "The snail has a big shell.",
    "word": "snail",
    "img": "img/10.webp",
    "audio": "audio/p025.mp3",
-   "wordAudio": "audio/p024.mp3"
+   "wordAudio": "audio/p024.mp3",
+   "meaning": "달팽이"
   },
   {
    "group": "ai words 2",
@@ -87,7 +97,8 @@
    "word": "drain",
    "img": "img/11.webp",
    "audio": "audio/p027.mp3",
-   "wordAudio": "audio/p026.mp3"
+   "wordAudio": "audio/p026.mp3",
+   "meaning": "배수관"
   },
   {
    "group": "ai words 2",
@@ -95,7 +106,8 @@
    "word": "stain",
    "img": "img/12.webp",
    "audio": "audio/p029.mp3",
-   "wordAudio": "audio/p028.mp3"
+   "wordAudio": "audio/p028.mp3",
+   "meaning": "얼룩이 지다, 물들다"
   },
   {
    "group": "ay words",
@@ -103,7 +115,8 @@
    "word": "play",
    "img": "img/13.webp",
    "audio": "audio/p034.mp3",
-   "wordAudio": "audio/p033.mp3"
+   "wordAudio": "audio/p033.mp3",
+   "meaning": "놀다, 장난감을 가지고 놀다"
   },
   {
    "group": "ay words",
@@ -111,7 +124,8 @@
    "word": "clay",
    "img": "img/14.webp",
    "audio": "audio/p036.mp3",
-   "wordAudio": "audio/p035.mp3"
+   "wordAudio": "audio/p035.mp3",
+   "meaning": "점토"
   },
   {
    "group": "ay words",
@@ -119,7 +133,8 @@
    "word": "stay",
    "img": "img/15.webp",
    "audio": "audio/p038.mp3",
-   "wordAudio": "audio/p037.mp3"
+   "wordAudio": "audio/p037.mp3",
+   "meaning": "가만히 있다, 머무르다"
   },
   {
    "group": "ay words",
@@ -127,7 +142,8 @@
    "word": "tray",
    "img": "img/16.webp",
    "audio": "audio/p040.mp3",
-   "wordAudio": "audio/p039.mp3"
+   "wordAudio": "audio/p039.mp3",
+   "meaning": "쟁반"
   },
   {
    "group": "ay words",
@@ -135,7 +151,8 @@
    "word": "day",
    "img": "img/17.webp",
    "audio": "audio/p042.mp3",
-   "wordAudio": "audio/p041.mp3"
+   "wordAudio": "audio/p041.mp3",
+   "meaning": "날, 하루"
   },
   {
    "group": "ay words",
@@ -143,7 +160,8 @@
    "word": "gray",
    "img": "img/18.webp",
    "audio": "audio/p044.mp3",
-   "wordAudio": "audio/p043.mp3"
+   "wordAudio": "audio/p043.mp3",
+   "meaning": "회색의, 잿빛의"
   },
   {
    "group": "-y words",
@@ -151,7 +169,8 @@
    "word": "by",
    "img": "img/19.webp",
    "audio": "audio/p049.mp3",
-   "wordAudio": "audio/p048.mp3"
+   "wordAudio": "audio/p048.mp3",
+   "meaning": "~옆에, ~곁에"
   },
   {
    "group": "-y words",
@@ -159,7 +178,8 @@
    "word": "dry",
    "img": "img/20.webp",
    "audio": "audio/p051.mp3",
-   "wordAudio": "audio/p050.mp3"
+   "wordAudio": "audio/p050.mp3",
+   "meaning": "마르다, 건조되다"
   },
   {
    "group": "-y words",
@@ -167,7 +187,8 @@
    "word": "sky",
    "img": "img/21.webp",
    "audio": "audio/p053.mp3",
-   "wordAudio": "audio/p052.mp3"
+   "wordAudio": "audio/p052.mp3",
+   "meaning": "하늘"
   },
   {
    "group": "-y words",
@@ -175,7 +196,8 @@
    "word": "fly",
    "img": "img/22.webp",
    "audio": "audio/p055.mp3",
-   "wordAudio": "audio/p054.mp3"
+   "wordAudio": "audio/p054.mp3",
+   "meaning": "날다, 날아가다"
   },
   {
    "group": "-y words",
@@ -183,7 +205,8 @@
    "word": "try",
    "img": "img/23.webp",
    "audio": "audio/p057.mp3",
-   "wordAudio": "audio/p056.mp3"
+   "wordAudio": "audio/p056.mp3",
+   "meaning": "입어보다, 시도하다 (try on: 입어보다)"
   },
   {
    "group": "-y words",
@@ -191,7 +214,8 @@
    "word": "cry",
    "img": "img/24.webp",
    "audio": "audio/p059.mp3",
-   "wordAudio": "audio/p058.mp3"
+   "wordAudio": "audio/p058.mp3",
+   "meaning": "울다"
   },
   {
    "group": "igh words",
@@ -199,7 +223,8 @@
    "word": "night",
    "img": "img/25.webp",
    "audio": "audio/p064.mp3",
-   "wordAudio": "audio/p063.mp3"
+   "wordAudio": "audio/p063.mp3",
+   "meaning": "밤"
   },
   {
    "group": "igh words",
@@ -207,7 +232,8 @@
    "word": "high",
    "img": "img/26.webp",
    "audio": "audio/p066.mp3",
-   "wordAudio": "audio/p065.mp3"
+   "wordAudio": "audio/p065.mp3",
+   "meaning": "높은 (high chair: 유아용 높은 식탁 의자)"
   },
   {
    "group": "igh words",
@@ -215,7 +241,8 @@
    "word": "fight",
    "img": "img/27.webp",
    "audio": "audio/p068.mp3",
-   "wordAudio": "audio/p067.mp3"
+   "wordAudio": "audio/p067.mp3",
+   "meaning": "싸우다, 다투다"
   },
   {
    "group": "igh words",
@@ -223,7 +250,8 @@
    "word": "light",
    "img": "img/28.webp",
    "audio": "audio/p070.mp3",
-   "wordAudio": "audio/p069.mp3"
+   "wordAudio": "audio/p069.mp3",
+   "meaning": "불, 전등, 빛"
   },
   {
    "group": "igh words",
@@ -231,7 +259,8 @@
    "word": "bright",
    "img": "img/29.webp",
    "audio": "audio/p072.mp3",
-   "wordAudio": "audio/p071.mp3"
+   "wordAudio": "audio/p071.mp3",
+   "meaning": "밝은, 눈부신"
   },
   {
    "group": "igh words",
@@ -239,7 +268,8 @@
    "word": "flight",
    "img": "img/30.webp",
    "audio": "audio/p074.mp3",
-   "wordAudio": "audio/p073.mp3"
+   "wordAudio": "audio/p073.mp3",
+   "meaning": "비행기"
   }
  ]
 }

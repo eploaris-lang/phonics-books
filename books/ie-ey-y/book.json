@@ -7,7 +7,8 @@
    "word": "hockey",
    "img": "img/01.webp",
    "audio": "audio/p004.mp3",
-   "wordAudio": "audio/p003.mp3"
+   "wordAudio": "audio/p003.mp3",
+   "meaning": "하키 (ice hockey: 아이스하키)"
   },
   {
    "group": "-ey words",
@@ -15,7 +16,8 @@
    "word": "chimney",
    "img": "img/02.webp",
    "audio": "audio/p006.mp3",
-   "wordAudio": "audio/p005.mp3"
+   "wordAudio": "audio/p005.mp3",
+   "meaning": "굴뚝"
   },
   {
    "group": "-ey words",
@@ -23,7 +25,8 @@
    "word": "jockey",
    "img": "img/03.webp",
    "audio": "audio/p008.mp3",
-   "wordAudio": "audio/p007.mp3"
+   "wordAudio": "audio/p007.mp3",
+   "meaning": "기수 (disc jockey: 디스크자키, DJ)"
   },
   {
    "group": "-ey words",
@@ -31,7 +34,8 @@
    "word": "key",
    "img": "img/04.webp",
    "audio": "audio/p010.mp3",
-   "wordAudio": "audio/p009.mp3"
+   "wordAudio": "audio/p009.mp3",
+   "meaning": "열쇠"
   },
   {
    "group": "-ey words",
@@ -39,7 +43,8 @@
    "word": "turkey",
    "img": "img/05.webp",
    "audio": "audio/p012.mp3",
-   "wordAudio": "audio/p011.mp3"
+   "wordAudio": "audio/p011.mp3",
+   "meaning": "칠면조 (칠면조 요리)"
   },
   {
    "group": "-ey words",
@@ -47,7 +52,8 @@
    "word": "donkey",
    "img": "img/06.webp",
    "audio": "audio/p014.mp3",
-   "wordAudio": "audio/p013.mp3"
+   "wordAudio": "audio/p013.mp3",
+   "meaning": "당나귀"
   },
   {
    "group": "-ie words",
@@ -55,7 +61,8 @@
    "word": "brownie",
    "img": "img/07.webp",
    "audio": "audio/p019.mp3",
-   "wordAudio": "audio/p018.mp3"
+   "wordAudio": "audio/p018.mp3",
+   "meaning": "브라우니 (초콜릿 케이크)"
   },
   {
    "group": "-ie words",
@@ -63,7 +70,8 @@
    "word": "goalie",
    "img": "img/08.webp",
    "audio": "audio/p021.mp3",
-   "wordAudio": "audio/p020.mp3"
+   "wordAudio": "audio/p020.mp3",
+   "meaning": "골키퍼"
   },
   {
    "group": "-ie words",
@@ -71,7 +79,8 @@
    "word": "prairie",
    "img": "img/09.webp",
    "audio": "audio/p023.mp3",
-   "wordAudio": "audio/p022.mp3"
+   "wordAudio": "audio/p022.mp3",
+   "meaning": "대초원 (prairie dog: 프레리도그)"
   },
   {
    "group": "-ie words",
@@ -79,7 +88,8 @@
    "word": "cutie",
    "img": "img/10.webp",
    "audio": "audio/p025.mp3",
-   "wordAudio": "audio/p024.mp3"
+   "wordAudio": "audio/p024.mp3",
+   "meaning": "귀염둥이"
   },
   {
    "group": "-ie words",
@@ -87,7 +97,8 @@
    "word": "cookie",
    "img": "img/11.webp",
    "audio": "audio/p027.mp3",
-   "wordAudio": "audio/p026.mp3"
+   "wordAudio": "audio/p026.mp3",
+   "meaning": "쿠키"
   },
   {
    "group": "-ie words",
@@ -95,7 +106,8 @@
    "word": "bootie",
    "img": "img/12.webp",
    "audio": "audio/p029.mp3",
-   "wordAudio": "audio/p028.mp3"
+   "wordAudio": "audio/p028.mp3",
+   "meaning": "아기용 털신, 덧신"
   },
   {
    "group": "-y words",
@@ -103,7 +115,8 @@
    "word": "messy",
    "img": "img/13.webp",
    "audio": "audio/p034.mp3",
-   "wordAudio": "audio/p033.mp3"
+   "wordAudio": "audio/p033.mp3",
+   "meaning": "지저분한, 칠칠맞게 흘리는"
   },
   {
    "group": "-y words",
@@ -111,7 +124,8 @@
    "word": "crazy",
    "img": "img/14.webp",
    "audio": "audio/p036.mp3",
-   "wordAudio": "audio/p035.mp3"
+   "wordAudio": "audio/p035.mp3",
+   "meaning": "제정신이 아닌"
   },
   {
    "group": "-y words",
@@ -119,7 +133,8 @@
    "word": "dizzy",
    "img": "img/15.webp",
    "audio": "audio/p038.mp3",
-   "wordAudio": "audio/p037.mp3"
+   "wordAudio": "audio/p037.mp3",
+   "meaning": "어지러운"
   },
   {
    "group": "-y words",
@@ -127,7 +142,8 @@
    "word": "forty",
    "img": "img/16.webp",
    "audio": "audio/p040.mp3",
-   "wordAudio": "audio/p039.mp3"
+   "wordAudio": "audio/p039.mp3",
+   "meaning": "마흔 살"
   },
   {
    "group": "-y words",
@@ -135,7 +151,8 @@
    "word": "silly",
    "img": "img/17.webp",
    "audio": "audio/p042.mp3",
-   "wordAudio": "audio/p041.mp3"
+   "wordAudio": "audio/p041.mp3",
+   "meaning": "우스꽝스러운, 바보 같은"
   },
   {
    "group": "-y words",
@@ -143,7 +160,8 @@
    "word": "candy",
    "img": "img/18.webp",
    "audio": "audio/p044.mp3",
-   "wordAudio": "audio/p043.mp3"
+   "wordAudio": "audio/p043.mp3",
+   "meaning": "사탕 (candy cane: 지팡이 모양 사탕)"
   }
  ]
 }

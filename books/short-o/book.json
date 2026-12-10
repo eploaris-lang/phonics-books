@@ -7,7 +7,8 @@
    "word": "hot",
    "img": "img/01.webp",
    "audio": "audio/p004.mp3",
-   "wordAudio": "audio/p003.mp3"
+   "wordAudio": "audio/p003.mp3",
+   "meaning": "뜨거운, 더운"
   },
   {
    "group": "-ot family",
@@ -15,7 +16,8 @@
    "word": "pot",
    "img": "img/02.webp",
    "audio": "audio/p006.mp3",
-   "wordAudio": "audio/p005.mp3"
+   "wordAudio": "audio/p005.mp3",
+   "meaning": "냄비"
   },
   {
    "group": "-ot family",
@@ -23,7 +25,8 @@
    "word": "cot",
    "img": "img/03.webp",
    "audio": "audio/p008.mp3",
-   "wordAudio": "audio/p007.mp3"
+   "wordAudio": "audio/p007.mp3",
+   "meaning": "간이침대"
   },
   {
    "group": "-ot family",
@@ -31,7 +34,8 @@
    "word": "tot",
    "img": "img/04.webp",
    "audio": "audio/p010.mp3",
-   "wordAudio": "audio/p009.mp3"
+   "wordAudio": "audio/p009.mp3",
+   "meaning": "유아"
   },
   {
    "group": "-ot family",
@@ -39,7 +43,8 @@
    "word": "knot",
    "img": "img/05.webp",
    "audio": "audio/p012.mp3",
-   "wordAudio": "audio/p011.mp3"
+   "wordAudio": "audio/p011.mp3",
+   "meaning": "매듭"
   },
   {
    "group": "-ot family",
@@ -47,7 +52,8 @@
    "word": "spot",
    "img": "img/06.webp",
    "audio": "audio/p014.mp3",
-   "wordAudio": "audio/p013.mp3"
+   "wordAudio": "audio/p013.mp3",
+   "meaning": "반점"
   },
   {
    "group": "-og family",
@@ -55,7 +61,8 @@
    "word": "dog",
    "img": "img/07.webp",
    "audio": "audio/p019.mp3",
-   "wordAudio": "audio/p018.mp3"
+   "wordAudio": "audio/p018.mp3",
+   "meaning": "개"
   },
   {
    "group": "-og family",
@@ -63,7 +70,8 @@
    "word": "hog",
    "img": "img/08.webp",
    "audio": "audio/p021.mp3",
-   "wordAudio": "audio/p020.mp3"
+   "wordAudio": "audio/p020.mp3",
+   "meaning": "돼지"
   },
   {
    "group": "-og family",
@@ -71,7 +79,8 @@
    "word": "jog",
    "img": "img/09.webp",
    "audio": "audio/p023.mp3",
-   "wordAudio": "audio/p022.mp3"
+   "wordAudio": "audio/p022.mp3",
+   "meaning": "조깅하다, 가볍게 달리다"
   },
   {
    "group": "-og family",
@@ -79,7 +88,8 @@
    "word": "log",
    "img": "img/10.webp",
    "audio": "audio/p025.mp3",
-   "wordAudio": "audio/p024.mp3"
+   "wordAudio": "audio/p024.mp3",
+   "meaning": "통나무"
   },
   {
    "group": "-og family",
@@ -87,7 +97,8 @@
    "word": "frog",
    "img": "img/11.webp",
    "audio": "audio/p027.mp3",
-   "wordAudio": "audio/p026.mp3"
+   "wordAudio": "audio/p026.mp3",
+   "meaning": "개구리"
   },
   {
    "group": "-og family",
@@ -95,7 +106,8 @@
    "word": "smog",
    "img": "img/12.webp",
    "audio": "audio/p029.mp3",
-   "wordAudio": "audio/p028.mp3"
+   "wordAudio": "audio/p028.mp3",
+   "meaning": "스모그"
   },
   {
    "group": "-op family",
@@ -103,7 +115,8 @@
    "word": "mop",
    "img": "img/13.webp",
    "audio": "audio/p034.mp3",
-   "wordAudio": "audio/p033.mp3"
+   "wordAudio": "audio/p033.mp3",
+   "meaning": "대걸레질하다, 닦다"
   },
   {
    "group": "-op family",
@@ -111,7 +124,8 @@
    "word": "hop",
    "img": "img/14.webp",
    "audio": "audio/p036.mp3",
-   "wordAudio": "audio/p035.mp3"
+   "wordAudio": "audio/p035.mp3",
+   "meaning": "깡충깡충 뛰다"
   },
   {
    "group": "-op family",
@@ -119,7 +133,8 @@
    "word": "pop",
    "img": "img/15.webp",
    "audio": "audio/p038.mp3",
-   "wordAudio": "audio/p037.mp3"
+   "wordAudio": "audio/p037.mp3",
+   "meaning": "펑 하고 터지다"
   },
   {
    "group": "-op family",
@@ -127,7 +142,8 @@
    "word": "top",
    "img": "img/16.webp",
    "audio": "audio/p040.mp3",
-   "wordAudio": "audio/p039.mp3"
+   "wordAudio": "audio/p039.mp3",
+   "meaning": "꼭대기, 정상"
   },
   {
    "group": "-op family",
@@ -135,7 +151,8 @@
    "word": "chop",
    "img": "img/17.webp",
    "audio": "audio/p042.mp3",
-   "wordAudio": "audio/p041.mp3"
+   "wordAudio": "audio/p041.mp3",
+   "meaning": "자르다, 썰다, 패다"
   },
   {
    "group": "-op family",
@@ -143,7 +160,8 @@
    "word": "shop",
    "img": "img/18.webp",
    "audio": "audio/p044.mp3",
-   "wordAudio": "audio/p043.mp3"
+   "wordAudio": "audio/p043.mp3",
+   "meaning": "쇼핑하다, 물건을 사다"
   },
   {
    "group": "-ob family",
@@ -151,7 +169,8 @@
    "word": "cob",
    "img": "img/19.webp",
    "audio": "audio/p049.mp3",
-   "wordAudio": "audio/p048.mp3"
+   "wordAudio": "audio/p048.mp3",
+   "meaning": "옥수수 속대"
   },
   {
    "group": "-ob family",
@@ -159,7 +178,8 @@
    "word": "rob",
    "img": "img/20.webp",
    "audio": "audio/p051.mp3",
-   "wordAudio": "audio/p050.mp3"
+   "wordAudio": "audio/p050.mp3",
+   "meaning": "훔치다"
   },
   {
    "group": "-ob family",
@@ -167,7 +187,8 @@
    "word": "job",
    "img": "img/21.webp",
    "audio": "audio/p053.mp3",
-   "wordAudio": "audio/p052.mp3"
+   "wordAudio": "audio/p052.mp3",
+   "meaning": "직업"
   },
   {
    "group": "-ob family",
@@ -175,7 +196,8 @@
    "word": "Bob",
    "img": "img/22.webp",
    "audio": "audio/p055.mp3",
-   "wordAudio": "audio/p054.mp3"
+   "wordAudio": "audio/p054.mp3",
+   "meaning": "밥"
   },
   {
    "group": "-ob family",
@@ -183,7 +205,8 @@
    "word": "sob",
    "img": "img/23.webp",
    "audio": "audio/p057.mp3",
-   "wordAudio": "audio/p056.mp3"
+   "wordAudio": "audio/p056.mp3",
+   "meaning": "흐느끼다, 흐느껴 울다"
   },
   {
    "group": "-ob family",
@@ -191,7 +214,8 @@
    "word": "knob",
    "img": "img/24.webp",
    "audio": "audio/p059.mp3",
-   "wordAudio": "audio/p058.mp3"
+   "wordAudio": "audio/p058.mp3",
+   "meaning": "둥근 문손잡이"
   },
   {
    "group": "-ock family",
@@ -199,7 +223,8 @@
    "word": "sock",
    "img": "img/25.webp",
    "audio": "audio/p064.mp3",
-   "wordAudio": "audio/p063.mp3"
+   "wordAudio": "audio/p063.mp3",
+   "meaning": "양말 (한 짝)"
   },
   {
    "group": "-ock family",
@@ -207,7 +232,8 @@
    "word": "dock",
    "img": "img/26.webp",
    "audio": "audio/p066.mp3",
-   "wordAudio": "audio/p065.mp3"
+   "wordAudio": "audio/p065.mp3",
+   "meaning": "부두"
   },
   {
    "group": "-ock family",
@@ -215,7 +241,8 @@
    "word": "rock",
    "img": "img/27.webp",
    "audio": "audio/p068.mp3",
-   "wordAudio": "audio/p067.mp3"
+   "wordAudio": "audio/p067.mp3",
+   "meaning": "앞뒤로 흔들다, 흔들거리다"
   },
   {
    "group": "-ock family",
@@ -223,7 +250,8 @@
    "word": "lock",
    "img": "img/28.webp",
    "audio": "audio/p070.mp3",
-   "wordAudio": "audio/p069.mp3"
+   "wordAudio": "audio/p069.mp3",
+   "meaning": "자물쇠"
   },
   {
    "group": "-ock family",
@@ -231,7 +259,8 @@
    "word": "block",
    "img": "img/29.webp",
    "audio": "audio/p072.mp3",
-   "wordAudio": "audio/p071.mp3"
+   "wordAudio": "audio/p071.mp3",
+   "meaning": "블록"
   },
   {
    "group": "-ock family",
@@ -239,7 +268,8 @@
    "word": "clock",
    "img": "img/30.webp",
    "audio": "audio/p074.mp3",
-   "wordAudio": "audio/p073.mp3"
+   "wordAudio": "audio/p073.mp3",
+   "meaning": "시계"
   }
  ]
 }

@@ -7,7 +7,8 @@
    "word": "voyage",
    "img": "img/01.webp",
    "audio": "audio/p004.mp3",
-   "wordAudio": "audio/p003.mp3"
+   "wordAudio": "audio/p003.mp3",
+   "meaning": "항해"
   },
   {
    "group": "-age words",
@@ -15,7 +16,8 @@
    "word": "bandage",
    "img": "img/02.webp",
    "audio": "audio/p006.mp3",
-   "wordAudio": "audio/p005.mp3"
+   "wordAudio": "audio/p005.mp3",
+   "meaning": "붕대"
   },
   {
    "group": "-age words",
@@ -23,7 +25,8 @@
    "word": "luggage",
    "img": "img/03.webp",
    "audio": "audio/p008.mp3",
-   "wordAudio": "audio/p007.mp3"
+   "wordAudio": "audio/p007.mp3",
+   "meaning": "짐, 수하물"
   },
   {
    "group": "-age words",
@@ -31,7 +34,8 @@
    "word": "cottage",
    "img": "img/04.webp",
    "audio": "audio/p010.mp3",
-   "wordAudio": "audio/p009.mp3"
+   "wordAudio": "audio/p009.mp3",
+   "meaning": "시골집"
   },
   {
    "group": "-age words",
@@ -39,7 +43,8 @@
    "word": "garbage",
    "img": "img/05.webp",
    "audio": "audio/p012.mp3",
-   "wordAudio": "audio/p011.mp3"
+   "wordAudio": "audio/p011.mp3",
+   "meaning": "쓰레기"
   },
   {
    "group": "-age words",
@@ -47,7 +52,8 @@
    "word": "message",
    "img": "img/06.webp",
    "audio": "audio/p014.mp3",
-   "wordAudio": "audio/p013.mp3"
+   "wordAudio": "audio/p013.mp3",
+   "meaning": "전언"
   },
   {
    "group": "ture words",
@@ -55,7 +61,8 @@
    "word": "mixture",
    "img": "img/07.webp",
    "audio": "audio/p019.mp3",
-   "wordAudio": "audio/p018.mp3"
+   "wordAudio": "audio/p018.mp3",
+   "meaning": "혼합물"
   },
   {
    "group": "ture words",
@@ -63,7 +70,8 @@
    "word": "picture",
    "img": "img/08.webp",
    "audio": "audio/p021.mp3",
-   "wordAudio": "audio/p020.mp3"
+   "wordAudio": "audio/p020.mp3",
+   "meaning": "그림"
   },
   {
    "group": "ture words",
@@ -71,7 +79,8 @@
    "word": "nature",
    "img": "img/09.webp",
    "audio": "audio/p023.mp3",
-   "wordAudio": "audio/p022.mp3"
+   "wordAudio": "audio/p022.mp3",
+   "meaning": "자연 (nature hike: 자연 탐방 하이킹)"
   },
   {
    "group": "ture words",
@@ -79,7 +88,8 @@
    "word": "fixture",
    "img": "img/10.webp",
    "audio": "audio/p025.mp3",
-   "wordAudio": "audio/p024.mp3"
+   "wordAudio": "audio/p024.mp3",
+   "meaning": "설비"
   },
   {
    "group": "ture words",
@@ -87,7 +97,8 @@
    "word": "creature",
    "img": "img/11.webp",
    "audio": "audio/p027.mp3",
-   "wordAudio": "audio/p026.mp3"
+   "wordAudio": "audio/p026.mp3",
+   "meaning": "생물, 생명체"
   },
   {
    "group": "ture words",
@@ -95,7 +106,8 @@
    "word": "lecture",
    "img": "img/12.webp",
    "audio": "audio/p029.mp3",
-   "wordAudio": "audio/p028.mp3"
+   "wordAudio": "audio/p028.mp3",
+   "meaning": "강의"
   },
   {
    "group": "-on words",
@@ -103,7 +115,8 @@
    "word": "apron",
    "img": "img/13.webp",
    "audio": "audio/p034.mp3",
-   "wordAudio": "audio/p033.mp3"
+   "wordAudio": "audio/p033.mp3",
+   "meaning": "앞치마"
   },
   {
    "group": "-on words",
@@ -111,7 +124,8 @@
    "word": "person",
    "img": "img/14.webp",
    "audio": "audio/p036.mp3",
-   "wordAudio": "audio/p035.mp3"
+   "wordAudio": "audio/p035.mp3",
+   "meaning": "사람"
   },
   {
    "group": "-on words",
@@ -119,7 +133,8 @@
    "word": "lemon",
    "img": "img/15.webp",
    "audio": "audio/p038.mp3",
-   "wordAudio": "audio/p037.mp3"
+   "wordAudio": "audio/p037.mp3",
+   "meaning": "레몬 (lemon juice: 레몬즙)"
   },
   {
    "group": "-on words",
@@ -127,7 +142,8 @@
    "word": "dragon",
    "img": "img/16.webp",
    "audio": "audio/p040.mp3",
-   "wordAudio": "audio/p039.mp3"
+   "wordAudio": "audio/p039.mp3",
+   "meaning": "용, 드래곤"
   },
   {
    "group": "-on words",
@@ -135,7 +151,8 @@
    "word": "wagon",
    "img": "img/17.webp",
    "audio": "audio/p042.mp3",
-   "wordAudio": "audio/p041.mp3"
+   "wordAudio": "audio/p041.mp3",
+   "meaning": "수레"
   },
   {
    "group": "-on words",
@@ -143,7 +160,8 @@
    "word": "cannon",
    "img": "img/18.webp",
    "audio": "audio/p044.mp3",
-   "wordAudio": "audio/p043.mp3"
+   "wordAudio": "audio/p043.mp3",
+   "meaning": "대포"
   }
  ]
 }

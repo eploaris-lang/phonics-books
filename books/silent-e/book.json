@@ -7,7 +7,8 @@
    "word": "wave",
    "img": "img/01.webp",
    "audio": "audio/p004.mp3",
-   "wordAudio": "audio/p003.mp3"
+   "wordAudio": "audio/p003.mp3",
+   "meaning": "손을 흔들다"
   },
   {
    "group": "silent e words 1",
@@ -15,7 +16,8 @@
    "word": "game",
    "img": "img/02.webp",
    "audio": "audio/p006.mp3",
-   "wordAudio": "audio/p005.mp3"
+   "wordAudio": "audio/p005.mp3",
+   "meaning": "게임"
   },
   {
    "group": "silent e words 1",
@@ -23,7 +25,8 @@
    "word": "bake",
    "img": "img/03.webp",
    "audio": "audio/p008.mp3",
-   "wordAudio": "audio/p007.mp3"
+   "wordAudio": "audio/p007.mp3",
+   "meaning": "(빵·과자 등을) 굽다"
   },
   {
    "group": "silent e words 1",
@@ -31,7 +34,8 @@
    "word": "cake",
    "img": "img/04.webp",
    "audio": "audio/p010.mp3",
-   "wordAudio": "audio/p009.mp3"
+   "wordAudio": "audio/p009.mp3",
+   "meaning": "케이크"
   },
   {
    "group": "silent e words 1",
@@ -39,7 +43,8 @@
    "word": "late",
    "img": "img/05.webp",
    "audio": "audio/p012.mp3",
-   "wordAudio": "audio/p011.mp3"
+   "wordAudio": "audio/p011.mp3",
+   "meaning": "늦은, 지각한"
   },
   {
    "group": "silent e words 1",
@@ -47,7 +52,8 @@
    "word": "made",
    "img": "img/06.webp",
    "audio": "audio/p014.mp3",
-   "wordAudio": "audio/p013.mp3"
+   "wordAudio": "audio/p013.mp3",
+   "meaning": "만들었다"
   },
   {
    "group": "silent e words 2",
@@ -55,7 +61,8 @@
    "word": "same",
    "img": "img/07.webp",
    "audio": "audio/p019.mp3",
-   "wordAudio": "audio/p018.mp3"
+   "wordAudio": "audio/p018.mp3",
+   "meaning": "같은, 똑같은"
   },
   {
    "group": "silent e words 2",
@@ -63,7 +70,8 @@
    "word": "cape",
    "img": "img/08.webp",
    "audio": "audio/p021.mp3",
-   "wordAudio": "audio/p020.mp3"
+   "wordAudio": "audio/p020.mp3",
+   "meaning": "망토"
   },
   {
    "group": "silent e words 2",
@@ -71,7 +79,8 @@
    "word": "rake",
    "img": "img/09.webp",
    "audio": "audio/p023.mp3",
-   "wordAudio": "audio/p022.mp3"
+   "wordAudio": "audio/p022.mp3",
+   "meaning": "갈퀴"
   },
   {
    "group": "silent e words 2",
@@ -79,7 +88,8 @@
    "word": "cage",
    "img": "img/10.webp",
    "audio": "audio/p025.mp3",
-   "wordAudio": "audio/p024.mp3"
+   "wordAudio": "audio/p024.mp3",
+   "meaning": "새장"
   },
   {
    "group": "silent e words 2",
@@ -87,7 +97,8 @@
    "word": "lake",
    "img": "img/11.webp",
    "audio": "audio/p027.mp3",
-   "wordAudio": "audio/p026.mp3"
+   "wordAudio": "audio/p026.mp3",
+   "meaning": "호수"
   },
   {
    "group": "silent e words 2",
@@ -95,7 +106,8 @@
    "word": "save",
    "img": "img/12.webp",
    "audio": "audio/p029.mp3",
-   "wordAudio": "audio/p028.mp3"
+   "wordAudio": "audio/p028.mp3",
+   "meaning": "구하다, 구조하다"
   },
   {
    "group": "silent e words 3",
@@ -103,7 +115,8 @@
    "word": "cave",
    "img": "img/13.webp",
    "audio": "audio/p034.mp3",
-   "wordAudio": "audio/p033.mp3"
+   "wordAudio": "audio/p033.mp3",
+   "meaning": "동굴"
   },
   {
    "group": "silent e words 3",
@@ -111,7 +124,8 @@
    "word": "vase",
    "img": "img/14.webp",
    "audio": "audio/p036.mp3",
-   "wordAudio": "audio/p035.mp3"
+   "wordAudio": "audio/p035.mp3",
+   "meaning": "꽃병"
   },
   {
    "group": "silent e words 3",
@@ -119,7 +133,8 @@
    "word": "mane",
    "img": "img/15.webp",
    "audio": "audio/p038.mp3",
-   "wordAudio": "audio/p037.mp3"
+   "wordAudio": "audio/p037.mp3",
+   "meaning": "(사자 등 동물의) 갈기"
   },
   {
    "group": "silent e words 3",
@@ -127,7 +142,8 @@
    "word": "plane",
    "img": "img/16.webp",
    "audio": "audio/p040.mp3",
-   "wordAudio": "audio/p039.mp3"
+   "wordAudio": "audio/p039.mp3",
+   "meaning": "비행기"
   },
   {
    "group": "silent e words 3",
@@ -135,7 +151,8 @@
    "word": "shade",
    "img": "img/17.webp",
    "audio": "audio/p042.mp3",
-   "wordAudio": "audio/p041.mp3"
+   "wordAudio": "audio/p041.mp3",
+   "meaning": "그늘"
   },
   {
    "group": "silent e words 3",
@@ -143,7 +160,8 @@
    "word": "shake",
    "img": "img/18.webp",
    "audio": "audio/p044.mp3",
-   "wordAudio": "audio/p043.mp3"
+   "wordAudio": "audio/p043.mp3",
+   "meaning": "셰이크 (음료)"
   },
   {
    "group": "silent e words 4",
@@ -151,7 +169,8 @@
    "word": "cute",
    "img": "img/19.webp",
    "audio": "audio/p049.mp3",
-   "wordAudio": "audio/p048.mp3"
+   "wordAudio": "audio/p048.mp3",
+   "meaning": "귀여운"
   },
   {
    "group": "silent e words 4",
@@ -159,7 +178,8 @@
    "word": "huge",
    "img": "img/20.webp",
    "audio": "audio/p051.mp3",
-   "wordAudio": "audio/p050.mp3"
+   "wordAudio": "audio/p050.mp3",
+   "meaning": "거대한"
   },
   {
    "group": "silent e words 4",
@@ -167,7 +187,8 @@
    "word": "rude",
    "img": "img/21.webp",
    "audio": "audio/p053.mp3",
-   "wordAudio": "audio/p052.mp3"
+   "wordAudio": "audio/p052.mp3",
+   "meaning": "무례한, 버릇없는"
   },
   {
    "group": "silent e words 4",
@@ -175,7 +196,8 @@
    "word": "dune",
    "img": "img/22.webp",
    "audio": "audio/p055.mp3",
-   "wordAudio": "audio/p054.mp3"
+   "wordAudio": "audio/p054.mp3",
+   "meaning": "모래언덕"
   },
   {
    "group": "silent e words 4",
@@ -183,7 +205,8 @@
    "word": "fume",
    "img": "img/23.webp",
    "audio": "audio/p057.mp3",
-   "wordAudio": "audio/p056.mp3"
+   "wordAudio": "audio/p056.mp3",
+   "meaning": "몹시 화를 내다, 씩씩거리다"
   },
   {
    "group": "silent e words 4",
@@ -191,7 +214,8 @@
    "word": "flute",
    "img": "img/24.webp",
    "audio": "audio/p059.mp3",
-   "wordAudio": "audio/p058.mp3"
+   "wordAudio": "audio/p058.mp3",
+   "meaning": "플루트"
   },
   {
    "group": "silent e words 5",
@@ -199,7 +223,8 @@
    "word": "kite",
    "img": "img/25.webp",
    "audio": "audio/p064.mp3",
-   "wordAudio": "audio/p063.mp3"
+   "wordAudio": "audio/p063.mp3",
+   "meaning": "연"
   },
   {
    "group": "silent e words 5",
@@ -207,7 +232,8 @@
    "word": "bike",
    "img": "img/26.webp",
    "audio": "audio/p066.mp3",
-   "wordAudio": "audio/p065.mp3"
+   "wordAudio": "audio/p065.mp3",
+   "meaning": "자전거"
   },
   {
    "group": "silent e words 5",
@@ -215,7 +241,8 @@
    "word": "pipe",
    "img": "img/27.webp",
    "audio": "audio/p068.mp3",
-   "wordAudio": "audio/p067.mp3"
+   "wordAudio": "audio/p067.mp3",
+   "meaning": "파이프"
   },
   {
    "group": "silent e words 5",
@@ -223,7 +250,8 @@
    "word": "hike",
    "img": "img/28.webp",
    "audio": "audio/p070.mp3",
-   "wordAudio": "audio/p069.mp3"
+   "wordAudio": "audio/p069.mp3",
+   "meaning": "도보 여행"
   },
   {
    "group": "silent e words 5",
@@ -231,7 +259,8 @@
    "word": "dive",
    "img": "img/29.webp",
    "audio": "audio/p072.mp3",
-   "wordAudio": "audio/p071.mp3"
+   "wordAudio": "audio/p071.mp3",
+   "meaning": "다이빙하다, 물속으로 뛰어들다"
   },
   {
    "group": "silent e words 5",
@@ -239,7 +268,8 @@
    "word": "like",
    "img": "img/30.webp",
    "audio": "audio/p074.mp3",
-   "wordAudio": "audio/p073.mp3"
+   "wordAudio": "audio/p073.mp3",
+   "meaning": "좋아하다"
   },
   {
    "group": "silent e words 6",
@@ -247,7 +277,8 @@
    "word": "wipe",
    "img": "img/31.webp",
    "audio": "audio/p079.mp3",
-   "wordAudio": "audio/p078.mp3"
+   "wordAudio": "audio/p078.mp3",
+   "meaning": "닦다, 훔치다"
   },
   {
    "group": "silent e words 6",
@@ -255,7 +286,8 @@
    "word": "dime",
    "img": "img/32.webp",
    "audio": "audio/p081.mp3",
-   "wordAudio": "audio/p080.mp3"
+   "wordAudio": "audio/p080.mp3",
+   "meaning": "10센트짜리 동전"
   },
   {
    "group": "silent e words 6",
@@ -263,7 +295,8 @@
    "word": "mice",
    "img": "img/33.webp",
    "audio": "audio/p083.mp3",
-   "wordAudio": "audio/p082.mp3"
+   "wordAudio": "audio/p082.mp3",
+   "meaning": "쥐들 (mouse의 복수형)"
   },
   {
    "group": "silent e words 6",
@@ -271,7 +304,8 @@
    "word": "ride",
    "img": "img/34.webp",
    "audio": "audio/p085.mp3",
-   "wordAudio": "audio/p084.mp3"
+   "wordAudio": "audio/p084.mp3",
+   "meaning": "타다 (차를 타고 가다)"
   },
   {
    "group": "silent e words 6",
@@ -279,7 +313,8 @@
    "word": "spice",
    "img": "img/35.webp",
    "audio": "audio/p087.mp3",
-   "wordAudio": "audio/p086.mp3"
+   "wordAudio": "audio/p086.mp3",
+   "meaning": "향신료"
   },
   {
    "group": "silent e words 6",
@@ -287,7 +322,8 @@
    "word": "slide",
    "img": "img/36.webp",
    "audio": "audio/p089.mp3",
-   "wordAudio": "audio/p088.mp3"
+   "wordAudio": "audio/p088.mp3",
+   "meaning": "미끄러지다, 미끄럼을 타다"
   },
   {
    "group": "silent e words 7",
@@ -295,7 +331,8 @@
    "word": "hole",
    "img": "img/37.webp",
    "audio": "audio/p094.mp3",
-   "wordAudio": "audio/p093.mp3"
+   "wordAudio": "audio/p093.mp3",
+   "meaning": "구멍"
   },
   {
    "group": "silent e words 7",
@@ -303,7 +340,8 @@
    "word": "cone",
    "img": "img/38.webp",
    "audio": "audio/p096.mp3",
-   "wordAudio": "audio/p095.mp3"
+   "wordAudio": "audio/p095.mp3",
+   "meaning": "아이스크림 콘 (원뿔 모양 과자)"
   },
   {
    "group": "silent e words 7",
@@ -311,7 +349,8 @@
    "word": "rope",
    "img": "img/39.webp",
    "audio": "audio/p098.mp3",
-   "wordAudio": "audio/p097.mp3"
+   "wordAudio": "audio/p097.mp3",
+   "meaning": "밧줄"
   },
   {
    "group": "silent e words 7",
@@ -319,7 +358,8 @@
    "word": "nose",
    "img": "img/40.webp",
    "audio": "audio/p100.mp3",
-   "wordAudio": "audio/p099.mp3"
+   "wordAudio": "audio/p099.mp3",
+   "meaning": "코"
   },
   {
    "group": "silent e words 7",
@@ -327,7 +367,8 @@
    "word": "stone",
    "img": "img/41.webp",
    "audio": "audio/p102.mp3",
-   "wordAudio": "audio/p101.mp3"
+   "wordAudio": "audio/p101.mp3",
+   "meaning": "돌, 바위"
   },
   {
    "group": "silent e words 7",
@@ -335,7 +376,8 @@
    "word": "smoke",
    "img": "img/42.webp",
    "audio": "audio/p104.mp3",
-   "wordAudio": "audio/p103.mp3"
+   "wordAudio": "audio/p103.mp3",
+   "meaning": "연기"
   },
   {
    "group": "silent e words 8",
@@ -343,7 +385,8 @@
    "word": "home",
    "img": "img/43.webp",
    "audio": "audio/p109.mp3",
-   "wordAudio": "audio/p108.mp3"
+   "wordAudio": "audio/p108.mp3",
+   "meaning": "집"
   },
   {
    "group": "silent e words 8",
@@ -351,7 +394,8 @@
    "word": "hose",
    "img": "img/44.webp",
    "audio": "audio/p111.mp3",
-   "wordAudio": "audio/p110.mp3"
+   "wordAudio": "audio/p110.mp3",
+   "meaning": "호스 (물 호스)"
   },
   {
    "group": "silent e words 8",
@@ -359,7 +403,8 @@
    "word": "doze",
    "img": "img/45.webp",
    "audio": "audio/p113.mp3",
-   "wordAudio": "audio/p112.mp3"
+   "wordAudio": "audio/p112.mp3",
+   "meaning": "졸다, 선잠을 자다"
   },
   {
    "group": "silent e words 8",
@@ -367,7 +412,8 @@
    "word": "drove",
    "img": "img/46.webp",
    "audio": "audio/p115.mp3",
-   "wordAudio": "audio/p114.mp3"
+   "wordAudio": "audio/p114.mp3",
+   "meaning": "운전했다 (drive의 과거형)"
   },
   {
    "group": "silent e words 8",
@@ -375,7 +421,8 @@
    "word": "froze",
    "img": "img/47.webp",
    "audio": "audio/p117.mp3",
-   "wordAudio": "audio/p116.mp3"
+   "wordAudio": "audio/p116.mp3",
+   "meaning": "얼었다 (freeze의 과거형)"
   },
   {
    "group": "silent e words 8",
@@ -383,7 +430,8 @@
    "word": "stove",
    "img": "img/48.webp",
    "audio": "audio/p119.mp3",
-   "wordAudio": "audio/p118.mp3"
+   "wordAudio": "audio/p118.mp3",
+   "meaning": "가스레인지, 난로"
   }
  ]
 }

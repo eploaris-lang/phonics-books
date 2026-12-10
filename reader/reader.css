@@ -118,3 +118,7 @@
   .home-btn { text-decoration: none; font-size: 18px; line-height: 1; padding: 4px 6px; border-radius: 10px; background: #fff; border: 2px solid #fdba74; }
   .shelf-link { margin-top: 14px; color: #94a3b8; font-size: 14px; text-decoration: none; }
   .load-msg { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #fff; background: #0f172a; z-index: 60; padding: 24px; text-align: center; line-height: 1.6; }
+  .meaning { margin-top: 8px; font-size: 19px; font-weight: 700; color: #334155; line-height: 1.35; word-break: keep-all; }
+  .meaning:empty { display: none; }
+  .meaning b { font-family: 'Andika', sans-serif; color: #e11d48; margin-right: 6px; }
+  @media (max-height: 640px) { .meaning { font-size: 16px; margin-top: 4px; } }

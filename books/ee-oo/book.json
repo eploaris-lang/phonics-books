@@ -7,7 +7,8 @@
    "word": "bee",
    "img": "img/01.webp",
    "audio": "audio/p004.mp3",
-   "wordAudio": "audio/p003.mp3"
+   "wordAudio": "audio/p003.mp3",
+   "meaning": "벌, 꿀벌"
   },
   {
    "group": "ee words 1",
@@ -15,7 +16,8 @@
    "word": "feet",
    "img": "img/02.webp",
    "audio": "audio/p006.mp3",
-   "wordAudio": "audio/p005.mp3"
+   "wordAudio": "audio/p005.mp3",
+   "meaning": "발 (foot의 복수형)"
   },
   {
    "group": "ee words 1",
@@ -23,7 +25,8 @@
    "word": "beet",
    "img": "img/03.webp",
    "audio": "audio/p008.mp3",
-   "wordAudio": "audio/p007.mp3"
+   "wordAudio": "audio/p007.mp3",
+   "meaning": "비트 (뿌리채소)"
   },
   {
    "group": "ee words 1",
@@ -31,7 +34,8 @@
    "word": "feed",
    "img": "img/04.webp",
    "audio": "audio/p010.mp3",
-   "wordAudio": "audio/p009.mp3"
+   "wordAudio": "audio/p009.mp3",
+   "meaning": "먹이를 주다"
   },
   {
    "group": "ee words 1",
@@ -39,7 +43,8 @@
    "word": "seed",
    "img": "img/05.webp",
    "audio": "audio/p012.mp3",
-   "wordAudio": "audio/p011.mp3"
+   "wordAudio": "audio/p011.mp3",
+   "meaning": "씨앗"
   },
   {
    "group": "ee words 1",
@@ -47,7 +52,8 @@
    "word": "teeth",
    "img": "img/06.webp",
    "audio": "audio/p014.mp3",
-   "wordAudio": "audio/p013.mp3"
+   "wordAudio": "audio/p013.mp3",
+   "meaning": "이, 치아 (tooth의 복수형)"
   },
   {
    "group": "ee words 2",
@@ -55,7 +61,8 @@
    "word": "peel",
    "img": "img/07.webp",
    "audio": "audio/p019.mp3",
-   "wordAudio": "audio/p018.mp3"
+   "wordAudio": "audio/p018.mp3",
+   "meaning": "껍질을 벗기다"
   },
   {
    "group": "ee words 2",
@@ -63,7 +70,8 @@
    "word": "deep",
    "img": "img/08.webp",
    "audio": "audio/p021.mp3",
-   "wordAudio": "audio/p020.mp3"
+   "wordAudio": "audio/p020.mp3",
+   "meaning": "깊은 곳, 깊은 물"
   },
   {
    "group": "ee words 2",
@@ -71,7 +79,8 @@
    "word": "meet",
    "img": "img/09.webp",
    "audio": "audio/p023.mp3",
-   "wordAudio": "audio/p022.mp3"
+   "wordAudio": "audio/p022.mp3",
+   "meaning": "만나다"
   },
   {
    "group": "ee words 2",
@@ -79,7 +88,8 @@
    "word": "weed",
    "img": "img/10.webp",
    "audio": "audio/p025.mp3",
-   "wordAudio": "audio/p024.mp3"
+   "wordAudio": "audio/p024.mp3",
+   "meaning": "잡초"
   },
   {
    "group": "ee words 2",
@@ -87,7 +97,8 @@
    "word": "tree",
    "img": "img/11.webp",
    "audio": "audio/p027.mp3",
-   "wordAudio": "audio/p026.mp3"
+   "wordAudio": "audio/p026.mp3",
+   "meaning": "나무"
   },
   {
    "group": "ee words 2",
@@ -95,7 +106,8 @@
    "word": "green",
    "img": "img/12.webp",
    "audio": "audio/p029.mp3",
-   "wordAudio": "audio/p028.mp3"
+   "wordAudio": "audio/p028.mp3",
+   "meaning": "초록색의, 녹색의"
   },
   {
    "group": "ee words 3",
@@ -103,7 +115,8 @@
    "word": "steep",
    "img": "img/13.webp",
    "audio": "audio/p034.mp3",
-   "wordAudio": "audio/p033.mp3"
+   "wordAudio": "audio/p033.mp3",
+   "meaning": "가파른"
   },
   {
    "group": "ee words 3",
@@ -111,7 +124,8 @@
    "word": "sheep",
    "img": "img/14.webp",
    "audio": "audio/p036.mp3",
-   "wordAudio": "audio/p035.mp3"
+   "wordAudio": "audio/p035.mp3",
+   "meaning": "양"
   },
   {
    "group": "ee words 3",
@@ -119,7 +133,8 @@
    "word": "cheep",
    "img": "img/15.webp",
    "audio": "audio/p038.mp3",
-   "wordAudio": "audio/p037.mp3"
+   "wordAudio": "audio/p037.mp3",
+   "meaning": "삐약삐약 울다"
   },
   {
    "group": "ee words 3",
@@ -127,7 +142,8 @@
    "word": "wheel",
    "img": "img/16.webp",
    "audio": "audio/p040.mp3",
-   "wordAudio": "audio/p039.mp3"
+   "wordAudio": "audio/p039.mp3",
+   "meaning": "바퀴"
   },
   {
    "group": "ee words 3",
@@ -135,7 +151,8 @@
    "word": "queen",
    "img": "img/17.webp",
    "audio": "audio/p044.mp3",
-   "wordAudio": "audio/p043.mp3"
+   "wordAudio": "audio/p043.mp3",
+   "meaning": "여왕"
   },
   {
    "group": "ee words 3",
@@ -143,7 +160,8 @@
    "word": "sweep",
    "img": "img/18.webp",
    "audio": "audio/p042.mp3",
-   "wordAudio": "audio/p041.mp3"
+   "wordAudio": "audio/p041.mp3",
+   "meaning": "쓸다, 빗자루질하다"
   },
   {
    "group": "oo words 1",
@@ -151,7 +169,8 @@
    "word": "moon",
    "img": "img/19.webp",
    "audio": "audio/p049.mp3",
-   "wordAudio": "audio/p048.mp3"
+   "wordAudio": "audio/p048.mp3",
+   "meaning": "달"
   },
   {
    "group": "oo words 1",
@@ -159,7 +178,8 @@
    "word": "zoo",
    "img": "img/20.webp",
    "audio": "audio/p051.mp3",
-   "wordAudio": "audio/p050.mp3"
+   "wordAudio": "audio/p050.mp3",
+   "meaning": "동물원"
   },
   {
    "group": "oo words 1",
@@ -167,7 +187,8 @@
    "word": "zoom",
    "img": "img/21.webp",
    "audio": "audio/p053.mp3",
-   "wordAudio": "audio/p052.mp3"
+   "wordAudio": "audio/p052.mp3",
+   "meaning": "쌩 하고 빠르게 날아가다(이동하다)"
   },
   {
    "group": "oo words 1",
@@ -175,7 +196,8 @@
    "word": "food",
    "img": "img/22.webp",
    "audio": "audio/p055.mp3",
-   "wordAudio": "audio/p054.mp3"
+   "wordAudio": "audio/p054.mp3",
+   "meaning": "음식"
   },
   {
    "group": "oo words 1",
@@ -183,7 +205,8 @@
    "word": "boot",
    "img": "img/23.webp",
    "audio": "audio/p057.mp3",
-   "wordAudio": "audio/p056.mp3"
+   "wordAudio": "audio/p056.mp3",
+   "meaning": "부츠"
   },
   {
    "group": "oo words 1",
@@ -191,7 +214,8 @@
    "word": "roof",
    "img": "img/24.webp",
    "audio": "audio/p059.mp3",
-   "wordAudio": "audio/p058.mp3"
+   "wordAudio": "audio/p058.mp3",
+   "meaning": "지붕"
   },
   {
    "group": "oo words 2",
@@ -199,7 +223,8 @@
    "word": "soon",
    "img": "img/25.webp",
    "audio": "audio/p064.mp3",
-   "wordAudio": "audio/p063.mp3"
+   "wordAudio": "audio/p063.mp3",
+   "meaning": "곧, 머지않아"
   },
   {
    "group": "oo words 2",
@@ -207,7 +232,8 @@
    "word": "pool",
    "img": "img/26.webp",
    "audio": "audio/p066.mp3",
-   "wordAudio": "audio/p065.mp3"
+   "wordAudio": "audio/p065.mp3",
+   "meaning": "수영장"
   },
   {
    "group": "oo words 2",
@@ -215,7 +241,8 @@
    "word": "mood",
    "img": "img/27.webp",
    "audio": "audio/p068.mp3",
-   "wordAudio": "audio/p067.mp3"
+   "wordAudio": "audio/p067.mp3",
+   "meaning": "기분"
   },
   {
    "group": "oo words 2",
@@ -223,7 +250,8 @@
    "word": "boom",
    "img": "img/28.webp",
    "audio": "audio/p070.mp3",
-   "wordAudio": "audio/p069.mp3"
+   "wordAudio": "audio/p069.mp3",
+   "meaning": "쾅 하는 소리, 굉음"
   },
   {
    "group": "oo words 2",
@@ -231,7 +259,8 @@
    "word": "tool",
    "img": "img/29.webp",
    "audio": "audio/p072.mp3",
-   "wordAudio": "audio/p071.mp3"
+   "wordAudio": "audio/p071.mp3",
+   "meaning": "도구"
   },
   {
    "group": "oo words 2",
@@ -239,7 +268,8 @@
    "word": "spoon",
    "img": "img/30.webp",
    "audio": "audio/p074.mp3",
-   "wordAudio": "audio/p073.mp3"
+   "wordAudio": "audio/p073.mp3",
+   "meaning": "숟가락"
   },
   {
    "group": "oo words 3",
@@ -247,7 +277,8 @@
    "word": "hook",
    "img": "img/31.webp",
    "audio": "audio/p079.mp3",
-   "wordAudio": "audio/p078.mp3"
+   "wordAudio": "audio/p078.mp3",
+   "meaning": "낚싯바늘, 갈고리"
   },
   {
    "group": "oo words 3",
@@ -255,7 +286,8 @@
    "word": "book",
    "img": "img/32.webp",
    "audio": "audio/p081.mp3",
-   "wordAudio": "audio/p080.mp3"
+   "wordAudio": "audio/p080.mp3",
+   "meaning": "책"
   },
   {
    "group": "oo words 3",
@@ -263,7 +295,8 @@
    "word": "cook",
    "img": "img/33.webp",
    "audio": "audio/p083.mp3",
-   "wordAudio": "audio/p082.mp3"
+   "wordAudio": "audio/p082.mp3",
+   "meaning": "요리사"
   },
   {
    "group": "oo words 3",
@@ -271,7 +304,8 @@
    "word": "wood",
    "img": "img/34.webp",
    "audio": "audio/p085.mp3",
-   "wordAudio": "audio/p084.mp3"
+   "wordAudio": "audio/p084.mp3",
+   "meaning": "숲, 작은 숲"
   },
   {
    "group": "oo words 3",
@@ -279,7 +313,8 @@
    "word": "foot",
    "img": "img/35.webp",
    "audio": "audio/p087.mp3",
-   "wordAudio": "audio/p086.mp3"
+   "wordAudio": "audio/p086.mp3",
+   "meaning": "발"
   },
   {
    "group": "oo words 3",
@@ -287,7 +322,8 @@
    "word": "shook",
    "img": "img/36.webp",
    "audio": "audio/p089.mp3",
-   "wordAudio": "audio/p088.mp3"
+   "wordAudio": "audio/p088.mp3",
+   "meaning": "흔들었다, 털었다"
   }
  ]
 }

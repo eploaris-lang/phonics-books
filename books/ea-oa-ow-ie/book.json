@@ -7,7 +7,8 @@
    "word": "piece",
    "img": "img/01.webp",
    "audio": "audio/p004.mp3",
-   "wordAudio": "audio/p003.mp3"
+   "wordAudio": "audio/p003.mp3",
+   "meaning": "조각"
   },
   {
    "group": "ie words",
@@ -15,7 +16,8 @@
    "word": "chief",
    "img": "img/02.webp",
    "audio": "audio/p006.mp3",
-   "wordAudio": "audio/p005.mp3"
+   "wordAudio": "audio/p005.mp3",
+   "meaning": "추장, 우두머리, 대장"
   },
   {
    "group": "ie words",
@@ -23,7 +25,8 @@
    "word": "niece",
    "img": "img/03.webp",
    "audio": "audio/p008.mp3",
-   "wordAudio": "audio/p007.mp3"
+   "wordAudio": "audio/p007.mp3",
+   "meaning": "여자 조카"
   },
   {
    "group": "ie words",
@@ -31,7 +34,8 @@
    "word": "pier",
    "img": "img/04.webp",
    "audio": "audio/p010.mp3",
-   "wordAudio": "audio/p009.mp3"
+   "wordAudio": "audio/p009.mp3",
+   "meaning": "부두"
   },
   {
    "group": "ie words",
@@ -39,7 +43,8 @@
    "word": "thief",
    "img": "img/05.webp",
    "audio": "audio/p012.mp3",
-   "wordAudio": "audio/p011.mp3"
+   "wordAudio": "audio/p011.mp3",
+   "meaning": "도둑"
   },
   {
    "group": "ie words",
@@ -47,7 +52,8 @@
    "word": "field",
    "img": "img/06.webp",
    "audio": "audio/p014.mp3",
-   "wordAudio": "audio/p013.mp3"
+   "wordAudio": "audio/p013.mp3",
+   "meaning": "들판, 경기장"
   },
   {
    "group": "ea words 1",
@@ -55,7 +61,8 @@
    "word": "tea",
    "img": "img/07.webp",
    "audio": "audio/p019.mp3",
-   "wordAudio": "audio/p018.mp3"
+   "wordAudio": "audio/p018.mp3",
+   "meaning": "차, 홍차"
   },
   {
    "group": "ea words 1",
@@ -63,7 +70,8 @@
    "word": "sea",
    "img": "img/08.webp",
    "audio": "audio/p021.mp3",
-   "wordAudio": "audio/p020.mp3"
+   "wordAudio": "audio/p020.mp3",
+   "meaning": "바다"
   },
   {
    "group": "ea words 1",
@@ -71,7 +79,8 @@
    "word": "meal",
    "img": "img/09.webp",
    "audio": "audio/p023.mp3",
-   "wordAudio": "audio/p022.mp3"
+   "wordAudio": "audio/p022.mp3",
+   "meaning": "식사"
   },
   {
    "group": "ea words 1",
@@ -79,7 +88,8 @@
    "word": "leak",
    "img": "img/10.webp",
    "audio": "audio/p025.mp3",
-   "wordAudio": "audio/p024.mp3"
+   "wordAudio": "audio/p024.mp3",
+   "meaning": "새는 곳"
   },
   {
    "group": "ea words 1",
@@ -87,7 +97,8 @@
    "word": "beat",
    "img": "img/11.webp",
    "audio": "audio/p027.mp3",
-   "wordAudio": "audio/p026.mp3"
+   "wordAudio": "audio/p026.mp3",
+   "meaning": "치다, 두드리다"
   },
   {
    "group": "ea words 1",
@@ -95,7 +106,8 @@
    "word": "seal",
    "img": "img/12.webp",
    "audio": "audio/p029.mp3",
-   "wordAudio": "audio/p028.mp3"
+   "wordAudio": "audio/p028.mp3",
+   "meaning": "물개"
   },
   {
    "group": "ea words 2",
@@ -103,7 +115,8 @@
    "word": "neat",
    "img": "img/13.webp",
    "audio": "audio/p034.mp3",
-   "wordAudio": "audio/p033.mp3"
+   "wordAudio": "audio/p033.mp3",
+   "meaning": "깔끔한, 정돈된, 단정한"
   },
   {
    "group": "ea words 2",
@@ -111,7 +124,8 @@
    "word": "meat",
    "img": "img/14.webp",
    "audio": "audio/p036.mp3",
-   "wordAudio": "audio/p035.mp3"
+   "wordAudio": "audio/p035.mp3",
+   "meaning": "고기"
   },
   {
    "group": "ea words 2",
@@ -119,7 +133,8 @@
    "word": "seat",
    "img": "img/15.webp",
    "audio": "audio/p038.mp3",
-   "wordAudio": "audio/p037.mp3"
+   "wordAudio": "audio/p037.mp3",
+   "meaning": "자리, 좌석"
   },
   {
    "group": "ea words 2",
@@ -127,7 +142,8 @@
    "word": "weak",
    "img": "img/16.webp",
    "audio": "audio/p040.mp3",
-   "wordAudio": "audio/p039.mp3"
+   "wordAudio": "audio/p039.mp3",
+   "meaning": "약한, 힘없는"
   },
   {
    "group": "ea words 2",
@@ -135,7 +151,8 @@
    "word": "leap",
    "img": "img/17.webp",
    "audio": "audio/p042.mp3",
-   "wordAudio": "audio/p041.mp3"
+   "wordAudio": "audio/p041.mp3",
+   "meaning": "뛰어오르다, 펄쩍 뛰다"
   },
   {
    "group": "ea words 2",
@@ -143,7 +160,8 @@
    "word": "steal",
    "img": "img/18.webp",
    "audio": "audio/p044.mp3",
-   "wordAudio": "audio/p043.mp3"
+   "wordAudio": "audio/p043.mp3",
+   "meaning": "훔치다, 몰래 가져가다"
   },
   {
    "group": "ea words 3",
@@ -151,7 +169,8 @@
    "word": "beach",
    "img": "img/19.webp",
    "audio": "audio/p049.mp3",
-   "wordAudio": "audio/p048.mp3"
+   "wordAudio": "audio/p048.mp3",
+   "meaning": "해변"
   },
   {
    "group": "ea words 3",
@@ -159,7 +178,8 @@
    "word": "treat",
    "img": "img/20.webp",
    "audio": "audio/p051.mp3",
-   "wordAudio": "audio/p050.mp3"
+   "wordAudio": "audio/p050.mp3",
+   "meaning": "특별한 먹거리, 간식"
   },
   {
    "group": "ea words 3",
@@ -167,7 +187,8 @@
    "word": "peach",
    "img": "img/21.webp",
    "audio": "audio/p053.mp3",
-   "wordAudio": "audio/p052.mp3"
+   "wordAudio": "audio/p052.mp3",
+   "meaning": "복숭아"
   },
   {
    "group": "ea words 3",
@@ -175,7 +196,8 @@
    "word": "steam",
    "img": "img/22.webp",
    "audio": "audio/p055.mp3",
-   "wordAudio": "audio/p054.mp3"
+   "wordAudio": "audio/p054.mp3",
+   "meaning": "수증기"
   },
   {
    "group": "ea words 3",
@@ -183,7 +205,8 @@
    "word": "clean",
    "img": "img/23.webp",
    "audio": "audio/p057.mp3",
-   "wordAudio": "audio/p056.mp3"
+   "wordAudio": "audio/p056.mp3",
+   "meaning": "청소하다, 깨끗이 닦다"
   },
   {
    "group": "ea words 3",
@@ -191,7 +214,8 @@
    "word": "dream",
    "img": "img/24.webp",
    "audio": "audio/p059.mp3",
-   "wordAudio": "audio/p058.mp3"
+   "wordAudio": "audio/p058.mp3",
+   "meaning": "꿈을 꾸다"
   },
   {
    "group": "oa words 1",
@@ -199,7 +223,8 @@
    "word": "road",
    "img": "img/25.webp",
    "audio": "audio/p064.mp3",
-   "wordAudio": "audio/p063.mp3"
+   "wordAudio": "audio/p063.mp3",
+   "meaning": "도로"
   },
   {
    "group": "oa words 1",
@@ -207,7 +232,8 @@
    "word": "boat",
    "img": "img/26.webp",
    "audio": "audio/p066.mp3",
-   "wordAudio": "audio/p065.mp3"
+   "wordAudio": "audio/p065.mp3",
+   "meaning": "배, 보트"
   },
   {
    "group": "oa words 1",
@@ -215,7 +241,8 @@
    "word": "coat",
    "img": "img/27.webp",
    "audio": "audio/p068.mp3",
-   "wordAudio": "audio/p067.mp3"
+   "wordAudio": "audio/p067.mp3",
+   "meaning": "코트"
   },
   {
    "group": "oa words 1",
@@ -223,7 +250,8 @@
    "word": "toad",
    "img": "img/28.webp",
    "audio": "audio/p070.mp3",
-   "wordAudio": "audio/p069.mp3"
+   "wordAudio": "audio/p069.mp3",
+   "meaning": "두꺼비"
   },
   {
    "group": "oa words 1",
@@ -231,7 +259,8 @@
    "word": "loaf",
    "img": "img/29.webp",
    "audio": "audio/p072.mp3",
-   "wordAudio": "audio/p071.mp3"
+   "wordAudio": "audio/p071.mp3",
+   "meaning": "빵 한 덩어리"
   },
   {
    "group": "oa words 1",
@@ -239,7 +268,8 @@
    "word": "moat",
    "img": "img/30.webp",
    "audio": "audio/p074.mp3",
-   "wordAudio": "audio/p073.mp3"
+   "wordAudio": "audio/p073.mp3",
+   "meaning": "해자 (성 주위에 판 못)"
   },
   {
    "group": "oa words 2",
@@ -247,7 +277,8 @@
    "word": "goal",
    "img": "img/31.webp",
    "audio": "audio/p079.mp3",
-   "wordAudio": "audio/p078.mp3"
+   "wordAudio": "audio/p078.mp3",
+   "meaning": "골, 득점"
   },
   {
    "group": "oa words 2",
@@ -255,7 +286,8 @@
    "word": "soap",
    "img": "img/32.webp",
    "audio": "audio/p081.mp3",
-   "wordAudio": "audio/p080.mp3"
+   "wordAudio": "audio/p080.mp3",
+   "meaning": "비누"
   },
   {
    "group": "oa words 2",
@@ -263,7 +295,8 @@
    "word": "load",
    "img": "img/33.webp",
    "audio": "audio/p083.mp3",
-   "wordAudio": "audio/p082.mp3"
+   "wordAudio": "audio/p082.mp3",
+   "meaning": "짐, 화물"
   },
   {
    "group": "oa words 2",
@@ -271,7 +304,8 @@
    "word": "coal",
    "img": "img/34.webp",
    "audio": "audio/p085.mp3",
-   "wordAudio": "audio/p084.mp3"
+   "wordAudio": "audio/p084.mp3",
+   "meaning": "석탄, 숯불"
   },
   {
    "group": "oa words 2",
@@ -279,7 +313,8 @@
    "word": "float",
    "img": "img/35.webp",
    "audio": "audio/p087.mp3",
-   "wordAudio": "audio/p086.mp3"
+   "wordAudio": "audio/p086.mp3",
+   "meaning": "물에 뜨다, 둥둥 뜨다"
   },
   {
    "group": "oa words 2",
@@ -287,7 +322,8 @@
    "word": "coach",
    "img": "img/36.webp",
    "audio": "audio/p089.mp3",
-   "wordAudio": "audio/p088.mp3"
+   "wordAudio": "audio/p088.mp3",
+   "meaning": "코치, 감독"
   },
   {
    "group": "ow words",
@@ -295,7 +331,8 @@
    "word": "snow",
    "img": "img/37.webp",
    "audio": "audio/p094.mp3",
-   "wordAudio": "audio/p093.mp3"
+   "wordAudio": "audio/p093.mp3",
+   "meaning": "눈"
   },
   {
    "group": "ow words",
@@ -303,7 +340,8 @@
    "word": "show",
    "img": "img/38.webp",
    "audio": "audio/p096.mp3",
-   "wordAudio": "audio/p095.mp3"
+   "wordAudio": "audio/p095.mp3",
+   "meaning": "쇼, 방송 프로그램, 공연"
   },
   {
    "group": "ow words",
@@ -311,7 +349,8 @@
    "word": "tow",
    "img": "img/39.webp",
    "audio": "audio/p098.mp3",
-   "wordAudio": "audio/p097.mp3"
+   "wordAudio": "audio/p097.mp3",
+   "meaning": "견인하다, 끌다"
   },
   {
    "group": "ow words",
@@ -319,7 +358,8 @@
    "word": "glow",
    "img": "img/40.webp",
    "audio": "audio/p100.mp3",
-   "wordAudio": "audio/p099.mp3"
+   "wordAudio": "audio/p099.mp3",
+   "meaning": "빛나다, 은은히 빛나다"
   },
   {
    "group": "ow words",
@@ -327,7 +367,8 @@
    "word": "slow",
    "img": "img/41.webp",
    "audio": "audio/p102.mp3",
-   "wordAudio": "audio/p101.mp3"
+   "wordAudio": "audio/p101.mp3",
+   "meaning": "느리게"
   },
   {
    "group": "ow words",
@@ -335,7 +376,8 @@
    "word": "blow",
    "img": "img/42.webp",
    "audio": "audio/p104.mp3",
-   "wordAudio": "audio/p103.mp3"
+   "wordAudio": "audio/p103.mp3",
+   "meaning": "불다 (blow out: 불어서 끄다)"
   }
  ]
 }

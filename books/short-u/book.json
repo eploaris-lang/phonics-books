@@ -7,7 +7,8 @@
    "word": "sun",
    "img": "img/01.webp",
    "audio": "audio/p004.mp3",
-   "wordAudio": "audio/p003.mp3"
+   "wordAudio": "audio/p003.mp3",
+   "meaning": "태양"
   },
   {
    "group": "-un family",
@@ -15,7 +16,8 @@
    "word": "gun",
    "img": "img/02.webp",
    "audio": "audio/p006.mp3",
-   "wordAudio": "audio/p005.mp3"
+   "wordAudio": "audio/p005.mp3",
+   "meaning": "총"
   },
   {
    "group": "-un family",
@@ -23,7 +25,8 @@
    "word": "bun",
    "img": "img/03.webp",
    "audio": "audio/p008.mp3",
-   "wordAudio": "audio/p007.mp3"
+   "wordAudio": "audio/p007.mp3",
+   "meaning": "둥근 빵, 핫도그용 빵"
   },
   {
    "group": "-un family",
@@ -31,7 +34,8 @@
    "word": "run",
    "img": "img/04.webp",
    "audio": "audio/p010.mp3",
-   "wordAudio": "audio/p009.mp3"
+   "wordAudio": "audio/p009.mp3",
+   "meaning": "달리다, 뛰다"
   },
   {
    "group": "-un family",
@@ -39,7 +43,8 @@
    "word": "fun",
    "img": "img/05.webp",
    "audio": "audio/p012.mp3",
-   "wordAudio": "audio/p011.mp3"
+   "wordAudio": "audio/p011.mp3",
+   "meaning": "재미"
   },
   {
    "group": "-un family",
@@ -47,7 +52,8 @@
    "word": "nun",
    "img": "img/06.webp",
    "audio": "audio/p014.mp3",
-   "wordAudio": "audio/p013.mp3"
+   "wordAudio": "audio/p013.mp3",
+   "meaning": "수녀"
   },
   {
    "group": "-ug family",
@@ -55,7 +61,8 @@
    "word": "hug",
    "img": "img/07.webp",
    "audio": "audio/p019.mp3",
-   "wordAudio": "audio/p018.mp3"
+   "wordAudio": "audio/p018.mp3",
+   "meaning": "포옹, 껴안기"
   },
   {
    "group": "-ug family",
@@ -63,7 +70,8 @@
    "word": "mug",
    "img": "img/08.webp",
    "audio": "audio/p021.mp3",
-   "wordAudio": "audio/p020.mp3"
+   "wordAudio": "audio/p020.mp3",
+   "meaning": "머그잔"
   },
   {
    "group": "-ug family",
@@ -71,7 +79,8 @@
    "word": "bug",
    "img": "img/09.webp",
    "audio": "audio/p023.mp3",
-   "wordAudio": "audio/p022.mp3"
+   "wordAudio": "audio/p022.mp3",
+   "meaning": "벌레"
   },
   {
    "group": "-ug family",
@@ -79,7 +88,8 @@
    "word": "dug",
    "img": "img/10.webp",
    "audio": "audio/p025.mp3",
-   "wordAudio": "audio/p024.mp3"
+   "wordAudio": "audio/p024.mp3",
+   "meaning": "팠다"
   },
   {
    "group": "-ug family",
@@ -87,7 +97,8 @@
    "word": "rug",
    "img": "img/11.webp",
    "audio": "audio/p027.mp3",
-   "wordAudio": "audio/p026.mp3"
+   "wordAudio": "audio/p026.mp3",
+   "meaning": "양탄자"
   },
   {
    "group": "-ug family",
@@ -95,7 +106,8 @@
    "word": "jug",
    "img": "img/12.webp",
    "audio": "audio/p029.mp3",
-   "wordAudio": "audio/p028.mp3"
+   "wordAudio": "audio/p028.mp3",
+   "meaning": "주전자"
   },
   {
    "group": "-um family",
@@ -103,7 +115,8 @@
    "word": "yum",
    "img": "img/13.webp",
    "audio": "audio/p034.mp3",
-   "wordAudio": "audio/p033.mp3"
+   "wordAudio": "audio/p033.mp3",
+   "meaning": "냠냠!, 맛있다!"
   },
   {
    "group": "-um family",
@@ -111,7 +124,8 @@
    "word": "gum",
    "img": "img/14.webp",
    "audio": "audio/p036.mp3",
-   "wordAudio": "audio/p035.mp3"
+   "wordAudio": "audio/p035.mp3",
+   "meaning": "껌 (풍선껌)"
   },
   {
    "group": "-um family",
@@ -119,7 +133,8 @@
    "word": "hum",
    "img": "img/15.webp",
    "audio": "audio/p038.mp3",
-   "wordAudio": "audio/p037.mp3"
+   "wordAudio": "audio/p037.mp3",
+   "meaning": "콧노래를 부르다, 흥얼거리다"
   },
   {
    "group": "-um family",
@@ -127,7 +142,8 @@
    "word": "chum",
    "img": "img/16.webp",
    "audio": "audio/p040.mp3",
-   "wordAudio": "audio/p039.mp3"
+   "wordAudio": "audio/p039.mp3",
+   "meaning": "단짝, 친구"
   },
   {
    "group": "-um family",
@@ -135,7 +151,8 @@
    "word": "drum",
    "img": "img/17.webp",
    "audio": "audio/p042.mp3",
-   "wordAudio": "audio/p041.mp3"
+   "wordAudio": "audio/p041.mp3",
+   "meaning": "드럼"
   },
   {
    "group": "-um family",
@@ -143,7 +160,8 @@
    "word": "plum",
    "img": "img/18.webp",
    "audio": "audio/p044.mp3",
-   "wordAudio": "audio/p043.mp3"
+   "wordAudio": "audio/p043.mp3",
+   "meaning": "자두"
   },
   {
    "group": "-ub family",
@@ -151,7 +169,8 @@
    "word": "tub",
    "img": "img/19.webp",
    "audio": "audio/p049.mp3",
-   "wordAudio": "audio/p048.mp3"
+   "wordAudio": "audio/p048.mp3",
+   "meaning": "욕조"
   },
   {
    "group": "-ub family",
@@ -159,7 +178,8 @@
    "word": "rub",
    "img": "img/20.webp",
    "audio": "audio/p051.mp3",
-   "wordAudio": "audio/p050.mp3"
+   "wordAudio": "audio/p050.mp3",
+   "meaning": "문지르다, 비비다"
   },
   {
    "group": "-ub family",
@@ -167,7 +187,8 @@
    "word": "cub",
    "img": "img/21.webp",
    "audio": "audio/p053.mp3",
-   "wordAudio": "audio/p052.mp3"
+   "wordAudio": "audio/p052.mp3",
+   "meaning": "(곰·사자·여우 등의) 새끼"
   },
   {
    "group": "-ub family",
@@ -175,7 +196,8 @@
    "word": "sub",
    "img": "img/22.webp",
    "audio": "audio/p055.mp3",
-   "wordAudio": "audio/p054.mp3"
+   "wordAudio": "audio/p054.mp3",
+   "meaning": "잠수함 서브마린 샌드위치"
   },
   {
    "group": "-ub family",
@@ -183,7 +205,8 @@
    "word": "club",
    "img": "img/23.webp",
    "audio": "audio/p057.mp3",
-   "wordAudio": "audio/p056.mp3"
+   "wordAudio": "audio/p056.mp3",
+   "meaning": "채, 방망이 클럽"
   },
   {
    "group": "-ub family",
@@ -191,7 +214,8 @@
    "word": "stub",
    "img": "img/24.webp",
    "audio": "audio/p059.mp3",
-   "wordAudio": "audio/p058.mp3"
+   "wordAudio": "audio/p058.mp3",
+   "meaning": "그루터기"
   },
   {
    "group": "-uck family",
@@ -199,7 +223,8 @@
    "word": "duck",
    "img": "img/25.webp",
    "audio": "audio/p064.mp3",
-   "wordAudio": "audio/p063.mp3"
+   "wordAudio": "audio/p063.mp3",
+   "meaning": "오리"
   },
   {
    "group": "-uck family",
@@ -207,7 +232,8 @@
    "word": "buck",
    "img": "img/26.webp",
    "audio": "audio/p066.mp3",
-   "wordAudio": "audio/p065.mp3"
+   "wordAudio": "audio/p065.mp3",
+   "meaning": "수사슴 (또는 1달러)"
   },
   {
    "group": "-uck family",
@@ -215,7 +241,8 @@
    "word": "muck",
    "img": "img/27.webp",
    "audio": "audio/p068.mp3",
-   "wordAudio": "audio/p067.mp3"
+   "wordAudio": "audio/p067.mp3",
+   "meaning": "진흙, 오물"
   },
   {
    "group": "-uck family",
@@ -223,7 +250,8 @@
    "word": "suck",
    "img": "img/28.webp",
    "audio": "audio/p070.mp3",
-   "wordAudio": "audio/p069.mp3"
+   "wordAudio": "audio/p069.mp3",
+   "meaning": "빨다, 빨아먹다"
   },
   {
    "group": "-uck family",
@@ -231,7 +259,8 @@
    "word": "stuck",
    "img": "img/29.webp",
    "audio": "audio/p072.mp3",
-   "wordAudio": "audio/p071.mp3"
+   "wordAudio": "audio/p071.mp3",
+   "meaning": "갇힌, 끼인, 꼼짝 못 하는"
   },
   {
    "group": "-uck family",
@@ -239,7 +268,8 @@
    "word": "truck",
    "img": "img/30.webp",
    "audio": "audio/p074.mp3",
-   "wordAudio": "audio/p073.mp3"
+   "wordAudio": "audio/p073.mp3",
+   "meaning": "트럭"
   }
  ]
 }

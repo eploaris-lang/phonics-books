@@ -7,7 +7,8 @@
    "word": "land",
    "img": "img/01.webp",
    "audio": "audio/p004.mp3",
-   "wordAudio": "audio/p003.mp3"
+   "wordAudio": "audio/p003.mp3",
+   "meaning": "착륙하다, 내려앉다"
   },
   {
    "group": "and words",
@@ -15,7 +16,8 @@
    "word": "bland",
    "img": "img/02.webp",
    "audio": "audio/p006.mp3",
-   "wordAudio": "audio/p005.mp3"
+   "wordAudio": "audio/p005.mp3",
+   "meaning": "싱거운, 맛이 밋밋한"
   },
   {
    "group": "and words",
@@ -23,15 +25,17 @@
    "word": "band",
    "img": "img/03.webp",
    "audio": "audio/p008.mp3",
-   "wordAudio": "audio/p007.mp3"
+   "wordAudio": "audio/p007.mp3",
+   "meaning": "밴드"
   },
   {
    "group": "and words",
-   "text": "The man is under",
+   "text": "The man is under the sand.",
    "word": "sand",
    "img": "img/04.webp",
    "audio": "audio/p010.mp3",
-   "wordAudio": "audio/p009.mp3"
+   "wordAudio": "audio/p009.mp3",
+   "meaning": "모래"
   },
   {
    "group": "and words",
@@ -39,7 +43,8 @@
    "word": "hand",
    "img": "img/05.webp",
    "audio": "audio/p012.mp3",
-   "wordAudio": "audio/p011.mp3"
+   "wordAudio": "audio/p011.mp3",
+   "meaning": "손"
   },
   {
    "group": "and words",
@@ -47,7 +52,8 @@
    "word": "stand",
    "img": "img/06.webp",
    "audio": "audio/p014.mp3",
-   "wordAudio": "audio/p013.mp3"
+   "wordAudio": "audio/p013.mp3",
+   "meaning": "서다, 서 있다"
   },
   {
    "group": "ang words",
@@ -55,7 +61,8 @@
    "word": "sang",
    "img": "img/07.webp",
    "audio": "audio/p019.mp3",
-   "wordAudio": "audio/p018.mp3"
+   "wordAudio": "audio/p018.mp3",
+   "meaning": "노래했다 (sing의 과거형)"
   },
   {
    "group": "ang words",
@@ -63,7 +70,8 @@
    "word": "bang",
    "img": "img/08.webp",
    "audio": "audio/p021.mp3",
-   "wordAudio": "audio/p020.mp3"
+   "wordAudio": "audio/p020.mp3",
+   "meaning": "쾅 하는 소리, 폭음"
   },
   {
    "group": "ang words",
@@ -71,7 +79,8 @@
    "word": "hang",
    "img": "img/09.webp",
    "audio": "audio/p023.mp3",
-   "wordAudio": "audio/p022.mp3"
+   "wordAudio": "audio/p022.mp3",
+   "meaning": "매달리다 (hang glide: 행글라이딩을 하다)"
   },
   {
    "group": "ang words",
@@ -79,7 +88,8 @@
    "word": "gang",
    "img": "img/10.webp",
    "audio": "audio/p025.mp3",
-   "wordAudio": "audio/p024.mp3"
+   "wordAudio": "audio/p024.mp3",
+   "meaning": "무리, 패거리"
   },
   {
    "group": "ang words",
@@ -87,7 +97,8 @@
    "word": "fang",
    "img": "img/11.webp",
    "audio": "audio/p027.mp3",
-   "wordAudio": "audio/p026.mp3"
+   "wordAudio": "audio/p026.mp3",
+   "meaning": "송곳니"
   },
   {
    "group": "ang words",
@@ -95,7 +106,8 @@
    "word": "clang",
    "img": "img/12.webp",
    "audio": "audio/p029.mp3",
-   "wordAudio": "audio/p028.mp3"
+   "wordAudio": "audio/p028.mp3",
+   "meaning": "땡그랑(쨍그랑) 하는 소리"
   },
   {
    "group": "amp words",
@@ -103,7 +115,8 @@
    "word": "ramp",
    "img": "img/13.webp",
    "audio": "audio/p034.mp3",
-   "wordAudio": "audio/p033.mp3"
+   "wordAudio": "audio/p033.mp3",
+   "meaning": "경사로"
   },
   {
    "group": "amp words",
@@ -111,7 +124,8 @@
    "word": "champ",
    "img": "img/14.webp",
    "audio": "audio/p036.mp3",
-   "wordAudio": "audio/p035.mp3"
+   "wordAudio": "audio/p035.mp3",
+   "meaning": "챔피언, 우승자"
   },
   {
    "group": "amp words",
@@ -119,7 +133,8 @@
    "word": "lamp",
    "img": "img/15.webp",
    "audio": "audio/p038.mp3",
-   "wordAudio": "audio/p037.mp3"
+   "wordAudio": "audio/p037.mp3",
+   "meaning": "램프, 전등"
   },
   {
    "group": "amp words",
@@ -127,7 +142,8 @@
    "word": "camp",
    "img": "img/16.webp",
    "audio": "audio/p040.mp3",
-   "wordAudio": "audio/p039.mp3"
+   "wordAudio": "audio/p039.mp3",
+   "meaning": "캠핑하다, 야영하다"
   },
   {
    "group": "amp words",
@@ -135,7 +151,8 @@
    "word": "cramp",
    "img": "img/17.webp",
    "audio": "audio/p042.mp3",
-   "wordAudio": "audio/p041.mp3"
+   "wordAudio": "audio/p041.mp3",
+   "meaning": "쥐, 근육 경련"
   },
   {
    "group": "amp words",
@@ -143,7 +160,8 @@
    "word": "stamp",
    "img": "img/18.webp",
    "audio": "audio/p044.mp3",
-   "wordAudio": "audio/p043.mp3"
+   "wordAudio": "audio/p043.mp3",
+   "meaning": "우표"
   },
   {
    "group": "ash words",
@@ -151,7 +169,8 @@
    "word": "dash",
    "img": "img/19.webp",
    "audio": "audio/p049.mp3",
-   "wordAudio": "audio/p048.mp3"
+   "wordAudio": "audio/p048.mp3",
+   "meaning": "소량"
   },
   {
    "group": "ash words",
@@ -159,7 +178,8 @@
    "word": "cash",
    "img": "img/20.webp",
    "audio": "audio/p051.mp3",
-   "wordAudio": "audio/p050.mp3"
+   "wordAudio": "audio/p050.mp3",
+   "meaning": "현금"
   },
   {
    "group": "ash words",
@@ -167,7 +187,8 @@
    "word": "sash",
    "img": "img/21.webp",
    "audio": "audio/p053.mp3",
-   "wordAudio": "audio/p052.mp3"
+   "wordAudio": "audio/p052.mp3",
+   "meaning": "장식 띠"
   },
   {
    "group": "ash words",
@@ -175,7 +196,8 @@
    "word": "trash",
    "img": "img/22.webp",
    "audio": "audio/p055.mp3",
-   "wordAudio": "audio/p054.mp3"
+   "wordAudio": "audio/p054.mp3",
+   "meaning": "쓰레기"
   },
   {
    "group": "ash words",
@@ -183,7 +205,8 @@
    "word": "smash",
    "img": "img/23.webp",
    "audio": "audio/p057.mp3",
-   "wordAudio": "audio/p056.mp3"
+   "wordAudio": "audio/p056.mp3",
+   "meaning": "산산조각 내다, 박살 내다"
   },
   {
    "group": "ash words",
@@ -191,7 +214,8 @@
    "word": "crash",
    "img": "img/24.webp",
    "audio": "audio/p059.mp3",
-   "wordAudio": "audio/p058.mp3"
+   "wordAudio": "audio/p058.mp3",
+   "meaning": "충돌하다, 부딪히다"
   },
   {
    "group": "ank words",
@@ -199,7 +223,8 @@
    "word": "tank",
    "img": "img/25.webp",
    "audio": "audio/p064.mp3",
-   "wordAudio": "audio/p063.mp3"
+   "wordAudio": "audio/p063.mp3",
+   "meaning": "어항 (fish tank: 어항)"
   },
   {
    "group": "ank words",
@@ -207,7 +232,8 @@
    "word": "sank",
    "img": "img/26.webp",
    "audio": "audio/p066.mp3",
-   "wordAudio": "audio/p065.mp3"
+   "wordAudio": "audio/p065.mp3",
+   "meaning": "가라앉았다"
   },
   {
    "group": "ank words",
@@ -215,7 +241,8 @@
    "word": "yank",
    "img": "img/27.webp",
    "audio": "audio/p068.mp3",
-   "wordAudio": "audio/p067.mp3"
+   "wordAudio": "audio/p067.mp3",
+   "meaning": "홱 잡아당기다, 뽑다"
   },
   {
    "group": "ank words",
@@ -223,7 +250,8 @@
    "word": "drank",
    "img": "img/28.webp",
    "audio": "audio/p070.mp3",
-   "wordAudio": "audio/p069.mp3"
+   "wordAudio": "audio/p069.mp3",
+   "meaning": "마셨다 (drink의 과거형)"
   },
   {
    "group": "ank words",
@@ -231,7 +259,8 @@
    "word": "prank",
    "img": "img/29.webp",
    "audio": "audio/p072.mp3",
-   "wordAudio": "audio/p071.mp3"
+   "wordAudio": "audio/p071.mp3",
+   "meaning": "장난"
   },
   {
    "group": "ank words",
@@ -239,7 +268,8 @@
    "word": "thank",
    "img": "img/30.webp",
    "audio": "audio/p074.mp3",
-   "wordAudio": "audio/p073.mp3"
+   "wordAudio": "audio/p073.mp3",
+   "meaning": "감사하다, 고마워하다"
   },
   {
    "group": "atch words",
@@ -247,7 +277,8 @@
    "word": "hatch",
    "img": "img/31.webp",
    "audio": "audio/p079.mp3",
-   "wordAudio": "audio/p078.mp3"
+   "wordAudio": "audio/p078.mp3",
+   "meaning": "부화하다, 알에서 깨어나다"
   },
   {
    "group": "atch words",
@@ -255,7 +286,8 @@
    "word": "latch",
    "img": "img/32.webp",
    "audio": "audio/p081.mp3",
-   "wordAudio": "audio/p080.mp3"
+   "wordAudio": "audio/p080.mp3",
+   "meaning": "걸쇠"
   },
   {
    "group": "atch words",
@@ -263,7 +295,8 @@
    "word": "catch",
    "img": "img/33.webp",
    "audio": "audio/p083.mp3",
-   "wordAudio": "audio/p082.mp3"
+   "wordAudio": "audio/p082.mp3",
+   "meaning": "잡다, 받다"
   },
   {
    "group": "atch words",
@@ -271,7 +304,8 @@
    "word": "match",
    "img": "img/34.webp",
    "audio": "audio/p085.mp3",
-   "wordAudio": "audio/p084.mp3"
+   "wordAudio": "audio/p084.mp3",
+   "meaning": "짝, 어울리는 한 쌍"
   },
   {
    "group": "atch words",
@@ -279,7 +313,8 @@
    "word": "patch",
    "img": "img/35.webp",
    "audio": "audio/p087.mp3",
-   "wordAudio": "audio/p086.mp3"
+   "wordAudio": "audio/p086.mp3",
+   "meaning": "깁다, 덧대어 수선하다"
   },
   {
    "group": "atch words",
@@ -287,7 +322,8 @@
    "word": "batch",
    "img": "img/36.webp",
    "audio": "audio/p089.mp3",
-   "wordAudio": "audio/p088.mp3"
+   "wordAudio": "audio/p088.mp3",
+   "meaning": "한 판(한 묶음)"
   }
  ]
 }
