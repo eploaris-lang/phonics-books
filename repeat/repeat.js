@@ -64,6 +64,15 @@
   }
   chipGroup('groups', v => { selGroup = v; });
   chipGroup('reps', v => { reps = +v; saveSettings(); }, reps);
+  // 뜻 보기 / 뜻 없이 — 책 읽기 화면과 같은 설정을 기기에 기억
+  let showMeaning = true;
+  try { showMeaning = localStorage.getItem('show-meaning') !== 'off'; } catch (e) {}
+  const applyMeaning = () => document.body.classList.toggle('no-meaning', !showMeaning);
+  chipGroup('mean-opt', v => {
+    showMeaning = v === 'on'; applyMeaning();
+    try { localStorage.setItem('show-meaning', v); } catch (e) {}
+  }, showMeaning ? 'on' : 'off');
+  applyMeaning();
   chipGroup('order', v => { order = v; saveSettings(); }, order);
   const gapEl = $('gap');
   if (isSent) gapEl.max = 10;
