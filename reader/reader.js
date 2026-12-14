@@ -1,4 +1,4 @@
-/* 파닉스 리더 공용 뷰어 — reader/?book=폴더이름&mode=word|sentence
+/* 읽기독립책장 공용 뷰어 — reader/?book=폴더이름&mode=word|sentence
    word: 단어 + 단어 발음 + 단어 뜻 / sentence: 문장 + 문장 읽기 + 문장 뜻 */
 (async () => {
   const $ = id => document.getElementById(id);
